@@ -1,0 +1,1 @@
+Welcome to the Autorank-2 wiki!
