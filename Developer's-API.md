@@ -5,11 +5,12 @@ You probably came here because you wanted to implement support for your own plug
 ***
 
 ## Index
-* Hooking into Autorank
-* Setting up connection
-* Start getting data
-* Autorank events
+* <a href="#1">Hooking into Autorank</a>
+* <a href="#2">Setting up connection</a>
+* <a href="#3">Start getting data</a>
+* <a href="#4">Autorank events</a>
 
+<a id="1"></a>
 ### Hooking into Autorank
 If you want to access data of Autorank, you'll need to check if the server is running Autorank and if Autorank is enabled. You can do this as so:
 
@@ -29,6 +30,7 @@ public Autorank getAutorank() {
 
 This method will get check if Autorank is installed on the server and if it's enabled. It will return null if Autorank wasn't present; otherwise it will return the Autorank class.
 
+<a id="2"></a>
 ### Setting up connection
 
 To make a reference to the Autorank class, you'll have to define an Autorank object in your class and call the getAutorank() (from above) method. An example snippet:
@@ -53,6 +55,7 @@ autorank = getAutorank();
 
 This is your basic setup for hooking into Autorank. After you have verified that Autorank is installed on the server (and enabled), you can get the API class and start getting data!
 
+<a id="3"></a>
 ### Start getting data
 Before we can get data off of Autorank, we need to find its API class. Fortunately, that's really easy.
 See this snippet below:
@@ -78,6 +81,7 @@ public API getAutorankAPI() {
 We check whether Autorank is found and if it's found, we get the API class of Autorank.
 This is the basic setup for your plugin. You are now ready to start working with Autorank. **Happy coding!**
 
+<a id="4"></a>
 ### Autorank events
 Autorank has its own events.
 
