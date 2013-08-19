@@ -8,8 +8,8 @@ This page has a list of frequently asked questions. Always search here before yo
 This problem can sometime occur when you are using Linux OS. 
 You'll have to manually add them. Here are the latest files:
 
-[AdvancedConfig.yml](https://github.com/Armarr/Autorank-2/blob/master/AdvancedConfig.yml)
-[SimpleConfig.yml](https://github.com/Armarr/Autorank-2/blob/master/SimpleConfig.yml)
+* [AdvancedConfig.yml](https://github.com/Armarr/Autorank-2/blob/master/AdvancedConfig.yml)
+* [SimpleConfig.yml](https://github.com/Armarr/Autorank-2/blob/master/SimpleConfig.yml)
 
 
 ### I get an error telling me that there is a invalid character somewhere!
