@@ -34,55 +34,21 @@ After 5 days of playtime, they would be VIP if they are still in the member grou
 
 
 
-AdvancedConfig.yml
+### AdvancedConfig.yml
 This file is to be used only for servers that require more configuration option, such as: command performing, sending message, rewarding money, etc. 
 
-
-This is how the config looks like since Beta 2.0: 
-
-
-#############################################################################
-#                                                                           #
-#                   Autorank 2 Advanced Config                              #
-#                                                                           #
-#   Please use the SimpleConfig unless you know what you are doing and      #
-#   need functionality that the SimpleConfig doesn't provide.               #
-#                                                                           #
-#############################################################################
-
-use advanced config: false
-
-afk integration: true
-
-leaderboard layout: '&6&r | &b&p - &7&d day(s), &h hour(s) and &m minute(s).'
-leaderboard length: 5
-
-language: english
-
-ranks:
-    guest:
-        requirements:
-            time: 40m
-        results:
-            rank change: guest;citizen
-            message: 'Congratulations, you are now a citizen.'
-    citizen:
-        requirements:
-            time: 3h
-        results:
-            rank change: citizen;veteran
-            message: 'Congratulations, you are now a veteran!'
-            command: 'say &p has just been promoted to veteran!;give &p 1 100;tell &p You have just earned 100 stone!'
-
-sql:
-    enabled: false
-    hostname: localhost:3306
-    username: root
-    password: ''
-    database: minecraft
-    table: autorank
-Please don't mind the correctness of this file.
+Example configuration file [here](https://github.com/Armarr/Autorank-2/blob/master/AdvancedConfig.yml).
 
 
-In this case, whenever a player is in the guests group and has played 40 minutes or over, he or she will be promoted to the citizen's group and will get a message containing "Congratulations, you're a citizen now!".
-Once a player has become citizen and played 3 hours or more, it will be ranked up to veteran, will get a message and perform /say, /give and /tell command. /say would then tell all players online: "<player that ranked up> has been promoted to veteran!", /give would give the player 100 stone and /tell will tell the player "You've just earned 100 stone".
+In this case, whenever a player is in the guests group and has played for 10 hours or over, he or she will be promoted to the members group and will get a message containing "Congratulations, you are now a member.". Also, the commands 'say &p just got a promotion' and 'broadcast &p has just been promoted to Member!' will be performed. **Note that _&p_ will change to the player's name.**
+
+Once a player has become a member,
+* played for 5 days or more,
+* has 10 exp,
+* is in 'world_nether',
+* is in gamemode 0 (survival),
+* and has an item with data value 50 (torch),
+
+it will be ranked up to VIP, will get a message ('Congratulations, you are now a vip.') and the following command would be performed: 'say &p has just been promoted to VIP!', 'give &p 1 100' and 'tell &p You have just earned 100 stone!'. 
+
+That's all there is to it. It's not super complicated but it offers you, as an admin, a lot of new ways to rank players. If you want to go even further (**yes, it's possible**), you should check out the 'super-advanced' section. 
