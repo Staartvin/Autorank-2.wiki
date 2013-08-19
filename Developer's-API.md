@@ -8,6 +8,7 @@ You probably came here because you wanted to implement support for your own plug
 * Hooking into Autorank
 * Setting up connection
 * Start getting data
+* Autorank events
 
 ### Hooking into Autorank
 If you want to access data of Autorank, you'll need to check if the server is running Autorank and if Autorank is enabled. You can do this as so:
@@ -77,3 +78,20 @@ public API getAutorankAPI() {
 We check whether Autorank is found and if it's found, we get the API class of Autorank.
 This is the basic setup for your plugin. You are now ready to start working with Autorank. **Happy coding!**
 
+### Autorank events
+Autorank has its own events.
+
+Currently (as of Beta 2.6), there is 1 event. It's called PlayerPromoteEvent and it's fired when a player is going to be promoted to a new group. It is cancellable.
+
+You would listen to it as any other Bukkit event. An example:
+
+```
+
+@EventHandler
+public void onPlayerPromote(PlayerPromoteEvent event) {
+// do fancy stuff here.
+
+}
+```
+
+It's really easy!
