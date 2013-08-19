@@ -21,5 +21,6 @@ Autorank is still in beta though, so bugs might find a way through.
 * [Configuration Tutorial](https://github.com/Armarr/Autorank-2/wiki/Configuration-Tutorial)
 * [MySQL setup](https://github.com/Armarr/Autorank-2/wiki/MySQL-setup)
 * [Report a bug](https://github.com/Armarr/Autorank-2/issues/new)
+* [FAQ](https://github.com/Armarr/Autorank-2/wiki/Frequently-Asked-Questions)
 
 ***
