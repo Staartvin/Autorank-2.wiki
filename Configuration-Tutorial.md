@@ -8,7 +8,7 @@ Do you want to know how to configure the configuration files? It's not that hard
 * AdvancedConfig
     * Super-advanced AdvancedConfig
 
-### Setup
+## Setup
 If you have everything setup correctly, you should have 5 files: 
 
 1. An advancedconfig.yml
@@ -22,7 +22,7 @@ Detailed information about the other three '.yml's are below.
 
 ## **WARNING: PERMISSION NAMES ARE CASE-SENSITIVE!**
 
-### SimpleConfig.yml
+## SimpleConfig.yml
 Most servers only need this specific file. 
 It allows for simple ranking when a player has played for a certain amount of time. 
 
@@ -34,7 +34,7 @@ After 5 days of playtime, they would be VIP if they are still in the member grou
 
 
 
-### AdvancedConfig.yml
+## AdvancedConfig.yml
 This file is to be used only for servers that require more configuration option, such as: command performing, sending message, rewarding money, etc. 
 
 Example configuration file [here](https://github.com/Armarr/Autorank-2/blob/master/AdvancedConfig.yml).
@@ -51,4 +51,4 @@ Once a player has become a member,
 
 it will be ranked up to VIP, will get a message ('Congratulations, you are now a vip.') and the following command would be performed: 'say &p has just been promoted to VIP!', 'give &p 1 100' and 'tell &p You have just earned 100 stone!'. 
 
-That's all there is to it. It's not super complicated but it offers you, as an admin, a lot of new ways to rank players. If you want to go even further (**yes, it's possible**), you should check out the 'super-advanced' section. 
+That's all there is to it. It's not super complicated but it offers you, as an admin, a lot of new ways to rank players. If you want to go even further ( **yes, it's possible** ), you should check out the 'super-advanced' section. 
