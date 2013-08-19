@@ -17,7 +17,7 @@ Autorank is still in beta though, so bugs might find a way through.
 ***
 
 ### Pages:
-* API
+* [https://github.com/Armarr/Autorank-2/wiki/Developer's-API](Developer API)
 * Configuration Tutorial
 * MySQL setup
 
