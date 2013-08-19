@@ -3,11 +3,12 @@ Do you want to know how to configure the configuration files? It's not that hard
 ***
 
 # Index
-* Setup
-* SimpleConfig
-* AdvancedConfig
+* <a href="#Setup">Setup</a>
+* <a href="#Simple Config">Simple Config</a>
+* <a href="#Advanced Config">Advanced Config</a>
     * Super-advanced AdvancedConfig
 
+<a id="Setup"></a>
 ## Setup
 If you have everything setup correctly, you should have 5 files: 
 
@@ -22,6 +23,7 @@ Detailed information about the other three '.yml's are below.
 
 ## **WARNING: PERMISSION NAMES ARE CASE-SENSITIVE!**
 
+<a id="Simple Config"></a>
 ## SimpleConfig.yml
 Most servers only need this specific file. 
 It allows for simple ranking when a player has played for a certain amount of time. 
@@ -33,7 +35,7 @@ When a player would join your server and would be put in the guest group, after 
 After 5 days of playtime, they would be VIP if they are still in the member group. If a moderator would player for 5 days, it will not put your moderator as a VIP. You get the point. 
 
 
-
+<a id="Advanced Config"></a>
 ## AdvancedConfig.yml
 This file is to be used only for servers that require more configuration option, such as: command performing, sending message, rewarding money, etc. 
 
