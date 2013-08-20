@@ -50,7 +50,7 @@ You might also haven't setup linux file permissions correctly. Use chmod 777 to 
 
 
 
-**None of the commands are working!**
+### None of the commands are working!
 
 **Autorank disables itself when there are problems found. You want to check your server.log if Autorank has found problems.**
 
