@@ -37,7 +37,7 @@ After 5 days of playtime, they would be VIP if they are still in the member grou
 
 <a id="Advanced Config"></a>
 ## AdvancedConfig.yml
-This file is to be used only for servers that require more configuration option, such as: command performing, sending message, rewarding money, etc. 
+This file is to be used only for servers that require more configuration options, such as: command performing, sending messages, rewarding money, etc. 
 
 Example configuration file [here](https://github.com/Armarr/Autorank-2/blob/master/AdvancedConfig.yml).
 
