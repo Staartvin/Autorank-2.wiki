@@ -41,7 +41,7 @@ See the 'My config files are not loading!' section.
 
 ### Every command shows /ar [action] [playername]
 
-**Autorank disables itself when there are problems found. You want to check your server.log if Autorank has found problems. **
+**Autorank disables itself when there are problems found. You want to check your server.log if Autorank has found problems.**
 
 You probably have an old version of Autorank. You can check it with /version Autorank. Download the latest version to resolve this issue.
 
