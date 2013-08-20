@@ -51,6 +51,6 @@ Once a player has become a member,
 * is in gamemode 0 (survival),
 * and has an item with data value 50 (torch),
 
-it will be ranked up to VIP, will get a message ('Congratulations, you are now a vip.') and the following command would be performed: 'say &p has just been promoted to VIP!', 'give &p 1 100' and 'tell &p You have just earned 100 stone!'. 
+it will be ranked up to VIP, will get a message ('Congratulations, you are now a vip.') and the following commands would be performed: 'say &p has just been promoted to VIP!', 'give &p 1 100' and 'tell &p You have just earned 100 stone!'. 
 
 That's all there is to it. It's not super complicated but it offers you, as an admin, a lot of new ways to rank players. If you want to go even further ( **yes, it's possible** ), you should check out the 'super-advanced' section. 
