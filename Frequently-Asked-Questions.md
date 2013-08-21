@@ -22,7 +22,7 @@ See the 'My config files are not loading!' section.
 
 Autorank has been tested and does work. If Autorank is not automatically ranking up players, you should take a look at your config. 
 Most problems occur when a your config isn't set up correctly. Make sure everything is correctly capitalised. To be real sure: 
-A link to the tutorial page is here. 
+A link to the tutorial page is [here](https://github.com/Armarr/Autorank-2/wiki/Configuration-Tutorial). 
 
 
 
