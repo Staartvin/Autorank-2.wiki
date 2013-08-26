@@ -42,7 +42,13 @@ This is different from _autorank.exclude_. When a player has this permission, he
 
 ***
 
-`autorank.set`
+`autorank.set.self`
+
+This allows a player to do **/ar set <playername> <value>**. Players with this permission can alter their own playtime. You should only give this to admins or moderators.
+
+***
+
+`autorank.set.other`
 
 This allows a player to do **/ar set <playername> <value>**. Players with this permission can alter someone's playtime. You should only give this to admins or moderators.
 
