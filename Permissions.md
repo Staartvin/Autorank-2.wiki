@@ -108,44 +108,44 @@ A player with this permission will be able to do **/ar complete #** (if you have
 
 ## Commands
 
-/ar check
+`/ar check`
 Check your own status
 
-/ar check [player]
+`/ar check [player]`
 Check [player]'s status
 
-/ar leaderboard
+`/ar leaderboard`
 Show the leaderboard
 
-/ar set [player] [value]
+`/ar set [player] [value]`
 Set [player]'s time to [value]
 
-/ar add [player] [value]
+`/ar add [player] [value]`
 Add [value] to [player]'s time
 
-/ar remove [player] [value]
+`/ar remove [player] [value]`
 Remove [value] from [player]'s time
 
-/ar gcheck [player]
+`/ar gcheck [player]`
 Check [player]'s global playtime
 
-/ar help <page>
+`/ar help <page>`
 Show a the help pages
 
-/ar reload
+`/ar reload`
 Reload the plugin
 
-/ar import
+`/ar import`
 Import old data
 
-/ar archive <minimum>
+`/ar archive <minimum>`
 Delete all data that is under the given minimum time (clear data from inactive players)
 
-/ar debug
+`/ar debug`
 Shows debug information
 
-/ar complete #
+`/ar complete #`
 Complete a requirement at this moment
 
-/ar sync
+`/ar sync`
 Sync MySQL database with server. (Use only one time per server)
