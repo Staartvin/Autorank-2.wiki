@@ -8,6 +8,7 @@ You can find a list of permissions plugins on dev.bukkit.org.
 
 # Index
 * Permissions
+* Commands
 
 ## Permissions
 
@@ -105,4 +106,46 @@ A player with this permission will be able to do **/ar complete #** (if you have
 
 ***
 
+## Commands
 
+/ar check
+Check your own status
+
+/ar check [player]
+Check [player]'s status
+
+/ar leaderboard
+Show the leaderboard
+
+/ar set [player] [value]
+Set [player]'s time to [value]
+
+/ar add [player] [value]
+Add [value] to [player]'s time
+
+/ar remove [player] [value]
+Remove [value] from [player]'s time
+
+/ar gcheck [player]
+Check [player]'s global playtime
+
+/ar help <page>
+Show a the help pages
+
+/ar reload
+Reload the plugin
+
+/ar import
+Import old data
+
+/ar archive <minimum>
+Delete all data that is under the given minimum time (clear data from inactive players)
+
+/ar debug
+Shows debug information
+
+/ar complete #
+Complete a requirement at this moment
+
+/ar sync
+Sync MySQL database with server. (Use only one time per server)
