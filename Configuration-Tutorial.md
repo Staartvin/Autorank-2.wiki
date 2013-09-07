@@ -63,12 +63,12 @@ The super advanced config allows you to push Autorank to its limits.
 
 You can use new 'optional' and 'auto complete' options and have results for requirements.
 
-Click [this](https://github.com/Armarr/Autorank-2/blob/master/SuperAdvancedConfig.yml) to see the example file:
+**Click [this](https://github.com/Armarr/Autorank-2/blob/master/SuperAdvancedConfig.yml) to see the example file.**
 
 This has 2 groups. Guest and Member. 
 Whenever you join my test server, you'll automatically be assigned to the Guest group.
 When you have played for more than 1 hour, it will rank you to the 'Member' group.
-It will also tell all other players on the server: "_Welcome our new member, <playername>_"
+It will also tell all other players on the server: _"Welcome our new member, playernamehere"_
 Lastly, it will send a message to the player: 'Congratulations, you are now a Member.'
 
 Let's move on to the Member group.
@@ -83,10 +83,10 @@ The Member group has 6 requirements:
 
 The first thing that is noticeable is that there are 2 world requirements.
 This wasn't possible until Beta 2.6. If you want to use multiple requirements, **you just have to add a 
-number to it. ** 'world 2' would work, as well as 'world_2'. **As long as it contains the word of the requirement.** (Which is 'world' in this case).
+number to it.** 'world 2' would work, as well as 'world_2'. **As long as it contains the word of the requirement.** (Which is 'world' in this case).
 
 Another strange thing you might have noticed is that there are results for seperate requirements.
-This was a new feature of Beta 2.6. It allows you to specify results that happen when a player completes meets them. The progress of a requirement is saved. If a player were to go to the 'world_nether' and do /ar check, it would complete the 'world' requirement and it would get a custom message. In this case: "You visited the nether for the first time!". After a player has met this requirement, it will not trigger it again. Autorank keeps track of the progress of requirements. All progress is cleared when a player changes groups. If a player were to be ranked up, (s)he could trigger the requirement again because all progress was deleted after group switching.
+This was a new feature of Beta 2.6. It allows you to specify results that happen when a player meets them. The progress of a requirement is saved. If a player were to go to the 'world_nether' and do /ar check, it would complete the 'world' requirement and it would get a custom message. In this case: "You visited the nether for the first time!". After a player has met this requirement, it will not trigger it again. Autorank keeps track of the progress of requirements. All progress is cleared when a player changes groups. If a player were to be ranked up, (s)he could trigger the requirement again because all progress was deleted after group switching.
 
 **About the optional and auto complete options:**
 When auto complete is true, Autorank will automatically mark the requirement completed when a player meets the requirement. If auto complete was false, Autorank would nothing until a player does **/ar complete #**.
@@ -99,19 +99,29 @@ When all other requirements are met, but not the exp requirement, Autorank will 
 The optional option and auto complete option do not have to be defined. Autorank has an algorithm that will check what the status of optional and auto complete is:
 
 Algorithm:
-1. Is optional option defined? Yes -> go to 2. No -> go to 3.
-2. Is auto complete option defined? Yes -> go to 4. No -> go to 5.
-3. Is auto complete option defined? Yes -> go to 6. No -> go to 7.
+
+1. Is optional option defined? Yes -> go to 2 No -> go to 3
+
+2. Is auto complete option defined? Yes -> go to 4 No -> go to 5
+
+3. Is auto complete option defined? Yes -> go to 6 No -> go to 7
+
 4. Use user defined values for both options.
+
 5. Use user defined value for 'optional' option. Auto complete = true if optional is true. False otherwise.
+
 6. Use user defined value for 'auto complete' option. Optional = false.
+
 7. Auto completion = true, optional option = false.
 
 This is how Autorank functions for its options. As you can see,
 when the 'optional' option is left out, it will always be false.
 
 
-Now to summarise:
+
+
+
+**Now to summarise:**
 
 A player that is in the member group needs to:
 
