@@ -112,6 +112,12 @@ A player with this permission will be able to do **/ar complete #** (if you have
 
 ***
 
+`autorank.forcecheck`
+
+A player with this permission will be able to do **/ar forcecheck <player>**.
+
+***
+
 ## Commands
 
 `/ar check`
@@ -155,3 +161,6 @@ Complete a requirement at this moment
 
 `/ar sync`
 Sync MySQL database with server. (Use only one time per server)
+
+`/ar forcecheck <player>`
+This will let Autorank do a manual check on a player. This won't show any text so it is a silent check.
