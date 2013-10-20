@@ -112,9 +112,21 @@ A player with this permission will be able to do **/ar complete #** (if you have
 
 ***
 
+`autorank.syncstats`
+
+A player with this permission will be able to do **/ar syncstats**.
+
+***
+
 `autorank.forcecheck`
 
 A player with this permission will be able to do **/ar forcecheck <player>**.
+
+***
+
+`autorank.warning.notice`
+
+A player with this permission will see warnings when they log in when Autorank found any.
 
 ***
 
@@ -161,6 +173,9 @@ Complete a requirement at this moment
 
 `/ar sync`
 Sync MySQL database with server. (Use only one time per server)
+
+`/ar syncstats`
+Sync Autorank's time with the time recorded by Stats.
 
 `/ar forcecheck <player>`
 This will let Autorank do a manual check on a player. This won't show any text so it is a silent check.
