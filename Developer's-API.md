@@ -89,7 +89,7 @@ This is the basic setup for your plugin. You are now ready to start working with
 ### Autorank events
 Autorank has its own events.
 
-Currently (as of Beta 2.6), there is 1 event. It's called PlayerPromoteEvent and it's fired when a player is going to be promoted to a new group. It is cancellable.
+Currently (as of Beta 2.7.2), there are 2 events. PlayerPromoteEvent and RequirementCompleteEvent. The first one is fired when a player is going to be promoted to a new group. It is cancellable. The second one is fired when a player meets the requirements for a certain requirement and the results will be run. This one is also cancellable.
 
 You would listen to it as any other Bukkit event. An example:
 
@@ -100,6 +100,15 @@ public void onPlayerPromote(PlayerPromoteEvent event) {
 // do fancy stuff here.
 
 }
+
+@EventHandler
+public void onReqCompletion(RequirementCompleteEvent event) {
+
+plugin.getServer().broadcast(event.getPlayer().getName() + " just completed a requirement!");
+
+// do more fancy stuff here.
+}
+
 ```
 
 It's really easy!
