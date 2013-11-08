@@ -112,3 +112,136 @@ plugin.getServer().broadcast(event.getPlayer().getName() + " just completed a re
 ```
 
 It's really easy!
+
+
+***
+<a id="5"></a>
+### Custom requirements
+Autorank has a lot of requirements you can use in the advanced config. Those are predefined, though.
+You can also make your own requirements. You'll need to make a class that extends the Requirement class of Autorank. Example of the time requirement class:
+
+```
+import java.util.ArrayList;
+import java.util.List;
+
+import me.armar.plugins.autorank.AutorankTools;
+import me.armar.plugins.autorank.language.Lang;
+import me.armar.plugins.autorank.playerchecker.result.Result;
+
+import org.bukkit.entity.Player;
+
+public class TimeRequirement extends Requirement {
+
+	int time = -1;
+	private boolean optional = false;
+	private boolean autoComplete = false;
+	private int reqId;
+	List<Result> results = new ArrayList<Result>();
+
+	@Override
+	public boolean setOptions(String[] options, boolean optional,
+			List<Result> results, boolean autoComplete, int reqId) {
+		this.optional = optional;
+		this.results = results;
+		this.autoComplete = autoComplete;
+		this.reqId = reqId;
+
+		if (options.length > 0)
+			this.time = AutorankTools.stringToMinutes(options[0]);
+		return (time != -1);
+	}
+
+	@Override
+	public boolean meetsRequirement(Player player) {
+		if (isCompleted(getReqId(), player.getName())) {
+			return true;
+		}
+
+		double playtime = this.getAutorank().getPlaytimes()
+				.getLocalTime(player.getName());
+		return time != -1 && time <= playtime;
+	}
+
+	@Override
+	public String getDescription() {
+		return Lang.TIME_REQUIREMENT.getConfigValue(new String[]       {AutorankTools.minutesToString(time)});
+	}
+
+	@Override
+	public boolean isOptional() {
+		return optional;
+	}
+
+	@Override
+	public List<Result> getResults() {
+		return results;
+	}
+
+	@Override
+	public String getProgress(Player player) {
+		String progress = "";
+		progress = progress.concat(getAutorank().getPlaytimes().getLocalTime(
+				player.getName()) + " min" 
+				+ "/" + time + " min");
+		return progress;
+	}
+
+	@Override
+	public boolean useAutoCompletion() {
+		return autoComplete;
+	}
+	
+	@Override
+	public int getReqId() {
+		return reqId;
+	}
+
+}
+
+```
+
+As you can see, there are a few methods that need to be included to make it a valid requirement.
+The **setOptions()** method takes a bunch of parameters.
+
+Parameters (as of Beta 2.7.2):
+* String[] options
+* boolean optional
+* List<Result> result
+* boolean autoComplete
+* integer reqId
+
+The _options_ parameter is the value line defined in the config.
+The _optional_ value shows whether it's a optional requirment
+The _result_ list will hold a list of results that need to be performed when this requirement is met.
+The _autoComplete_ value will tell you whether Autorank will auto-complete the requirement when it's met.
+And last but not least, the _reqId_ is a number that stores what requirement this is. This is a unique number and used to control what requirement a player already has completed.
+
+**NOTE:**
+All the parameters will be given by Autorank. You should never call this method by yourself. Autorank will call it when necessary.
+
+The second method is **meetsRequirement()** . This will hold the logic that checks whether a player meets the requirement. This method has to always have this inside it:
+
+```
+if (isCompleted(getReqId(), player.getName())) {
+	return true;
+}
+```
+
+That will basically check whether the requirement is already completed. If this is not included Autorank will never detect whether a requirement is already done or not.
+
+That's basically all you need for a requirement.
+
+**There's only one thing that you'll need to add before Autorank detects the requirement.**
+
+You'll need to register the requirement so Autorank knows what words can be used to define such requirement in the config files. You can do this by grabbing the RequirementBuilder and calling the method **registerRequirement()**. Example:
+
+```
+RequirementBuilder req = Autorank.getPlayerChecker().getBuilder()
+				.getRequirementBuilder();
+// Register requirement
+req.registerRequirement("time", TimeRequirement.class);
+```
+
+This will register your requirement. Whenever an admin uses the word 'time' in the config, it will redirect to your requirement. 
+
+**You're all set now!**
