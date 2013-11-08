@@ -234,13 +234,11 @@ That's basically all you need for a requirement.
 
 **There's only one thing that you'll need to add before Autorank detects the requirement.**
 
-You'll need to register the requirement so Autorank knows what words can be used to define such requirement in the config files. You can do this by grabbing the RequirementBuilder and calling the method **registerRequirement()**. Example:
+You'll need to register the requirement so Autorank knows what words can be used to define such requirement in the config files. You can do this by grabbing the Autorank main class and calling the method **registerRequirement()**. Example:
 
 ```
-RequirementBuilder req = Autorank.getPlayerChecker().getBuilder()
-				.getRequirementBuilder();
 // Register requirement
-req.registerRequirement("time", TimeRequirement.class);
+Autorank.registerRequirement("time", TimeRequirement.class);
 ```
 
 This will register your requirement. Whenever an admin uses the word 'time' in the config, it will redirect to your requirement. 
