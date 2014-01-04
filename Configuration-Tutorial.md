@@ -100,12 +100,15 @@ The optional option and auto complete option do not have to be defined. Autorank
 
 Algorithm:
 
-1. Is optional option defined? Yes -> go to 2 No -> go to 3
-
-2. Is auto complete option defined? Yes -> go to 4 No -> go to 5
-
-3. Is auto complete option defined? Yes -> go to 6 No -> go to 7
-
+1. Is optional option defined?
+ * Yes -> go to 2 
+ * No -> go to 3
+2. Is auto complete option defined?
+ * Yes -> go to 4 
+ * No -> go to 5
+3. Is auto complete option defined?
+ * Yes -> go to 6
+ * No -> go to 7
 4. Use user defined values for both options.
 
 5. Use user defined value for 'optional' option. Auto complete = true if optional is true. False otherwise.
@@ -137,7 +140,6 @@ If he meets this requirements, he will be ranked up to Veteran and he'll get a f
 
 
 Do you still have questions or problems? Feel free to go visit our Bukkit page and leave a comment/ticket!
-
 
 
 
