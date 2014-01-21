@@ -19,6 +19,7 @@ Although we test our builds a lot, some bugs might find a way through.
 ## Pages:
 * [Developer API](https://github.com/Armarr/Autorank-2/wiki/Developer's-API)
 * [Configuration Tutorial](https://github.com/Armarr/Autorank-2/wiki/Configuration-Tutorial)
+* [Running Autorank in a Minecraft server network] (https://github.com/Armarr/Autorank-2/wiki/Running-Autorank-in-a-Minecraft-server-network)
 * [MySQL setup](https://github.com/Armarr/Autorank-2/wiki/MySQL-setup)
 * [Report a bug](https://github.com/Armarr/Autorank-2/issues/new)
 * [FAQ](https://github.com/Armarr/Autorank-2/wiki/Frequently-Asked-Questions)
