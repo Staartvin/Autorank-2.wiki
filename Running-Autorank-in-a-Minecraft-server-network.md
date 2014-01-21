@@ -28,7 +28,7 @@ You'll need to change a few things in the Autorank advanced config.yml.
 You'll have to do this for all your server (running Autorank) in your network!
 
 Setup MySQL of Autorank so that all servers point to the same MySQL database.
-[Click here for a tutorial on MySQL.](https://github.com/Armarr/Autorank-2/wiki/MySQL-setup).
+[Click here for a tutorial on MySQL.](https://github.com/Armarr/Autorank-2/wiki/MySQL-setup)
 
 Once you have them all set up, you'll have to run **/ar sync** on every server _only once_!
 That will make sure all servers are in sync with eachother and don't parse the wrong time.
