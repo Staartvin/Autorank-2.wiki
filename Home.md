@@ -24,5 +24,6 @@ Although we test our builds a lot, some bugs might find a way through.
 * [FAQ](https://github.com/Armarr/Autorank-2/wiki/Frequently-Asked-Questions)
 * [Permissions and commands](https://github.com/Armarr/Autorank-2/wiki/Permissions)
 * [Javadocs](http://staartvis.0fees.net/Javadocs)
+* [Development Server](http://62.131.38.74:8080/)
 
 ***
