@@ -4,6 +4,7 @@ A Minecraft server network has a lot of benefits. It also has some downsides: on
 
 A few examples of Autorank running on a Minecraft Server network:
 * [FaxionMC](http://faxionmc.com/)
+* [FallenReality](http://fallenreality.com/)
 
 Autorank has a lot of different configuration options. But for some, running Autorank on one server is not enough. When you want to setup Autorank across multiple servers in your network, you are at the right page.
 We'll teach how you can do that in a very simple way.
