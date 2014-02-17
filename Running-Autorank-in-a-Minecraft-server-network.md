@@ -15,7 +15,7 @@ A famous quote from King Carl XVI Gustaf of Sweden.
 
 This also applies for you and Autorank.
 You'll need a few things in order to get this working:
-* A MySQL that can accept incoming requests from other networks (basically one that can be accessed from another computer that is not in the same network)
+* A MySQL database that can accept incoming requests from other networks (basically one that can be accessed from another computer that is not in the same network)
 * A tiny bit of wisedom
 * Access to Autorank's configuration files
 * Autorank 2.6 Beta or higher
@@ -26,7 +26,7 @@ If you meet all these requirements, then please read on.
 You'll need to change a few things in the Autorank advanced config.yml.
 
 **Note:**
-You'll have to do this for all your server (running Autorank) in your network!
+You'll have to do this for all your servers (running Autorank) in your network!
 
 Setup MySQL of Autorank so that all servers point to the same MySQL database.
 [Click here for a tutorial on MySQL.](https://github.com/Armarr/Autorank-2/wiki/MySQL-setup)
