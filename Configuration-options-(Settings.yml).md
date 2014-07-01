@@ -1,6 +1,6 @@
 Since version 3.1.1, Autorank has a settings.yml. It houses all the options that you can change to make Autorank as you want. We always strive to keep Autorank as customisable as possible. But making it customisable means we have to add a lot of configurable options. Not all options are that easy to understand. So I've made a list (that I will keep updating while Autorank is developing) that explains all options individually.
 
-**NOTE:** _When you update Autorank to a newer version, the Settings config will not update automatically. This can result in options not being shown. If you want to change an option, you can always add it to your settings.yml. _ For a most recent version of the settings.yml, [click here](https://github.com/Armarr/Autorank-2/blob/master/Settings.yml).
+**NOTE:** _When you update Autorank to a newer version, the Settings config will not update automatically. This can result in options not being shown. If you want to change an option, you can always add it to your settings.yml._ For a most recent version of the settings.yml, [click here](https://github.com/Armarr/Autorank-2/blob/master/Settings.yml).
 ***
 
 ### Use advanced config
