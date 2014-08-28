@@ -130,6 +130,48 @@ A player with this permission will see warnings when they log in when Autorank f
 
 ***
 
+`autorank.convert.playerdata`
+
+A player with this permission will be able to convert the playerdata file to UUID format.
+
+***
+
+`autorank.convert.data`
+
+A player with this permission will be able to convert the data file to UUID format.
+
+***
+
+`autorank.help`
+
+A player with this permission will be able to view the help pages.
+
+***
+
+`autorank.leaderboard.exempt`
+
+A player with this permission will be exempted from the leaderboard.
+
+***
+
+`autorank.leaderboard.force`
+
+A player with this permission will be able to force-update the leaderboard with /ar leaderboard force.
+
+***
+
+`autorank.leaderboard.broadcast`
+
+A player with this permission will be able to broadcast the leaderboard with /ar leaderboard broadcast.
+
+***
+
+`autorank.track`
+
+A player with this permission will be able to view their progress with /ar track.
+
+***
+
 ## Commands
 
 `/ar check`
@@ -179,3 +221,9 @@ Sync Autorank's time with the time recorded by Stats.
 
 `/ar forcecheck <player>`
 This will let Autorank do a manual check on a player. This won't show any text so it is a silent check.
+
+`/ar convert <file>`
+Convert a file to UUID format. The file must either be playerdata or data.
+
+`/ar track #`
+Autorank will show you the progress of a requirement of yours.
