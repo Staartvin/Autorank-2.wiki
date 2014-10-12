@@ -1,5 +1,8 @@
 This is just a page stuffed with a few random tips and tricks that could help you.
 
+
+***
+
 ### Debug mode
 Sometimes, you need to enable debug mode so that a developer of Autorank can understand what's going on.
 How do you turn it on, though?
