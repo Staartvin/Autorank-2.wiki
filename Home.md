@@ -28,5 +28,6 @@ Although we test our builds a lot, some bugs might find a way through.
 * [Javadocs](http://62.131.38.74:8080/job/Autorank%20Beta/javadoc/)
 * [Development Server](http://62.131.38.74:8080/)
 * [What are the different requirements you can use with Autorank?] (https://github.com/Armarr/Autorank-2/blob/master/AdvancedConfig.yml#L84)
+* [Tips and tricks] (https://github.com/Armarr/Autorank-2/wiki/Little-tips-and-tricks)
 
 ***
