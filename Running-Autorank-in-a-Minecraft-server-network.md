@@ -23,7 +23,7 @@ You'll need a few things in order to get this working:
 If you meet all these requirements, then please read on.
 
 # How to configure Autorank network manager
-You'll need to change a few things in the Autorank advanced config.yml.
+You'll need to change a few things in the Autorank settings.yml.
 
 **Note:**
 You'll have to do this for all your servers (running Autorank) in your network!
