@@ -120,9 +120,9 @@ Algorithm:
 This is how Autorank functions for its options. As you can see,
 when the 'optional' option is left out, it will always be false.
 
+The last requirement is a 'blocks broken' requirement. You're pretty familiar with it already, but it uses some weird syntax. I would call it '**OR logic**'. Programmers probably already know what I mean by this, but if you don't understand it just yet, that's no biggie. **OR logic** allows you to implement a requirement that can have multiple required elements, but only one of them has to be passed to pass the complete requirement. If we take the example given in the SuperAdvancedConfig, you can see that there are two blocks closed of with parentheses, the '(' and ')' symbols. One block of these represents a single requirement. Blocks get seperated by a comma. If we examine the example given, we can see that there are two blocks. The first one is telling us to break 100 sandstone (of damage value 2) and the last one is telling us to break 100 web blocks (also with damage value 2).
 
-
-
+Autorank will interpret this as 'the player should break either 100 sandstone blocks **_OR_** 100 web blocks'. Only one of them has to be true for the player to pass the requirement.
 
 **Now to summarise:**
 
@@ -133,6 +133,7 @@ A player that is in the member group needs to:
 * have been in world_the_end at least once.
 * be in gamemode 0. (survival)
 * have at least 1 torch. (item id 50)
+* break at least 100 sandstone blocks **_OR_** 100 web blocks
 
 If he meets this requirements, he will be ranked up to Veteran and he'll get a few messages.
 
