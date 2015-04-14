@@ -32,7 +32,7 @@ It allows for simple ranking when a player has played for a certain amount of ti
 
 When a player first joins your server, you can set a default group with your permissions plugin. I use PEX as my Permissions plugin and I've set the group 'guest' as the default group. (Do note that Autorank won't default a player to a rank) 
 When a player would join your server and would be put in the guest group, after 1 hour they would be ranked up to member. 
-After 5 days of playtime, they would be VIP if they are still in the member group. If a moderator would player for 5 days, it will not put your moderator as a VIP. You get the point. 
+After 5 days of playtime, they would be VIP if they are still in the member group. If a moderator would play for 5 days, it will not put your moderator as a VIP. You get the point. 
 
 
 <a id="Advanced Config"></a>
