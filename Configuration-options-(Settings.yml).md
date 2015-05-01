@@ -53,3 +53,13 @@ When the server is started, Autorank will check for a lot of different libraries
 
 ### Show help command based on permission
 Some admins don't want players to see all the available commands when they perform /ar help. If this is set to true, players that perform /ar help will only see the commands available to them. If they don't have the permission to perform a certain command, it will not display this command on the help page.
+
+### use debug
+When debug is true, Autorank will output a lot of (otherwise) useless messages. When you are having a problem, sometimes the devs of Autorank will tell you to turn it on so that they can see what is going wrong.
+
+### allow infinite ranking
+By default this is false. This means that once players ranked up to a specific rank (let's say rank A), they can not rank up to it again. If for some reason you decide to manually change the rank of a player back to the previous one, he'll always be stuck on that rank as he cannot rank up to rank A anymore.
+
+### show warnings
+Whether Autorank has to show critical warnings.
+Leave this set to true. You can only change it to false when Autorank is giving you false warnings.
