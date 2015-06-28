@@ -15,5 +15,11 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |votes|Player needs to vote at least x times|%votes%|200|Needs to vote 200 times|**Stats required**, **Votifier required**
 |damage taken|Player needs to take at least x damage|%damage%|200|Needs to take at least 200 ticks of damage|**Stats required**
 |mobs killed|Player needs to kill at least x mobs (of x type)|amount;mob type|500;spider|Needs to kill at least 500 spiders.|If no _mob type_ is specified, any mob will count. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) is a list of mob types. You can also use _WITHER_SKELETON_, _CHARGED_CREEPER_, _SPIDER_JOCKEY_, _CHICKEN_JOCKEY_, _KILLER_RABBIT_ and _ELDER_GUARDIAN_. **Stats required**.
+|location|Player needs to be at a specific location|x;y;z;world;radius|10;65;10;world_nether;5|Needs to be within 5 blocks of x=10,y=65 and z=10 in world 'world_nether'.|
+|faction power|Player's faction needs to have at least x faction power|%faction power%|10|Needs to have 10 faction power.|**Factions required**
+|players killed|Player needs to kill at least x players.|%players killed%|100|Needs to kill 100 players (can be any)|**Stats required**
+|global time|Player has to be online for x amount of time on your global Minecraft server network|%d %h %m|60m|Needs to be online for a total of 60 minutes
+|total time|Player needs to be with the server for at least x amount of time|%d %h %m|50d 10h|Must have joined (for the first time) at least 50 days + 10 hours ago|
+|blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=train, 3=pig, 4=pig in train, 5=horse|**Stats required**
 
 **MORE TO COME**
