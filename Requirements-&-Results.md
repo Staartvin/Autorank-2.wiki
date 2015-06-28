@@ -11,7 +11,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |gamemode|Player needs to be in a specific gamemode|%gamemode%|1|Needs to be in creative. 0 = survival, 1 = creative, 2 = adventure mode|
 |has item|Player needs to have at least x amount of that item|id;amount;data;name;false/true|373;1;16461;Splash Potion of Waterbreathing|Needs to have a Splash Potion of Waterbreathing. Autorank will also show the name as specified (instead of the regular 'potion' name).|_Id_ is number of the item, see [this](http://hydra-media.cursecdn.com/minecraft.gamepedia.com/8/8c/DataValuesBeta.png). _amount_ is the amount of that item. _data_ (optional) is the extra data value. E.g. for coloured wool, you need to have different 'data' for the different colours. _name_ (optional) is the name that will be displayed in /ar check. Last parameter is optional as well. If true, the _name_ of the item must match for the requirement to be confirmed. When false, Autorank will only check if the item of the player matches the id, data and amount.|
 |blocks broken|Player needs to break at least x block (of x type).|id;amount;data;name|20;100|Needs to break 100 glass|_id_ is the id of the block to break. _amount_ is the amount of that block. _data_ is extra data for the block (i.e. coloured wool). _name_ is the name to show in /ar check. You can also only give an amount, and Autorank will check all total blocks. **Stats required**|
-|
-
+|blocks placed|Player needs to place at least x block (of x type).|id;amount;data;name|20;100|Needs to place 100 glass blocks|**Stats required**
+|votes|Player needs to vote at least x times|%votes%|200|Needs to vote 200 times|**Stats required**, **Votifier required**
 
 **MORE TO COME**
