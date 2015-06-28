@@ -14,6 +14,6 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |blocks placed|Player needs to place at least x block (of x type).|id;amount;data;name|20;100|Needs to place 100 glass blocks|**Stats required**
 |votes|Player needs to vote at least x times|%votes%|200|Needs to vote 200 times|**Stats required**, **Votifier required**
 |damage taken|Player needs to take at least x damage|%damage%|200|Needs to take at least 200 ticks of damage|**Requires Stats**
-|mobs killed|Player needs to kill at least x mobs (of x type)|amount;mob type|500;spider|Needs to kill at least 500 spiders.|If no _mob type_ is specified, any mob will count. [Here (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) is a list of mob types. You can also use **WITHER_SKELETON**, **CHARGED_CREEPER**, **SPIDER_JOCKEY**, **CHICKEN_JOCKEY**, **KILLER_RABBIT** and **ELDER_GUARDIAN**. **Stats required**.
+|mobs killed|Player needs to kill at least x mobs (of x type)|amount;mob type|500;spider|Needs to kill at least 500 spiders.|If no _mob type_ is specified, any mob will count. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) is a list of mob types. You can also use **WITHER_SKELETON**, **CHARGED_CREEPER**, **SPIDER_JOCKEY**, **CHICKEN_JOCKEY**, **KILLER_RABBIT** and **ELDER_GUARDIAN**. **Stats required**.
 
 **MORE TO COME**
