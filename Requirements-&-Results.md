@@ -31,4 +31,11 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |essentials geoip location|Player needs to be in a specific (real world) location|%country%|Netherlands|Needs to be in the Netherlands|**Essentials GeoIP required**|
 |in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)'s list of biomes.|
 
+
+## RESULTS
+
+
+
+
+
 **MORE TO COME**
