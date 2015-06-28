@@ -5,8 +5,12 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |time|Player needs x amount of time|%d %h %m|1d 1h 1m|Needs 1 day + 1 hour + 1m of play time|
-|exp|Player needs experience level x|%|20|Needs level 20|
-|money|Player needs x money|%|2000|Player needs 2000 money|Vault required|
+|exp|Player needs experience level x|%level%|20|Needs level 20|
+|money|Player needs x money|%money%|2000|Needs 2000 money|Vault required|
+|world|Player needs to be in world x|%world_name%|world_nether|Needs to be in world 'world_nether'|
+|gamemode|Player needs to be in a specific gamemode|%gamemode%|1|Needs to be in creative. 0 = survival, 1 = creative, 2 = adventure mode|
+|has item|Player needs to have at least x amount of that item|id;amount;data;name;false/true|_Id_ is number of the item, see [this](http://hydra-media.cursecdn.com/minecraft.gamepedia.com/8/8c/DataValuesBeta.png). _amount_ is the amount of that item. _data_ (optional) is the extra data value. E.g. for coloured wool, you need to have different 'data' for the different colours. _name_ (optional) is the name that will be displayed in /ar check. Last parameter is optional as well. If true, the _name_ of the item must match for the requirement to be confirmed. When false, Autorank will only check if the item of the player matches the id, data and amount.|373;1;16461;Splash Potion of Waterbreathing|Needs to have a Splash Potion of Waterbreathing. Autorank will also show the name as specified (instead of the regular 'potion' name).
+|blocks broken|Player needs to break at least x block (of x type).|id;amount;data;name|_id_ is the id of the block to break. _amount_ is the amount of that block. _data_ is extra data for the block (i.e. coloured wool). _name_ is the name to show in /ar check. You can also only give an amount, and Autorank will check all total blocks|20;100|Needs to break 100 glass|
 
 
 **MORE TO COME**
