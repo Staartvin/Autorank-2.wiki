@@ -13,5 +13,6 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |blocks broken|Player needs to break at least x block (of x type).|id;amount;data;name|20;100|Needs to break 100 glass|_id_ is the id of the block to break. _amount_ is the amount of that block. _data_ is extra data for the block (i.e. coloured wool). _name_ is the name to show in /ar check. You can also only give an amount, and Autorank will check all total blocks. **Stats required**|
 |blocks placed|Player needs to place at least x block (of x type).|id;amount;data;name|20;100|Needs to place 100 glass blocks|**Stats required**
 |votes|Player needs to vote at least x times|%votes%|200|Needs to vote 200 times|**Stats required**, **Votifier required**
+|damage taken|Player needs to take at least x damage|%damage%|200|Needs to take at least 200 ticks of damage|**Requires Stats**
 
 **MORE TO COME**
