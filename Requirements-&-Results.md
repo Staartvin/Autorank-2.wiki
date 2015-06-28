@@ -28,7 +28,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |fish caught|Player needs to catch at least x fish|%amount%|10|Needs to catch 10 fish|**Stats required**|
 |items crafted|Player needs to craft at least x items|%amount%|1000|Needs to craft 1000 items|**Stats required**|
 |times sheared|Player needs to shear x sheep|%amount%|2000|Needs to shear 2000 sheep|**Stats required**|
-|essentials geoip location|Player needs to be in a specific (real world) location|%world%|Netherlands|Needs to be in the Netherlands|**Essentials GeoIP required**|
+|essentials geoip location|Player needs to be in a specific (real world) location|%country%|Netherlands|Needs to be in the Netherlands|**Essentials GeoIP required**|
 |in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)'s list of biomes.|
 
 **MORE TO COME**
