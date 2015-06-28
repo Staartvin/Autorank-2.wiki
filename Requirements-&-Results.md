@@ -21,5 +21,14 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |global time|Player has to be online for x amount of time on your global Minecraft server network|%d %h %m|60m|Needs to be online for a total of 60 minutes
 |total time|Player needs to be with the server for at least x amount of time|%d %h %m|50d 10h|Must have joined (for the first time) at least 50 days + 10 hours ago|
 |blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=train, 3=pig, 4=pig in train, 5=horse|**Stats required**
+|worldguard region|Player must be in a specific WorldGuard region|%name of region%|TestRegion|Needs to be in region 'TestRegion'|**WorldGuard required**|
+|mcmmo skill level|Player needs to have at least x level in a certain skill|level;skill|100;mining|Needs to have level 100 in mining|**mcMMO required**|
+|mcmmo power level|Players needs to have power level x (power level = accumulated skill level)|%power level%|100|Needs to have power level 100|**mcMMO required**
+|permission|Player needs to have a specific permission|%permission%|some.random.permission|Needs to have permission 'some.random.permission'|
+|fish caught|Player needs to catch at least x fish|%amount%|10|Needs to catch 10 fish|**Stats required**|
+|items crafted|Player needs to craft at least x items|%amount%|1000|Needs to craft 1000 items|**Stats required**|
+|times sheared|Player needs to shear x sheep|%amount%|2000|Needs to shear 2000 sheep|**Stats required**|
+|essentials geoip location|Player needs to be in a specific (real world) location|%world%|Netherlands|Needs to be in the Netherlands|**Essentials GeoIP required**|
+|in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html))'s list of biomes.|
 
 **MORE TO COME**
