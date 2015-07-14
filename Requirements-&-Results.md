@@ -32,6 +32,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |times sheared|Player needs to shear x sheep|%amount%|2000|Needs to shear 2000 sheep|**Stats required**|
 |essentials geoip location|Player needs to be in a specific (real world) location|%country%|Netherlands|Needs to be in the Netherlands|**Essentials GeoIP required**|
 |in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)'s list of biomes.|
+|food eaten|Players need to eat specific kinds of food|amount;food type|10;BAKED_POTATO|Needs to eat 10 baked potatoes|Food type can be omitted. List of food types [here](https://github.com/Armarr/Autorank-2/wiki/Food-types).  **Stats required**|
 
 
 ## RESULTS
