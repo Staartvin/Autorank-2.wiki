@@ -58,5 +58,13 @@ If I would like to view the other path, I would need to do **_/ar view Member-co
 
 ## Changing the display name
 
+To change the display name of the ranking path, you'll need to go back to the AdvancedConfig and edit it.
+Example here:
 
+![Edited AdvancedConfig to use display name of ranking path](https://cdn.pbrd.co/images/2zbJKbeI.png)
 
+Now, when we restart the server and go in-game, this will be shown:
+
+![In-game screenshot of edited display name](https://cdn.pbrd.co/images/2zbRtWj2.png)
+
+That's it! You can now use **_/ar view bad guy_** and **_/ar choose bad guy_**.
