@@ -1,5 +1,9 @@
 As of Autorank **v3.6**, you can set up multiple ranking paths for one permission group. It's not very complicated, but it takes some learning to master. 
 
+
+***
+## Set up your config
+
 Let's say we currently have this situation:
 
 ![Start from here.](https://cdn.pbrd.co/images/2z8OgDi0.png)
@@ -22,3 +26,11 @@ This is how you set up an extra path for a rank in the config. It works the same
 ![SimpleConfig example](https://cdn.pbrd.co/images/2za97z50.png)
 
 The only catch for the SimpleConfig, is that you can only use time requirements, as that's only what the SimpleConfig allows.
+
+
+***
+## Check in-game
+
+We've set everything up in the config, now let's take a look in-game:
+
+
