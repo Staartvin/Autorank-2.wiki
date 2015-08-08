@@ -11,3 +11,8 @@ Now let's say you want to make a new group, and because all the players on your 
 It would be set up like this:
 
 ![New setup.](https://cdn.pbrd.co/images/2z9F7k2W.png)
+
+It might look a bit weird at first, but it works like we imagined just before.
+To make an extra path for a group, you'll need to add a new group, like you always do, but the name should be the original name + '-copy-' + something behind it to make it unique. 
+
+In this case I wanted to make a second path for the Member group, so I added the new group with the name 'Member', then '-copy-' and then a unique identifier, just a number. It can be any number. 
