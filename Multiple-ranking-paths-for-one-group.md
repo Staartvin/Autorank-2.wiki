@@ -45,4 +45,18 @@ When we do **_/ar view list_**, you'll see a list of available paths:
 
 ![In-game screenshot of /ar view list.](https://cdn.pbrd.co/images/2zb0ckvf.png)
 
-You can see that there are 2 options, just as we configured. You can either choose for the 'normal' Member requirements (play 5 hours, get specific item), OR you could choose the other path, called 'Member-copy-1'. You can do this with **_/ar choose 'path name'_**.
+You can see that there are 2 options, just as we configured. You can either choose for the 'normal' Member requirements (play 5 hours, get specific item), OR you could choose the other path, called 'Member-copy-1'. You can do this with **_/ar choose 'path name'_**. If the player is not sure what the requirements for a specific path are, he can always look them up with **_/ar view 'path name'_**. If I do **_/ar view Member_**, I'll get this:
+
+![Preview of Member path.](https://cdn.pbrd.co/images/2zbmyKMh.png)
+
+If I would like to view the other path, I would need to do **_/ar view Member-copy-1_**. This doesn't look very pleasing, however. Luckily, you can change the name that will be displayed when you do **_/ar view list_**, in the config. 
+
+
+***
+
+
+
+## Changing the display name
+
+
+
