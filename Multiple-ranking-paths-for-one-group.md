@@ -16,3 +16,9 @@ It might look a bit weird at first, but it works like we imagined just before.
 To make an extra path for a group, you'll need to add a new group, like you always do, but the name should be the original name + '-copy-' + something behind it to make it unique. 
 
 In this case I wanted to make a second path for the Member group, so I added the new group with the name 'Member', then '-copy-' and then a unique identifier, just a number. It can be any number. 
+
+This is how you set up an extra path for a rank in the config. It works the same way in the SimpleConfig:
+
+![SimpleConfig example](https://cdn.pbrd.co/images/2za97z50.png)
+
+The only catch for the SimpleConfig, is that you can only use time requirements, as that's only what the SimpleConfig allows.
