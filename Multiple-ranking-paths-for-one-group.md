@@ -2,6 +2,9 @@ As of Autorank **v3.6**, you can set up multiple ranking paths for one permissio
 
 
 ***
+
+
+
 ## Set up your config
 
 Let's say we currently have this situation:
@@ -29,6 +32,9 @@ The only catch for the SimpleConfig, is that you can only use time requirements,
 
 
 ***
+
+
+
 ## Check in-game
 
 We've set everything up in the config, now let's take a look in-game:
