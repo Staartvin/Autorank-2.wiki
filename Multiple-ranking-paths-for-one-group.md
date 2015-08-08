@@ -2,4 +2,4 @@ As of Autorank **v3.6**, you can set up multiple ranking paths for one permissio
 
 Let's say we currently have this situation:
 
-![](http://pasteboard.co/2z8OgDi0.png)
+![](https://cdn.pbrd.co/images/2z8OgDi0.png)
