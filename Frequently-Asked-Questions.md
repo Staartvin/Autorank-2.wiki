@@ -2,7 +2,7 @@ You might have problems with Autorank. Fear not, though, we have a FAQ set up fo
 This page has a list of frequently asked questions. Always search here before you post anything on the main page. 
 
 Index:
-* [https://github.com/Armarr/Autorank-2/wiki/Frequently-Asked-Questions#whenever-a-player-should-be-promoted-it-doesnt-but-it-does-perform-other-commands](Wrong commands performed)
+* [http://github.com/Armarr/Autorank-2/wiki/Frequently-Asked-Questions#whenever-a-player-should-be-promoted-it-doesnt-but-it-does-perform-other-commands](Wrong commands performed)
 
 
 ***
