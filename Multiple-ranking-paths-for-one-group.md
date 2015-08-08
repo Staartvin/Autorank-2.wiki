@@ -45,4 +45,4 @@ When we do **_/ar view list_**, you'll see a list of available paths:
 
 ![In-game screenshot of /ar view list.](https://cdn.pbrd.co/images/2zb0ckvf.png)
 
-You can see that there are 2 options, just as we configured. You can either choose for the 'normal' Member requirements (play 5 hours, get specific item), OR you could choose the other path, called 'Member-copy-1'. You can do this with **_/ar choose <path name>_** 
+You can see that there are 2 options, just as we configured. You can either choose for the 'normal' Member requirements (play 5 hours, get specific item), OR you could choose the other path, called 'Member-copy-1'. You can do this with **_/ar choose 'path name'_**.
