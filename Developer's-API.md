@@ -9,7 +9,7 @@ You probably came here because you wanted to implement support for your own plug
 * <a href="#2">Setting up connection</a>
 * <a href="#3">Start getting data</a>
 * <a href="#4">Autorank events</a>
-* <a href="#5">Custom requirements</a>
+* <a href="https://github.com/Armarr/Autorank-2/wiki/Developer's-API#custom-requirements">Custom requirements</a>
 
 ***
 <a id="1"></a>
