@@ -172,6 +172,60 @@ A player with this permission will be able to view their progress with /ar track
 
 ***
 
+`autorank.gset.self`
+
+Allows a player to use **/ar gset** on themself.
+
+***
+
+`autorank.gset.other`
+
+Allows a player to use **/ar gset** on other people.
+
+***
+
+`autorank.hooks`
+
+Allows a player to use **/ar hooks** to see all hooks that Autorank is connected to.
+
+***
+
+`autorank.gcheck`
+
+Allows a player to use **/ar gcheck** on itself or others.
+
+***
+
+`autorank.gadd`
+
+Allows a player to use **/ar gadd** on itself or others.
+
+***
+
+`autorank.view`
+
+Allows a player to use **/ar view** to preview rankup paths that they can choose.
+
+***
+
+`autorank.choose`
+
+Allows a player to use **/ar choose** to choose a rankup path.
+
+***
+
+`autorank.times`
+
+Allows a player to use **/ar times** to see their time statistics.
+
+***
+
+`autorank.times.others`
+
+Allows a player to use **/ar times <player>** to see time statistics of others.
+
+***
+
 ## Commands
 
 `/ar check`
@@ -227,3 +281,21 @@ Convert a file to UUID format. The file must either be playerdata or data.
 
 `/ar track #`
 Autorank will show you the progress of a requirement of yours.
+
+`/ar gset [player] [value]`
+Set the global time of a player.
+
+`/ar hooks`
+Autorank will show you a list of hooks that it is connected to.
+
+`/ar gadd [player] [value]`
+Add global time to a player.
+
+`/ar view <path name>`
+Autorank will show you what a particular path looks like.
+
+`/ar choose <path name>`
+Choose a specific path with this command.
+
+`/ar times <player>`
+Autorank will show time statistics about a particular player. (total time, time played today, weekly and monthly)
