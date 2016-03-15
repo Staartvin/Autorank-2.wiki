@@ -5,10 +5,10 @@ You probably came here because you wanted to implement support for your own plug
 ***
 
 ## Index
-* <a href="#1">Hooking into Autorank</a>
-* <a href="#2">Setting up connection</a>
-* <a href="#3">Start getting data</a>
-* <a href="#4">Autorank events</a>
+* <a href="https://github.com/Armarr/Autorank-2/wiki/Developer's-API#hooking-into-autorank">Hooking into Autorank</a>
+* <a href="https://github.com/Armarr/Autorank-2/wiki/Developer's-API#setting-up-connection">Setting up connection</a>
+* <a href="https://github.com/Armarr/Autorank-2/wiki/Developer's-API#start-getting-data">Start getting data</a>
+* <a href="https://github.com/Armarr/Autorank-2/wiki/Developer's-API#autorank-events">Autorank events</a>
 * <a href="https://github.com/Armarr/Autorank-2/wiki/Developer's-API#custom-requirements">Custom requirements</a>
 
 ***
