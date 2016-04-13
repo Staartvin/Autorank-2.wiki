@@ -1,7 +1,7 @@
 # Derankable Requirements
 Let's say you have a group where a player must have at least 1 million in-game money. You set up a group like this:
 
-![Example given](http://pasteboard.co/a8mqYYy.png)
+![Example given](blob:http%3A//pasteboard.co/ab1c6e25-4dbc-472c-b2af-ed868f1f3bc2)
 
 Now, you want it so that when a player gets below a 1 million money, he will demote to '_poor beggar_' again. This can be done with Autorank **3.7.4** and onwards. You'll have to set **allow deranking** and **infinite ranking** in the Settings.yml to true. Once you've done that, you can specify **per requirement** whether it should derank the player or not. If a player _does not_ meet a requirement that is 'derankable', he/she will be deranked to their previous group. To set a requirement to derankable, you'll have to add the derankable flag to any requirement you like. For example:
 
