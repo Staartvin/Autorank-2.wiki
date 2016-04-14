@@ -81,6 +81,6 @@ Lastly, you can also add commands that will be fired when a player is demoted. L
                   - more commands here
                   - and here
         results:
-            command: 'ping' #a harmless command to run if someone reachs your unreachable goal
+            command: 'ping'
 
 That's all! Have fun using Autorank!
