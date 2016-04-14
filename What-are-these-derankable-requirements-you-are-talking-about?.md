@@ -1,5 +1,6 @@
 # Derankable Requirements
 Let's say you have a group where a player must have at least 1 million in-game money. You set up a group like this:
+
     ```
     Poor beggar:
         requirements:
