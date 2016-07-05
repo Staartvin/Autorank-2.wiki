@@ -7,8 +7,8 @@ You can find a list of permissions plugins on dev.bukkit.org.
 ***
 
 # Index
-* Permissions
-* Commands
+* [Permissions](https://github.com/Armarr/Autorank-2/wiki/Permissions-&-commands#permissions)
+* [Commands](https://github.com/Armarr/Autorank-2/wiki/Permissions-&-commands#commands)
 
 ## Permissions
 
