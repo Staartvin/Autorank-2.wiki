@@ -1,4 +1,4 @@
-Permissions are a way of giving players the ability to do certain things. You don't want everyone to be able to shutdown your server. That is where a permissions plugin comes in. It allows you to set up an advanced way of telling players what they are able to do and what they can't do. There are a lot permission plugins.
+Permissions are a way of giving players the ability to do certain things. You don't want everyone to be able to shutdown your server. That is where a permissions plugin comes in. It allows you to set up an advanced way of telling players what they are able to do and what they can't do. There are a lot of permission plugins.
 
 A few in no particular order: **PermissionsEx**, **GroupManager**, **bPermissions**, **zPermissions**, **PermissionsBukkit**, etc.
 
@@ -132,7 +132,7 @@ A player with this permission will see warnings when they log in when Autorank f
 
 `autorank.convert.playerdata`
 
-A player with this permission will be able to convert the playerdata file to UUID format.
+A player with this permission will be able to convert the player data file to UUID format.
 
 ***
 
@@ -174,7 +174,7 @@ A player with this permission will be able to view their progress with /ar track
 
 `autorank.gset.self`
 
-Allows a player to use **/ar gset** on themself.
+Allows a player to use **/ar gset** on themselves.
 
 ***
 
@@ -204,13 +204,13 @@ Allows a player to use **/ar gadd** on itself or others.
 
 `autorank.view`
 
-Allows a player to use **/ar view** to preview rankup paths that they can choose.
+Allows a player to use **/ar view** to preview rank up paths that they can choose.
 
 ***
 
 `autorank.choose`
 
-Allows a player to use **/ar choose** to choose a rankup path.
+Allows a player to use **/ar choose** to choose a rank up path.
 
 ***
 
@@ -250,7 +250,7 @@ Remove [value] from [player]'s time
 Check [player]'s global playtime
 
 `/ar help <page>`
-Show a the help pages
+Show the help pages
 
 `/ar reload`
 Reload the plugin
@@ -268,7 +268,10 @@ Shows debug information
 Complete a requirement at this moment
 
 `/ar sync`
-Sync MySQL database with server. (Use only one time per server)
+Sync MySQL database with the server. (Use only one time per server)
+
+`/ar sync reverse`
+Sync Data.yml with MySQL database. All the times from the MySQL server are requested and will override the data.yml.
 
 `/ar syncstats`
 Sync Autorank's time with the time recorded by Stats.
@@ -277,7 +280,7 @@ Sync Autorank's time with the time recorded by Stats.
 This will let Autorank do a manual check on a player. This won't show any text so it is a silent check.
 
 `/ar convert <file>`
-Convert a file to UUID format. The file must either be playerdata or data.
+Convert a file to UUID format. The file must either be player data or data.
 
 `/ar track #`
 Autorank will show you the progress of a requirement of yours.
@@ -299,3 +302,6 @@ Choose a specific path with this command.
 
 `/ar times <player>`
 Autorank will show time statistics about a particular player. (total time, time played today, weekly and monthly)
+
+`/ar hooks`
+Show what plugins Autorank is connected to.
