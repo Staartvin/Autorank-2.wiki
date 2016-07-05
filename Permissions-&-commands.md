@@ -253,28 +253,28 @@ Check [player]'s global playtime
 Show the help pages
 
 `/ar reload`
-Reload the plugin
+Reload Autorank
 
 `/ar import`
-Import old data
+Import old data from another data.yml
 
 `/ar archive <minimum>`
-Delete all data that is under the given minimum time (clear data from inactive players)
+Delete all data that is under the given minimum time (to clear data from inactive players)
 
 `/ar debug`
-Shows debug information
+Shows debug information of Autorank: will create a debug file.
 
 `/ar complete #`
 Complete a requirement at this moment
 
 `/ar sync`
-Sync MySQL database with the server. (Use only one time per server)
+Sync MySQL database with the server (Use only one time per server). Autorank will get the times of the data.yml and will add it to the time in the MySQL database. 
 
 `/ar sync reverse`
 Sync Data.yml with MySQL database. All the times from the MySQL server are requested and will override the data.yml.
 
 `/ar syncstats`
-Sync Autorank's time with the time recorded by Stats.
+Sync Autorank's time with the time recorded by another plugin.
 
 `/ar forcecheck <player>`
 This will let Autorank do a manual check on a player. This won't show any text so it is a silent check.
