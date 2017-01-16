@@ -1,1 +1,1 @@
-Test
+Since Autorank 4.0, this wiki has been changed quite a lot. If you do not feel at home as of now, please click here.
