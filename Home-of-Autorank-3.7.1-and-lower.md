@@ -1,6 +1,6 @@
 # Autorank Wiki
 
-Welcome to the old Autorank wiki. You are probably familiar with this one. Since Autorank 4.0, I've updated the wiki to show both documentation for version 3.7.1 or lower and for 4.0 and up. This part of the wiki is dedicated to older versions of Autorank.
+_Welcome to the old Autorank wiki. You are probably familiar with this one. Since Autorank 4.0, I've updated the wiki to show both documentation for version 3.7.1 or lower and for 4.0 and up. This part of the wiki is dedicated to older versions of Autorank._
 
 **What is Autorank?**
 
