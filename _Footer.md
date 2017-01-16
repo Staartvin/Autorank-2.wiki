@@ -1,1 +1,1 @@
-I want a list of all pages!
+[I want to go back to the start!](https://github.com/Armarr/Autorank-2/wiki)
