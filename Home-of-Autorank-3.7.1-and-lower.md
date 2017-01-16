@@ -1,6 +1,6 @@
 # Autorank Wiki
 
-Welcome to the Autorank wiki.
+Welcome to the old Autorank wiki. You are probably familiar with this one. Since Autorank 4.0, I've updated the wiki to show both documentation for version 3.7.1 or lower and for 4.0 and up. This part of the wiki is dedicated to older versions of Autorank.
 
 Autorank is an automatic ranking plugin that allows you to set rank-ups that have requirements. You can create requirements that make certain a player has at least x amount of money or x minutes played.
 
