@@ -2,10 +2,10 @@
 
 Welcome to the Autorank wiki. What can I help you with?
 I've made several categories that have different questions. Here is a list of categories:
-- [test](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#workings-of-autorank)
--
--
--
+- [Workings of Autorank](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#workings-of-autorank)
+- [Configuring files](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#configuring-files)
+- [Storing data](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#storing-data)
+- [Bugs & Troubleshooting](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#bugs--troubleshooting)
 
 ***
 
@@ -30,7 +30,7 @@ I've made several categories that have different questions. Here is a list of ca
 
 ***
 
-## Bugs & Troubleshoot
+## Bugs & Troubleshooting
 - I found a bug! Where can I report it?
 - I'm having troubles with Autorank! _HELP ME!!_
 
