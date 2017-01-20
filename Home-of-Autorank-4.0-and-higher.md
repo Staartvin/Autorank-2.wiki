@@ -31,7 +31,7 @@ I've made several categories that have different questions. Here is a list of ca
 ***
 
 ## Bugs & Troubleshooting
-- I found a bug! Where can I report it?
+- (I found a bug! Where can I report it?)[https://github.com/Armarr/Autorank-2/wiki/Reporting-bugs]
 - I'm having troubles with Autorank! _HELP ME!!_
 
 _This wiki will keep expanding if need be._
