@@ -1,0 +1,37 @@
+# Autorank Wiki
+
+Welcome to the Autorank wiki. What can I help you with?
+I've made several categories that have different questions. Here is a list of categories:
+-
+-
+-
+-
+
+***
+
+## Workings of Autorank
+- How does Autorank work?
+- What third-party plugins does Autorank support?
+- What do I need to run Autorank?
+
+***
+
+## Configuring files
+- How do I configure the Paths.yml file?
+    - What requirements or results can I use in the paths?
+- How do I configure any other file of Autorank?
+
+***
+
+## Storing data
+- What data does Autorank store?
+- How does Autorank store its data?
+- I have multiple servers that I want my players to accumulate play time on. How can I do this with Autorank?
+
+***
+
+## Bugs & Troubleshoot
+- I found a bug! Where can I report it?
+- I'm having troubles with Autorank! _HELP ME!!_
+
+_This wiki will keep expanding if need be._
