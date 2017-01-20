@@ -2,7 +2,7 @@
 
 Welcome to the Autorank wiki. What can I help you with?
 I've made several categories that have different questions. Here is a list of categories:
--
+- [test](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#workings-of-autorank)
 -
 -
 -
