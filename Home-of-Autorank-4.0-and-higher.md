@@ -32,6 +32,8 @@ I've made several categories that have different questions. Here is a list of ca
 ***
 
 ## Upgrading from previous versions
+- How do I upgrade from Autorank 3.7.1 (or lower) to Autorank 4.0 (or above)?
+- What changed from Autorank 4.0?
 
 ***
 
