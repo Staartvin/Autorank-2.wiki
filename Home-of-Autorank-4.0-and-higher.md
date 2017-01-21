@@ -6,6 +6,7 @@ I've made several categories that have different questions. Here is a list of ca
 - [Configuring files](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#configuring-files)
 - [Storing data](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#storing-data)
 - [Upgrading from previous versions](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#upgrading-from-previous-versions)
+- [Developers & API](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#developers--api)
 - [Bugs & Troubleshooting](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#bugs--troubleshooting)
 
 ***
