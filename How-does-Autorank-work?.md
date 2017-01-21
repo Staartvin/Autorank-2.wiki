@@ -16,7 +16,10 @@ You are running a roleplaying server where every player is part of Olympic marat
 
 **_The dynasty server:_**
 
-Let's say you are building a server where people are born (a.k.a. spawned) in a profession. They then have to traverse down their career ladder to get to the highest rank that is available in their profession tree. You can have paths based on what group you are in. You can have Bakers that need to bake 50 breads before they can rank up, or Miners that need to mine 100 gold, or Builders that need to place at least 500 blocks. Your creativity is not limited!
+Let's say you are building a server where people are born (a.k.a. spawned) in a profession. They then have to traverse down their career ladder to get to the highest rank that is available in their profession tree. You can have paths based on what group you are in. You can have Bakers that need to bake 50 breads before they can rank up, or Miners that need to mine 100 gold, or Builders that need to place at least 500 blocks. The sky is the limit!
 
+**_The Achievement server:_**
+
+Autorank can also check what achievements a player already obtained. You could use this to create a server where players are rewarded on the number of achievements they have completed. An example could be a Prestige-like system.
 
 
