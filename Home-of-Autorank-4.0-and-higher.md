@@ -37,6 +37,12 @@ I've made several categories that have different questions. Here is a list of ca
 
 ***
 
+## Developers & API
+- Hey man, cool plugin! How can I retrieve or send data to Autorank?
+- Where can I find the source code or Javadocs?
+
+***
+
 ## Bugs & Troubleshooting
 - [I found a bug! Where can I report it?](https://github.com/Armarr/Autorank-2/wiki/Reporting-bugs)
 - I'm having troubles with Autorank! _HELP ME!!_
