@@ -6,6 +6,7 @@ I've made several categories that have different questions. Here is a list of ca
 - [Configuring files](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#configuring-files)
 - [Storing data](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#storing-data)
 - [Bugs & Troubleshooting](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#bugs--troubleshooting)
+- [Upgrading from previous versions](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#upgrading-from-previous-versions)
 
 ***
 
@@ -27,6 +28,10 @@ I've made several categories that have different questions. Here is a list of ca
 - What data does Autorank store?
 - How does Autorank store its data?
 - I have multiple servers that I want my players to accumulate play time on. How can I do this with Autorank?
+
+***
+
+## Upgrading from previous versions
 
 ***
 
