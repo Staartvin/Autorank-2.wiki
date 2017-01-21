@@ -10,7 +10,7 @@ I've made several categories that have different questions. Here is a list of ca
 ***
 
 ## Workings of Autorank
-- How does Autorank work?
+- [How does Autorank work?](https://github.com/Armarr/Autorank-2/wiki/How-does-Autorank-work%3F)
 - What third-party plugins does Autorank support?
 - What do I need to run Autorank?
 
