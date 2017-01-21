@@ -51,4 +51,4 @@ I've made several categories that all tackle different questions. Each question 
 - [I found a bug! Where can I report it?](https://github.com/Armarr/Autorank-2/wiki/Reporting-bugs)
 - I'm having troubles with Autorank! _HELP ME!!_
 
-_This wiki will be expandned if need be._
+_This wiki will be expanded if need be._
