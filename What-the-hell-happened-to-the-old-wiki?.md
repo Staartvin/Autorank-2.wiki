@@ -1,4 +1,4 @@
-### Dude, where did the old wiki go to?
+#### Dude, where did the old wiki go to?
 Yup, I know, there's been quite some changes around here. As of Autorank 4.0, the inner functionalities were changed in such a major way that I decided to revamp the current wiki. Besides, it was cluttered anyway. Currently, I'm changing the wiki to support both information for admins that run Autorank 3.7.1 (or lower) and Autorank 4.0 (or higher). 
 
 #### Bring me back to the old wiki!
