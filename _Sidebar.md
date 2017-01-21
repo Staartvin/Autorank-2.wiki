@@ -1,1 +1,1 @@
-Since Autorank 4.0, this wiki has been changed quite a lot. If you do not feel at home as of now, please click here.
+Since Autorank 4.0, this wiki has been changed quite a lot. If you do not feel at home as of now, please [click here](https://github.com/Armarr/Autorank-2/wiki/What-the-hell-happened-to-the-old-wiki%3F).
