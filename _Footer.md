@@ -1,1 +1,1 @@
-[I want to go back to the start!](https://github.com/Armarr/Autorank-2/wiki)
+[Bring me back to the homepage!](https://github.com/Armarr/Autorank-2/wiki)
