@@ -1,6 +1,6 @@
 # Autorank Wiki
 
-_This wiki is still under construction. When you find ~~dead mice~~ missing pages, it is likely I haven't finished those yet. If you want to view the outdated - but somewhat relevant - wiki for older version, click [here](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-3.7.1-and-lower)._
+_This wiki is still under construction. When you find ~~dead mice~~ missing pages, it is likely I haven't finished those yet. If you want to view the outdated - but somewhat relevant - wiki for older versions, click [here](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-3.7.1-and-lower)._
 
 
 Welcome to the Autorank wiki. What can I help you with?
