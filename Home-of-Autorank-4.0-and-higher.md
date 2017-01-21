@@ -13,7 +13,7 @@ I've made several categories that have different questions. Here is a list of ca
 ## Workings of Autorank
 - [How does Autorank work?](https://github.com/Armarr/Autorank-2/wiki/How-does-Autorank-work%3F)
 - [What third-party plugins does Autorank support?](https://github.com/Armarr/Autorank-2/wiki/What-third-party-plugins-does-Autorank-support%3F)
-- What do I need to run Autorank?
+- [What do I need to run Autorank?](https://github.com/Armarr/Autorank-2/wiki/What-do-I-need-to-run-Autorank%3F)
 
 ***
 
