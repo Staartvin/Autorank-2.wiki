@@ -234,4 +234,4 @@ Running a marathon:
         money: 10000
 ```
 
-Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', [since we need unique names for each requirement/prerequisite/result](Having multiple requirements/prerequisites/results with the same name). Note that **you cannot add results to a prerequisite**, as there are already results being performed when the path is chosen!
+Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', [since we need unique names for each requirement/prerequisite/result](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name). Note that **you cannot add results to a prerequisite**, as there are already results being performed when the path is chosen!
