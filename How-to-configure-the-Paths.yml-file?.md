@@ -2,7 +2,7 @@ The Paths.yml file is the most important file of Autorank. This file is used to 
 
 Without further ado, let's get started!
 
-# The basics
+# The Basics
 
 As you probably know, Autorank works with paths. Each path has prerequisites, requirements, and results. Players can choose paths they like. However, a player can only 'choose' a path if he meets the prerequisites. When that's the case, the player choice will be 'locked in' and he will be able to complete the next stage of the path. It is important to know that Autorank only allows **players to have one active path** at all times. Once a player has chosen an active path, he will need to meet the requirements to get the results. 
 
@@ -10,3 +10,5 @@ Think of the marathon server example; we could make a path that rewards players 
 
 Now, just to refreshen your mind, here's a general overview of the Autorank path system:
 ![How does Autorank work?](https://cdn.pbrd.co/images/oOVoNvZII.png)
+
+# The Implementation
