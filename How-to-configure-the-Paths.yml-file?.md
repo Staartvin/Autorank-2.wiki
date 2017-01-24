@@ -72,5 +72,5 @@ Running a marathon:
         money: 10000
 ```
 
-I added a new option called 'upon choosing': think of this as the results that are performed when a player chooses for a path with **/ar choose <pathname>**. You can see that I added a 'command' result that performs a command. The _&p_ parameter can be used to specify the player's name (the one that is choosing the path).
+I added a new section called 'upon choosing': think of this as the results that are performed when a player chooses for a path with **/ar choose <pathname>**. You can see that I added a 'command' result that performs a command. The _&p_ parameter can be used to specify the player's name (the one that is choosing the path).
 
