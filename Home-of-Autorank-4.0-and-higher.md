@@ -22,9 +22,9 @@ I've made several categories that all tackle different questions. Each question 
 ***
 
 ## Configuring files
-- How do I configure the Paths.yml file?
-    - What requirements or results can I use in the paths?
-- How do I configure any other file of Autorank?
+- [How do I configure the Paths.yml file?](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F)
+    - [What requirements or results can I use in the paths?](https://github.com/Armarr/Autorank-2/wiki/Requirements-&-Results)
+- [How do I configure any other file of Autorank?](https://github.com/Armarr/Autorank-2/wiki/How-do-I-configure-any-file-of-Autorank%3F)
 
 ***
 
