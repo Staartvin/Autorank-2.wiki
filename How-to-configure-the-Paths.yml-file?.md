@@ -177,7 +177,7 @@ Running a marathon:
 
 Now I've combined both options together for the _mcmmo skill level_ requirement.
 
-#### Having multiple requirements/prerequisites/results with the same name
+#### Having multiple requirements or results with the same name
 
 You know, we added an optional requirement that requires that players need an acrobatics level of at least 20 to participate in the marathon. However, since athletes like to experiment with their bodies and strange (illegal) chemicals, we also want our runners to know a little bit about alchemy! 'No sweat Staartvin, we just add a new _mcmmo skill level_ requirement!'. That's right ... well almost! 
 
