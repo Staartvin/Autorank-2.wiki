@@ -8,6 +8,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
 - [Improvements](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#improvements)
     - [Multiple requirements / prerequisites / results](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#multiple-prerequisitesrequirements)
     - [Running results when choosing a path](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#running-results-when-choosing-a-path)
+    - [Adding a display name to a path](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#adding-a-display-name-to-a-path)
 
 Without further ado, let's get started!
 
