@@ -47,7 +47,7 @@ Running a marathon:
 
 As you can see, it's quite easy to add new prerequisites. This works in this same way for requirements and results! To choose the 'Running a marathon' path, players need to be in the _Participants_ rank and they should have at least 100 money (any valuta). However, currently, Autorank only **checks** if you have 100 money, but it does not subtract from the player's balance! Read on to fix this issue.
 
-#### Running results on meeting a requirement/prerequisite
+#### Running results when choosing a path
 So let's remove some money from the player's balance and also give him a nice welcome message:
 
 ```YAML
