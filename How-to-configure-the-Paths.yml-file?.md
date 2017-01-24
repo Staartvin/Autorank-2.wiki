@@ -174,3 +174,29 @@ Now I've combined both options together for the _mcmmo skill level_ requirement.
 #### Adding results to a specific requirement
 
 Remember that we have two ways of performing results? We can perform results by using the [_upon choosing_](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#running-results-when-choosing-a-path) section and when a path is completed with the [_results_](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#improvements) section. Well, there is actually yet another way to perform results!
+
+Since running a marathon is an exhausting task, the runners may need some extra encouragement during the race. Let's give them a heartfelt message if they are halfway the race. Autorank allows you to define results that are performed when a player _**completes**_ a specific requirement. We can add a requirement that sends a message when the player has walked over 500 blocks! Here's how I would do it:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: Member
+        money: 100
+        mcmmo skill level: 20;acrobatics
+            options:
+                optional: true
+    upon choosing:
+        command: 'eco take &p 100'
+        message: 'You are now participating in a marathon!'
+    requirements:
+        blocks moved1: 500;0
+            results:
+                message: 'You can do it &p, you're halfway there!'
+        blocks moved2: 1000;0
+            options:
+                auto complete: false
+    results:
+        money: 10000
+```
+
+Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', since we need unique names for each requirement/prerequisite/result.
