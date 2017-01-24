@@ -45,6 +45,7 @@ Autorank is pretty smart! It tracks many different types of movement, not only w
 
 # Improvements
 #### Multiple prerequisites/requirements
+
 It's nice to learn the basics and then implement a real-life model, but by now you only learned the very basics. Autorank is very powerful if you know how to use it properly! Let's extend our current model of a marathon path to include a sign-up fee. It would look more or less like this:
 
 ```YAML
@@ -61,6 +62,7 @@ Running a marathon:
 As you can see, it's quite easy to add new prerequisites. This works in this same way for requirements and results! To choose the 'Running a marathon' path, players need to be in the _Participants_ rank and they should have at least 100 money (any valuta). However, currently, Autorank only **checks** if you have 100 money, but it does not subtract from the player's balance! Read on to fix this issue.
 
 #### Running results when choosing a path
+
 So let's remove some money from the player's balance and also give him a nice welcome message:
 
 ```YAML
@@ -102,6 +104,7 @@ Running a marathon:
 A player can now perform **/ar choose marathon** to choose this path!
 
 #### Using the 'optional' option
+
 As I've said earlier, Autorank can be very powerful when you know how to use it! I'll show you what I mean.
 Running a marathon is difficult. It's also dangerous if you're not trained well. Let's put an extra prerequisite on our marathon path: we only want players to be able to choose this path if they are fit enough. Hence, we want them to have an 'acrobatics' level (of mcMMO) of at least 20. However, we still want untrained players to participate if they think they are up to it. How do we create such an optional prerequisite? Here's how to do it:
 
@@ -125,6 +128,7 @@ Running a marathon:
 Quite straightforward isn't it? We just added a 'mcmmo skill level' requirement and added an option to make it optional. We can do this for any prerequisite or requirement! By default, any requirement or prerequisite is not optional. Optional prerequisites will never be considered for completing or choosing a path (as they are optional), but it can be used as a guideline for players. Later on, I'll also show you a more meaningful way of using this optional option. 
 
 #### Using the 'auto complete' option
+
 Let's say that I chose the marathon path, but I still need to complete the 'blocks moved' requirement. By default, Autorank will check every 5 minutes whether a player meets his requirements or prerequisites (this can be changed in the Settings.yml). Hence, Autorank will check every 5 minutes whether I walked 1000 blocks or not. If Autorank sees that I passed my requirement or prerequisite, it will mark it as _completed_ automatically. In most cases, this is what you want: you don't have to check the requirement yourself which means less work for you as an administrator!
 
 However, in some cases, you do not want this functionality. Sometimes you want players to perform some action before this requirement is considered as 'done'. Let's say we built a finish line with pressure plates at the end of the marathon track. We want this 'blocks moved' requirement to be checked only if they pass the finish line! Well, Autorank has got you covered. We can disable the auto-completion of requirement (or prerequisites) so that the player has to perform the **/ar complete** command after which Autorank will check his requirements. We can then hook up the pressure plates to a command block to perform the command for that player if he touches it. Here's how to do it:
@@ -171,6 +175,35 @@ Running a marathon:
 ```
 
 Now I've combined both options together for the _mcmmo skill level_ requirement.
+
+#### Having multiple requirements/prerequisites/results with the same name
+
+You know, we added an optional requirement that requires that players need an acrobatics level of at least 20 to participate in the marathon. However, since athletes like to experiment with their bodies and strange (illegal) chemicals, we also want our runners to know a little bit about alchemy! 'No sweat Staartvin, we just add a new _mcmmo skill level_ requirement!'. That's right ... well almost! 
+
+Unfortunately, the YAML format enforces this rule that **you cannot have duplicate names**. This means that when we add a new 'mcmmo skill level' requirement, it will conflict with the already existing 'mcmmo skill level' requirement as it has the same name! Luckily, I've developed a way around this: instead of just using the requirement name, also put a digit behind the name, like this: _mcmmo skill level2_. It can be any digit, it doesn't have to in the correct order. You can also do _mcmmo skill level 309821098302198_ (although that doesn't look that well in your file, but oh well). So, here's how I would do it:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: Participants
+        money: 100
+        mcmmo skill level: 20;acrobatics
+            options:
+                optional: true
+                auto complete: false
+        mcmmo skill level 2: 10;alchemy
+    upon choosing:
+        command: 'eco take &p 100'
+        message: 'You are now participating in a marathon!'
+    requirements:
+        blocks moved: 1000;0
+            options:
+                auto complete: false
+    results:
+        money: 10000
+```
+
+There you go! That works like a charm. Test it out and see for yourself :)
 
 #### Adding results to a specific requirement
 
