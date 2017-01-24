@@ -4,6 +4,7 @@ The Paths.yml file is the most important file of Autorank. This file is used to 
 If you want to skip ahead to any of the chapters, here's a neat list:
 - [The Basics](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#the-basics)
 - [Implementation](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#implementation)
+    - [List of requirements and results](https://github.com/Armarr/Autorank-2/wiki/Requirements-&-Results)
 - [Improvements](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#improvements)
     - [Multiple requirements / prerequisites / results](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#multiple-prerequisitesrequirements)
     - [Running results when choosing a path](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#running-results-when-choosing-a-path)
