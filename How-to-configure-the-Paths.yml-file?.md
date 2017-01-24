@@ -9,6 +9,8 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Multiple requirements / prerequisites / results](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#multiple-prerequisitesrequirements)
     - [Running results when choosing a path](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#running-results-when-choosing-a-path)
     - [Adding a display name to a path](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#adding-a-display-name-to-a-path)
+    - [Using the 'optional' option](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#using-the-optional-option)
+    - [Using the 'auto complete' option](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#using-the-auto-complete-option)
 
 Without further ado, let's get started!
 
@@ -98,7 +100,7 @@ Running a marathon:
 
 A player can now perform **/ar choose marathon** to choose this path!
 
-#### Using the optional option
+#### Using the 'optional' option
 As I've said earlier, Autorank can be very powerful when you know how to use it! I'll show you what I mean.
 Running a marathon is difficult. It's also dangerous if you're not trained well. Let's put an extra prerequisite on our marathon path: we only want players to be able to choose this path if they are fit enough. Hence, we want them to have an 'acrobatics' level (of mcMMO) of at least 20. However, we still want untrained players to participate if they think they are up to it. How do we create such an optional prerequisite? Here's how to do it:
 
