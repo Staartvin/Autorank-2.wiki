@@ -180,7 +180,7 @@ Since running a marathon is an exhausting task, the runners may need some extra 
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Member
+        in group: Participants
         money: 100
         mcmmo skill level: 20;acrobatics
             options:
