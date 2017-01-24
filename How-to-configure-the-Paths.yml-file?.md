@@ -75,6 +75,8 @@ Running a marathon:
 
 I added a new section called 'upon choosing': think of this as the results that are performed when a player chooses for a path with **/ar choose <pathname>**. You can use the same results as in the 'results' section. Hence, I added a 'command' result that performs a command. The _&p_ parameter can be used to specify the player's name (the one that is choosing the path).
 
+#### Adding a display name to a path
+
 We've made some nice changes, but it's still fairly inconvenient to type **/ar choose Running a marathon** to choose the path. Luckily, Autorank has a nice trick up its sleeve; you can specify a display name for a path. When a display name is specified, Autorank will display that name instead of the 'internal name'. Here's an example where I added a display name:
 
 ```YAML
