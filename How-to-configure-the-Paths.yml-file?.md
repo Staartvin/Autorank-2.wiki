@@ -33,11 +33,14 @@ Okay, so now that we've got the basics down, let's dive right into the action; h
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
+        in group: 
+            value: Participants
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
     results:
-        money: 10000
+        money: 
+            value: 10000
 ```
 
 Read through the example and see if you can understand it. Does it make sense? I feel as if it almost reads a bit like English! You can see that we defined a new path called 'Running a marathon'. It has one prerequisite, namely 'in group'. Pretty self-explanatory. Next up we have the 'blocks moved' requirement. It looks okay, but what does the ';0' behind the '1000' mean? 
@@ -52,12 +55,16 @@ It's nice to learn the basics and then implement a real-life model, but by now y
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
-        money: 100
+        in group: 
+            value: Participants
+        money: 
+            value: 100
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
     results:
-        money: 10000
+        money: 
+            value: 10000
 ```
 
 As you can see, it's quite easy to add new prerequisites. This works in this same way for requirements and results! To choose the 'Running a marathon' path, players need to be in the _Participants_ rank and they should have at least 100 money (any valuta). However, currently, Autorank only **checks** if you have 100 money, but it does not subtract from the player's balance! Read on to fix this issue.
@@ -69,15 +76,21 @@ So let's remove some money from the player's balance and also give him a nice we
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
-        money: 100
+        in group: 
+            value: Participants
+        money: 
+            value: 100
     upon choosing:
-        command: 'eco take &p 100'
-        message: 'You are now participating in a marathon!'
+        command: 
+            value: 'eco take &p 100'
+        message: 
+            value: 'You are now participating in a marathon!'
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
     results:
-        money: 10000
+        money: 
+            value: 10000
 ```
 
 I added a new section called 'upon choosing': think of this as the results that are performed when a player chooses for a path with **/ar choose <pathname>**. You can use the same results as in the 'results' section. Hence, I added a 'command' result that performs a command. The _&p_ parameter can be used to specify the player's name (the one that is choosing the path).
@@ -89,15 +102,21 @@ We've made some nice changes, but it's still fairly inconvenient to type **/ar c
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
-        money: 100
+        in group: 
+            value: Participants
+        money: 
+            value: 100
     upon choosing:
-        command: 'eco take &p 100'
-        message: 'You are now participating in a marathon!'
+        command: 
+            value: 'eco take &p 100'
+        message: 
+            value: 'You are now participating in a marathon!'
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
     results:
-        money: 10000
+        money: 
+            value: 10000
     options:
         display name: 'Marathon'
 ```
@@ -112,18 +131,27 @@ Running a marathon is difficult. It's also dangerous if you're not trained well.
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
-        money: 100
-        mcmmo skill level: 20;acrobatics
+        in group: 
+            value: Participants
+        money: 
+            value: 100
+        mcmmo skill level: 
+            value: 20;acrobatics
             options:
                 optional: true
     upon choosing:
-        command: 'eco take &p 100'
-        message: 'You are now participating in a marathon!'
+        command: 
+            value: 'eco take &p 100'
+        message: 
+            value: 'You are now participating in a marathon!'
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
     results:
-        money: 10000
+        money: 
+            value: 10000
+    options:
+        display name: 'Marathon'
 ```
 
 Quite straightforward isn't it? We just added a 'mcmmo skill level' requirement and added an option to make it optional. We can do this for any prerequisite or requirement! By default, any requirement or prerequisite is not optional. Optional prerequisites will never be considered for completing or choosing a path (as they are optional), but it can be used as a guideline for players. Later on, I'll also show you a more meaningful way of using this optional option. 
@@ -137,42 +165,60 @@ However, in some cases, you do not want this functionality. Sometimes you want p
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
-        money: 100
-        mcmmo skill level: 20;acrobatics
+        in group: 
+            value: Participants
+        money: 
+            value: 100
+        mcmmo skill level: 
+            value: 20;acrobatics
             options:
                 optional: true
     upon choosing:
-        command: 'eco take &p 100'
-        message: 'You are now participating in a marathon!'
+        command: 
+            value: 'eco take &p 100'
+        message: 
+            value: 'You are now participating in a marathon!'
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
             options:
                 auto complete: false
     results:
-        money: 10000
+        money: 
+            value: 10000
+    options:
+        display name: 'Marathon'
 ```
 
-Again, pretty straightforward eh? By default, every requirement or prerequisite will auto complete. Putting 'auto complete: true' is therefore redundant. **Note that you can also combine the _optional_ and _auto complete_ options together, like this:**
+Again, pretty straightforward eh? By default, every requirement or prerequisite will auto complete. Putting 'auto complete: true' is, therefore, redundant. **Note that you can also combine the _optional_ and _auto complete_ options together, like this:**
 
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
-        money: 100
-        mcmmo skill level: 20;acrobatics
+        in group: 
+            value: Participants
+        money: 
+            value: 100
+        mcmmo skill level: 
+            value: 20;acrobatics
             options:
                 optional: true
                 auto complete: false
     upon choosing:
-        command: 'eco take &p 100'
-        message: 'You are now participating in a marathon!'
+        command: 
+            value: 'eco take &p 100'
+        message: 
+            value: 'You are now participating in a marathon!'
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
             options:
                 auto complete: false
     results:
-        money: 10000
+        money: 
+            value: 10000
+    options:
+        display name: 'Marathon'
 ```
 
 Now I've combined both options together for the _mcmmo skill level_ requirement.
@@ -186,22 +232,32 @@ Unfortunately, the YAML format enforces this rule that **you cannot have duplica
 ```YAML
 Running a marathon:
     prerequisites:
-        in group: Participants
-        money: 100
-        mcmmo skill level: 20;acrobatics
+        in group: 
+            value: Participants
+        money: 
+            value: 100
+        mcmmo skill level: 
+            value: 20;acrobatics
             options:
                 optional: true
                 auto complete: false
-        mcmmo skill level 2: 10;alchemy
+        mcmmo skill level 2: 
+            value: 10;alchemy
     upon choosing:
-        command: 'eco take &p 100'
-        message: 'You are now participating in a marathon!'
+        command: 
+            value: 'eco take &p 100'
+        message: 
+            value: 'You are now participating in a marathon!'
     requirements:
-        blocks moved: 1000;0
+        blocks moved: 
+            value: 1000;0
             options:
                 auto complete: false
     results:
-        money: 10000
+        money: 
+            value: 10000
+    options:
+        display name: 'Marathon'
 ```
 
 There you go! That works like a charm. Test it out and see for yourself :)
@@ -213,6 +269,39 @@ Remember that we have two ways of performing results? We can perform results by 
 Since running a marathon is an exhausting task, the runners may need some extra encouragement during the race. Let's give them a heartfelt message if they are halfway the race. Autorank allows you to define results that are performed when a player _**completes**_ a specific requirement. We can add a requirement that sends a message when the player has walked over 500 blocks! Here's how I would do it:
 
 ```YAML
+Running a marathon:
+    prerequisites:
+        in group: 
+            value: Participants
+        money: 
+            value: 100
+        mcmmo skill level: 
+            value: 20;acrobatics
+            options:
+                optional: true
+                auto complete: false
+        mcmmo skill level 2: 
+            value: 10;alchemy
+    upon choosing:
+        command: 
+            value: 'eco take &p 100'
+        message: 
+            value: 'You are now participating in a marathon!'
+    requirements:
+        blocks moved 1: 
+            value: 500;0
+            results:
+                message: 
+                    value: 'You can do it &p, you're halfway there!'
+        blocks moved 2: 
+            value: 1000;0
+            options:
+                auto complete: false
+    results:
+        money: 
+            value: 10000
+    options:
+        display name: 'Marathon'
 Running a marathon:
     prerequisites:
         in group: Participants
