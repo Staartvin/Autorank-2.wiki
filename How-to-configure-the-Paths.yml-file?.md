@@ -200,4 +200,4 @@ Running a marathon:
         money: 10000
 ```
 
-Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', since we need unique names for each requirement/prerequisite/result.
+Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', since we need unique names for each requirement/prerequisite/result. Note that **you cannot add results to a prerequisite**, as there are already results being performed when the path is chosen!
