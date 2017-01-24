@@ -173,4 +173,4 @@ Now I've combined both options together for the _mcmmo skill level_ requirement.
 
 #### Adding results to a specific requirement
 
-Remember that we have two ways of performing results? We can perform results by using the [_upon choosing_](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#using-the-auto-complete-option) section and when a path is completed with the _results_ section. Well, there is actually yet another way to perform results!
+Remember that we have two ways of performing results? We can perform results by using the [_upon choosing_](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#running-results-when-choosing-a-path) section and when a path is completed with the [_results_](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#improvements) section. Well, there is actually yet another way to perform results!
