@@ -98,3 +98,73 @@ Running a marathon:
 
 A player can now perform **/ar choose marathon** to choose this path!
 
+#### Using the optional option
+As I've said earlier, Autorank can be very powerful when you know how to use it! I'll show you what I mean.
+Running a marathon is difficult. It's also dangerous if you're not trained well. Let's put an extra prerequisite on our marathon path: we only want players to be able to choose this path if they are fit enough. Hence, we want them to have an 'acrobatics' level (of mcMMO) of at least 20. However, we still want untrained players to participate if they think they are up to it. How do we create such an optional prerequisite? Here's how to do it:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: Participants
+        money: 100
+        mcmmo skill level: 20;acrobatics
+            options:
+                optional: true
+    upon choosing:
+        command: 'eco take &p 100'
+        message: 'You are now participating in a marathon!'
+    requirements:
+        blocks moved: 1000;0
+    results:
+        money: 10000
+```
+
+Quite straightforward isn't it? We just added a 'mcmmo skill level' requirement and added an option to make it optional. We can do this for any prerequisite or requirement! By default, any requirement or prerequisite is not optional. Optional prerequisites will never be considered for completing or choosing a path (as they are optional), but it can be used as a guideline for players. Later on, I'll also show you a more meaningful way of using this optional option. 
+
+#### Using the 'auto complete' option
+Let's say that I chose the marathon path, but I still need to complete the 'blocks moved' requirement. By default, Autorank will check every 5 minutes whether a player meets his requirements or prerequisites (this can be changed in the Settings.yml). Hence, Autorank will check every 5 minutes whether I walked 1000 blocks or not. If Autorank sees that I passed my requirement or prerequisite, it will mark it as _completed_ automatically. In most cases, this is what you want: you don't have to check the requirement yourself which means less work for you as a moderator!
+
+However, in some cases, you do not want this functionality. Sometimes you want players to perform some action before this requirement is considered as 'done'. Let's say we built a finish line with pressure plates at the end of the marathon track. We want this 'blocks moved' requirement to be checked only if they pass the finish line! Well, Autorank has got you covered. We can disable the auto-completion of requirement (or prerequisites) so that the player has to perform the **/ar complete** command after which Autorank will check his requirements. Here's how to do it:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: Participants
+        money: 100
+        mcmmo skill level: 20;acrobatics
+            options:
+                optional: true
+    upon choosing:
+        command: 'eco take &p 100'
+        message: 'You are now participating in a marathon!'
+    requirements:
+        blocks moved: 1000;0
+            options:
+                auto complete: false
+    results:
+        money: 10000
+```
+
+Again, pretty straightforward eh? By default, every requirement or prerequisite will auto complete. Putting 'auto complete: true' is therefore redundant. **Note that you can also combine the _optional_ and _auto complete_ options together, like this:**
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: Participants
+        money: 100
+        mcmmo skill level: 20;acrobatics
+            options:
+                optional: true
+                auto complete: false
+    upon choosing:
+        command: 'eco take &p 100'
+        message: 'You are now participating in a marathon!'
+    requirements:
+        blocks moved: 1000;0
+            options:
+                auto complete: false
+    results:
+        money: 10000
+```
+
+Now I've combined both options together for the _mcmmo skill level_ requirement.
