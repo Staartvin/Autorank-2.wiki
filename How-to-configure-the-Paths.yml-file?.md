@@ -13,7 +13,7 @@ If you still can't follow, maybe [this explanation](https://github.com/Armarr/Au
 Now, just to refreshen your mind, here's a general overview of the Autorank path system:
 ![How does Autorank work?](https://cdn.pbrd.co/images/oOVoNvZII.png)
 
-# The Implementation
+# Implementation
 Okay, so now that we've got the basics down, let's dive right into the action; how do we put this great idea (of a marathon) into an actual implementation? That's where the Paths.yml file comes into action. Instead of dragging you through a process of slowly learning the syntax, I'll provide an example of how we can put the marathon idea (see example above) into text:
 
 ```YAML
