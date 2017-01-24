@@ -1,0 +1,10 @@
+Autorank has many files and folders and so it can seem very daunting when first scrolling through the folders of Autorank. However, don't be scared, it's actually rather easy. Click a file below to learn more about it. If it is not in this list, you should not configure it!
+
+- Paths.yml
+- Settings.yml
+- Lang.yml
+
+Files/folders that **should not be altered**:
+- internalprops.yml
+- PlayerData.yml
+- the data folder
