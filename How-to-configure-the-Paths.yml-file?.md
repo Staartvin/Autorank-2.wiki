@@ -302,25 +302,6 @@ Running a marathon:
             value: 10000
     options:
         display name: 'Marathon'
-Running a marathon:
-    prerequisites:
-        in group: Participants
-        money: 100
-        mcmmo skill level: 20;acrobatics
-            options:
-                optional: true
-    upon choosing:
-        command: 'eco take &p 100'
-        message: 'You are now participating in a marathon!'
-    requirements:
-        blocks moved1: 500;0
-            results:
-                message: 'You can do it &p, you're halfway there!'
-        blocks moved2: 1000;0
-            options:
-                auto complete: false
-    results:
-        money: 10000
 ```
 
 Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', [since we need unique names for each requirement/prerequisite/result](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name). Note that **you cannot add results to a prerequisite**, as there are already results being performed when the path is chosen!
