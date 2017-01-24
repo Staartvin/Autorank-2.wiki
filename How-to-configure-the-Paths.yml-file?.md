@@ -29,3 +29,40 @@ Running a marathon:
 Read through the example and see if you can understand it. Does it make sense? I feel as if it almost reads a bit like English! You can see that we defined a new path called 'Running a marathon'. It has one prerequisite, namely 'in group'. Pretty self-explanatory. Next up we have the 'blocks moved' requirement. It looks okay, but what does the ';0' behind the '1000' mean? 
 
 Autorank is pretty smart! It tracks many different types of movement, not only walking. In this case, the zero represents a type of movement; namely walking. You can use 1 (for moving with a boat), 2 (riding in a minecart), 3 (moving with a pig), etc. For _**a list of requirements and a detailed explanation**_, look at [this page](https://github.com/Armarr/Autorank-2/wiki/Requirements-&-Results).
+
+# Improvements
+#### Multiple prerequisites/requirements
+It's nice to learn the basics and then implement a real-life model, but by now you only learned the very basics. Autorank is very powerful if you know how to use it properly! Let's extend our current model of a marathon path to include a sign-up fee. It would look more or less like this:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: Participants
+        money: 100
+    requirements:
+        blocks moved: 1000;0
+    results:
+        money: 10000
+```
+
+As you can see, it's quite easy to add new prerequisites. This works in this same way for requirements and results! To choose the 'Running a marathon' path, players need to be in the _Participants_ rank and they should have at least 100 money (any valuta). However, currently, Autorank only **checks** if you have 100 money, but it does not subtract from the player's balance! Read on to fix this issue.
+
+#### Running results on meeting a requirement/prerequisite
+So let's remove some money from the player's balance and also give him a nice welcome message:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: Participants
+        money: 100
+    upon choosing:
+        command: 'eco take &p 100'
+        message: 'You are now participating in a marathon!'
+    requirements:
+        blocks moved: 1000;0
+    results:
+        money: 10000
+```
+
+I added a new option called 'upon choosing': think of this as the results that are performed when a player chooses for a path with **/ar choose <pathname>**.
+
