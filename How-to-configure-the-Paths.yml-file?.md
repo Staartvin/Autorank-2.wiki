@@ -82,9 +82,9 @@ Running a marathon:
             value: 100
     upon choosing:
         command: 
-            value: 'eco take &p 100'
+            value: "eco take &p 100"
         message: 
-            value: 'You are now participating in a marathon!'
+            value: "You are now participating in a marathon!"
     requirements:
         blocks moved: 
             value: 1000;0
@@ -108,9 +108,9 @@ Running a marathon:
             value: 100
     upon choosing:
         command: 
-            value: 'eco take &p 100'
+            value: "eco take &p 100"
         message: 
-            value: 'You are now participating in a marathon!'
+            value: "You are now participating in a marathon!"
     requirements:
         blocks moved: 
             value: 1000;0
@@ -118,7 +118,7 @@ Running a marathon:
         money: 
             value: 10000
     options:
-        display name: 'Marathon'
+        display name: "Marathon"
 ```
 
 A player can now perform **/ar choose marathon** to choose this path!
@@ -141,9 +141,9 @@ Running a marathon:
                 optional: true
     upon choosing:
         command: 
-            value: 'eco take &p 100'
+            value: "eco take &p 100"
         message: 
-            value: 'You are now participating in a marathon!'
+            value: "You are now participating in a marathon!"
     requirements:
         blocks moved: 
             value: 1000;0
@@ -151,7 +151,7 @@ Running a marathon:
         money: 
             value: 10000
     options:
-        display name: 'Marathon'
+        display name: "Marathon"
 ```
 
 Quite straightforward isn't it? We just added a 'mcmmo skill level' requirement and added an option to make it optional. We can do this for any prerequisite or requirement! By default, any requirement or prerequisite is not optional. Optional prerequisites will never be considered for completing or choosing a path (as they are optional), but it can be used as a guideline for players. Later on, I'll also show you a more meaningful way of using this optional option. 
@@ -175,9 +175,9 @@ Running a marathon:
                 optional: true
     upon choosing:
         command: 
-            value: 'eco take &p 100'
+            value: "eco take &p 100"
         message: 
-            value: 'You are now participating in a marathon!'
+            value: "You are now participating in a marathon!"
     requirements:
         blocks moved: 
             value: 1000;0
@@ -187,7 +187,7 @@ Running a marathon:
         money: 
             value: 10000
     options:
-        display name: 'Marathon'
+        display name: "Marathon"
 ```
 
 Again, pretty straightforward eh? By default, every requirement or prerequisite will auto complete. Putting 'auto complete: true' is, therefore, redundant. **Note that you can also combine the _optional_ and _auto complete_ options together, like this:**
@@ -206,9 +206,9 @@ Running a marathon:
                 auto complete: false
     upon choosing:
         command: 
-            value: 'eco take &p 100'
+            value: "eco take &p 100"
         message: 
-            value: 'You are now participating in a marathon!'
+            value: "You are now participating in a marathon!"
     requirements:
         blocks moved: 
             value: 1000;0
@@ -218,7 +218,7 @@ Running a marathon:
         money: 
             value: 10000
     options:
-        display name: 'Marathon'
+        display name: "Marathon"
 ```
 
 Now I've combined both options together for the _mcmmo skill level_ requirement.
@@ -245,9 +245,9 @@ Running a marathon:
             value: 10;alchemy
     upon choosing:
         command: 
-            value: 'eco take &p 100'
+            value: "eco take &p 100"
         message: 
-            value: 'You are now participating in a marathon!'
+            value: "You are now participating in a marathon!"
     requirements:
         blocks moved: 
             value: 1000;0
@@ -257,7 +257,7 @@ Running a marathon:
         money: 
             value: 10000
     options:
-        display name: 'Marathon'
+        display name: "Marathon"
 ```
 
 There you go! That works like a charm. Test it out and see for yourself :)
@@ -284,15 +284,15 @@ Running a marathon:
             value: 10;alchemy
     upon choosing:
         command: 
-            value: 'eco take &p 100'
+            value: "eco take &p 100"
         message: 
-            value: 'You are now participating in a marathon!'
+            value: "You are now participating in a marathon!"
     requirements:
         blocks moved 1: 
             value: 500;0
             results:
                 message: 
-                    value: 'You can do it &p, you're halfway there!'
+                    value: "You can do it &p, you're halfway there!"
         blocks moved 2: 
             value: 1000;0
             options:
@@ -301,7 +301,7 @@ Running a marathon:
         money: 
             value: 10000
     options:
-        display name: 'Marathon'
+        display name: "Marathon"
 ```
 
 Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', [since we need unique names for each requirement/prerequisite/result](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name). Note that **you cannot add results to a prerequisite**, as there are already results being performed when the path is chosen!
