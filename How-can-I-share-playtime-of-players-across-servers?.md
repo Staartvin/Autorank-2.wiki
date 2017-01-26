@@ -1,4 +1,4 @@
-## The Basics
+## The basics
 Autorank normally stores data of a player on a local file. Therefore, if you have multiple servers all running Autorank, each server will have local data files. Now let's say you have multiple servers where it doesn't matter what server the player plays on, he will always accumulate time. That's actually possible with Autorank!
 
 ## How do I set that up?
