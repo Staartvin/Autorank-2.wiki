@@ -232,8 +232,8 @@ Check your own status
 `/ar check [player]`
 Check [player]'s status
 
-`/ar leaderboard`
-Show the leaderboard
+`/ar leaderboard <type>`
+Show the leaderboard of a specific type
 
 `/ar set [player] [value]`
 Set [player]'s time to [value]
@@ -251,25 +251,25 @@ Check [player]'s global playtime
 Show the help pages
 
 `/ar reload`
-Reload Autorank
+Reload Autorank's files
 
 `/ar import`
-Import old data from another data.yml
+Import old data from another database
 
 `/ar archive <minimum>`
-Delete all data that is under the given minimum time (to clear data from inactive players)
+Delete all data that is under the given minimum time (in minutes) (to clear data from inactive players)
 
 `/ar debug`
 Shows debug information of Autorank: will create a debug file.
 
 `/ar complete #`
-Complete a requirement at this moment
+Complete a requirement
 
 `/ar sync`
 Sync MySQL database with the server (Use only one time per server). Autorank will get the times of the data.yml and will add it to the time in the MySQL database. 
 
 `/ar sync reverse`
-Sync Data.yml with MySQL database. All the times from the MySQL server are requested and will override the data.yml.
+Sync the local database with MySQL database. All the times from the MySQL server are requested and will override the local database
 
 `/ar syncstats`
 Sync Autorank's time with the time recorded by another plugin.
@@ -278,7 +278,7 @@ Sync Autorank's time with the time recorded by another plugin.
 This will let Autorank do a manual check on a player. This won't show any text so it is a silent check.
 
 `/ar convert <file>`
-Convert a file to UUID format. The file must either be player data or data.
+Convert a file to UUID format. The file must either be playerdata or data.
 
 `/ar track #`
 Autorank will show you the progress of a requirement of yours.
@@ -301,5 +301,5 @@ Choose a specific path with this command.
 `/ar times <player>`
 Autorank will show time statistics about a particular player. (total time, time played today, weekly and monthly)
 
-`/ar hooks`
-Show what plugins Autorank is connected to.
+`/ar reset <player> <action>`
+Reset the data of a given player (either their progress or their chosen path).
