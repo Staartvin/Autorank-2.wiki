@@ -31,7 +31,7 @@ I've made several categories that all tackle different questions. Each question 
 ## Storing data
 - [What data does Autorank store?](https://github.com/Armarr/Autorank-2/wiki/What-data-does-Autorank-store%3F)
 - [How does Autorank store its data?](https://github.com/Armarr/Autorank-2/wiki/What-data-does-Autorank-store%3F#how-does-it-store-the-data)
-- I have multiple servers that I want my players to accumulate play time on. How can I do this with Autorank?
+- [I have multiple servers that I want my players to accumulate play time on. How can I do this with Autorank?](https://github.com/Armarr/Autorank-2/wiki/How-can-I-share-playtime-of-players-across-servers%3F)
 
 ***
 
