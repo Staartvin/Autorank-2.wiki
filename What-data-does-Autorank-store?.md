@@ -8,5 +8,5 @@ Autorank stores a few different types of data. It basically stores anything rela
 ### How can I see that data?
 You can use the **/ar times** command to see your data. You can also look at each leaderboard (total time, daily, weekly, monthly).
 
-### How does it store the date?
+### How does it store the data?
 That's actually quite simple! Autorank stores the UUID of a player and then its playtime. Since player names can change, Autorank also stores the player name of each UUID. When you are performing a command that requires a player name, like /ar check <name>, Autorank will use its library of UUIDs to look up the UUID.
