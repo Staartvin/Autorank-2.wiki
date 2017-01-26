@@ -6,7 +6,7 @@ _This wiki is still under construction. When you find ~~dead mice~~ missing page
 Welcome to the Autorank wiki. What can I help you with?
 I've made several categories that all tackle different questions. Each question is put under some category. Here is a list of categories:
 - [Workings of Autorank](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#workings-of-autorank)
-    - [Permissions & Commands](https://github.com/Armarr/Autorank-2/wiki/Permissions-&-commands#commands)
+    - [Permissions & commands](https://github.com/Armarr/Autorank-2/wiki/Permissions-&-commands#commands)
 - [Configuring files](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#configuring-files)
 - [Storing data](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#storing-data)
 - [Upgrading from previous versions](https://github.com/Armarr/Autorank-2/wiki/Home-of-Autorank-4.0-and-higher#upgrading-from-previous-versions)
