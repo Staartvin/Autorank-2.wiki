@@ -16,3 +16,36 @@ Normally when a player chooses a path, he can complete requirements one by one. 
 Values: any positive integer
 
 Autorank will check every x minutes whether a player meets his requirements. This option allows you to change the interval between which Autorank will check. 
+
+### use time of
+Values: [Autorank/Stats/OnTime/Statz]
+
+By default, Autorank will use its own players' time. However, if you want Autorank to use a third party plugin for timekeeping, that's fine too.
+
+### leaderboard layout
+Values: any string
+
+Here you can change the layout of the leaderboard.
+Parameters you can use:
+- &r : Ranking in the leaderboard
+- &p : Player name
+- &m : Minutes (with full days and full hours not counted)
+- &h : Hours (with full days not counted)
+- &d : Days
+- &tm : Total amount of minutes
+- &th : Total amount of hours
+
+### leaderboard length
+Values: any positive integer
+
+This option is used to control the number of players the leaderboard will show.
+
+### check command layout
+Values: any string
+
+You can change the layout of the /ar check command.
+Parameters you can use:
+- &p: name of the player
+- &time: time played by the player
+- &path: path the player chose
+- &reqs: requirements the player has to complete
