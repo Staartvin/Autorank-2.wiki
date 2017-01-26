@@ -224,6 +224,12 @@ Allows a player to use **/ar times <player>** to see time statistics of others.
 
 ***
 
+`autorank.reset`
+
+Allows a player to reset another players data: basically using the **/ar reset** command.
+
+***
+
 ## Commands
 
 `/ar check`
