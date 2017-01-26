@@ -2,7 +2,7 @@ Autorank has many files and folders and so it can seem very daunting when first 
 
 - [Paths.yml](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F)
 - [Settings.yml](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Settings.yml%3F)
-- Lang.yml
+- [Lang.yml](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Lang.yml-file%3F)
 
 Files/folders that **should not be altered**:
 - internalprops.yml
