@@ -308,6 +308,7 @@ Running a marathon:
 Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', [since we need unique names for each requirement/prerequisite/result](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name). Note that **you cannot add results to a prerequisite**, as there are already results being performed when the path is chosen!
 
 #### Make a requirement world specific
+
 Sometimes you want a requirement to only hold on a specific world. When we go back to the marathon example, you probably want the Marathon to be accessible on only one world. If no world is specified, all worlds are valid for that requirement.
 Here's a simple example:
 
@@ -344,3 +345,28 @@ Running a marathon:
         display name: "Marathon"
 ```
 It's pretty simple, the prerequisites are now world specific!
+
+#### Allow a player to complete a path multiple times
+By default, once a player has completed a Path, he is prohibited from choosing that path again. In the case of our marathon path, a player can only participate (and finish) a marathon once. If you want players to be able to do path many times, you can add an 'infinite path' option, like this:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: 
+            value: Participants
+            options:
+                world: marathonworld
+    upon choosing:
+        message: 
+            value: "You are now participating in a marathon!"
+    requirements:
+        blocks moved: 
+            value: 500;0
+    results:
+        money: 
+            value: 10000
+    options:
+        display name: "Marathon"
+        infinite pathing: true
+```
+At the bottom, you can see the new option in action. That's all there is to it.
