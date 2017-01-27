@@ -370,4 +370,4 @@ Running a marathon:
         display name: "Marathon"
         infinite pathing: true
 ```
-At the bottom, you can see the new option in action. That's all there is to it.
+At the bottom, you can see the new option in action. That's all there is to it. Note that the 'upon choosing' results will only be performed the first time a player chooses this path.
