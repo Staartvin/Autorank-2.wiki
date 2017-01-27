@@ -305,3 +305,41 @@ Running a marathon:
 ```
 
 Okay, this might be confusing right now. We added a new requirement 'blocks moved1', that waits for a player to walk 500 blocks and then sends him a message. I've renamed the original 'blocks moved' requirement to 'blocks moved2', [since we need unique names for each requirement/prerequisite/result](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name). Note that **you cannot add results to a prerequisite**, as there are already results being performed when the path is chosen!
+
+#### Make a requirement world specific
+Sometimes you want a requirement to only hold on a specific world. When we go back to the marathon example, you probably want the Marathon to be accessible on only one world. If no world is specified, all worlds are valid for that requirement.
+Here's a simple example:
+
+```YAML`
+Running a marathon:
+    prerequisites:
+        in group: 
+            value: Participants
+            options:
+                world: marathonworld
+        money: 
+            value: 100
+            options:
+                world: marathonworld
+        mcmmo skill level: 
+            value: 10;alchemy
+            options:
+                world: marathonworld
+    upon choosing:
+        command: 
+            value: "eco take &p 100"
+        message: 
+            value: "You are now participating in a marathon!"
+    requirements:
+        blocks moved: 
+            value: 500;0
+            results:
+                message: 
+                    value: "You can do it &p, you're halfway there!"
+    results:
+        money: 
+            value: 10000
+    options:
+        display name: "Marathon"
+```
+It's pretty simple, the prerequisites are now world specific!
