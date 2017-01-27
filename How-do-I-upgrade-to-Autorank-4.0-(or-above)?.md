@@ -1,4 +1,4 @@
-Since this wiki has just been updated and Autorank 4.0 has just been released, you probably want to know how to convert from your old version of Autorank 3.* to Autorank 4.0 (or above). It's important to note that **you can only update from Autorank 3.7 (and up) to Autorank 4.0 (and up). **
+Since this wiki has just been updated and Autorank 4.0 has just been released, you probably want to know how to convert from your old version of Autorank 3.* to Autorank 4.0 (or above). It's important to note that **you can only update from Autorank 3.7 (and up) to Autorank 4.0 (and up).**
 
 ## How do I upgrade?
 It's relatively simple. When you Autorank 4 for the first time, it will try to migrate data from your previous format to the new format. It will do this automatically and Autorank will tell you specifically what failed and what went successfully. Here's an example of what the console would look like if everything went according to plan.
