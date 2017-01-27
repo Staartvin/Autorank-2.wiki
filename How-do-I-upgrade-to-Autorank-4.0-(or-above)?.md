@@ -18,3 +18,6 @@ That's it! Now you're set for using Autorank 4.
 
 ## A last note
 As of Autorank 4.0, it uses a **Paths.yml** file instead of an AdvancedConfig.yml and SimpleConfig.yml. You can remove these files if you'd like. 
+
+## It is still not working!
+When you're still stuck, you can contact me on Spigot or create a ticket on Github (better option) to get customized support.
