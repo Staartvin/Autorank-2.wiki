@@ -14,6 +14,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Having multiple requirements/prerequisites/results with the same name](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name)
     - [Adding results to a specific requirement](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#adding-results-to-a-specific-requirement)
     - [Make a requirement world specific](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#make-a-requirement-world-specific)
+    - [Allow a player to complete a path multiple times](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#allow-a-player-to-complete-a-path-multiple-times)
 
 Without further ado, let's get started!
 
