@@ -311,7 +311,7 @@ Okay, this might be confusing right now. We added a new requirement 'blocks move
 Sometimes you want a requirement to only hold on a specific world. When we go back to the marathon example, you probably want the Marathon to be accessible on only one world. If no world is specified, all worlds are valid for that requirement.
 Here's a simple example:
 
-```YAML`
+```YAML
 Running a marathon:
     prerequisites:
         in group: 
