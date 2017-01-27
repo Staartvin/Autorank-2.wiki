@@ -9,4 +9,4 @@ Autorank 4 has changed quite a lot. If you're familiar with Autorank, then I hav
     - And many more, take a look at [this page!](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F)
 - Quite some bugs have been squashed!
 
-If you want to transfer your old Autorank version to the new Autorank 4.0, [read this](https://github.com/Armarr/Autorank-2/wiki/How-do-I-upgrade-to-Autorank-4.0-(or-above)%3F).
+**If you want to transfer your old Autorank version to the new Autorank 4.0, [read this](https://github.com/Armarr/Autorank-2/wiki/How-do-I-upgrade-to-Autorank-4.0-(or-above)%3F).**
