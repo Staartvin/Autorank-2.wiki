@@ -1,6 +1,6 @@
 Do you want to know how to configure the configuration files? It's not that hard!
 
-_If you're running version 4 or higher, please refer to [this document]() instead._
+_If you're running version 4 or higher, please refer to [this document](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F) instead._
 
 ***
 
