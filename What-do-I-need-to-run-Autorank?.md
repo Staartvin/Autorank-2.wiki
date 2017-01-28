@@ -8,4 +8,4 @@ Autorank is currently being developed for Spigot **1.11**.
 
 Most requirements also need Statz. See this flowchart:
 
-[![Do I need Statz?](https://proxy.spigotmc.org/af04cc1c669eda7497e810988cb690111f918d9c?url=https%3A%2F%2Fcdn.pbrd.co%2Fimages%2FefDzxMyM0.png)]
+![Do I need Statz?](https://proxy.spigotmc.org/af04cc1c669eda7497e810988cb690111f918d9c?url=https%3A%2F%2Fcdn.pbrd.co%2Fimages%2FefDzxMyM0.png)
