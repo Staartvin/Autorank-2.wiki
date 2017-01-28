@@ -5,3 +5,7 @@ Autorank is originally a [Bukkit](https://dev.bukkit.org/projects/autorank) plug
 To run Autorank, you'll need a Spigot/Bukkit server and at least Java 7. For a list of third-party plugins that Autorank supports, click [here](https://github.com/Armarr/Autorank-2/wiki/What-third-party-plugins-does-Autorank-support%3F).
 
 Autorank is currently being developed for Spigot **1.11**.
+
+Most requirements also need Statz. See this flowchart:
+
+[![Do I need Statz?](https://proxy.spigotmc.org/af04cc1c669eda7497e810988cb690111f918d9c?url=https%3A%2F%2Fcdn.pbrd.co%2Fimages%2FefDzxMyM0.png)]
