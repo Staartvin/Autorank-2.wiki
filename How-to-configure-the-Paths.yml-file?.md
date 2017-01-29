@@ -371,3 +371,33 @@ Running a marathon:
         infinite pathing: true
 ```
 At the bottom, you can see the new option in action. That's all there is to it. Note that the 'upon choosing' results will only be performed the first time a player chooses this path.
+
+#### Automatically assign a path to a player
+By default, a player has to explicitly choose a path by performing the **/ar choose** command. I can imagine that you want some paths to be automatically assigned to a player. Well, I've got you covered here (again)! Autorank can assign a path to a player if he meets the prerequisites of that path. However, it's not that easy. You can imagine that when there are multiple paths available to choose from, Autorank has to make some kind of decision. That's why there are priorities! Each path has a default priority of 1, which you can change. Priorities are positive integers, where a larger value means a higher priority. If a path has a higher priority than other path, the former will be assigned to the player.
+
+Here's a detailed pseudo-algorithm of how Autorank decides what path to assign to a player:
+1. kdjasj
+2. adslkjsad
+3. test
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: 
+            value: Participants
+            options:
+                world: marathonworld
+    upon choosing:
+        message: 
+            value: "You are now participating in a marathon!"
+    requirements:
+        blocks moved: 
+            value: 500;0
+    results:
+        money: 
+            value: 10000
+    options:
+        display name: "Marathon"
+        infinite pathing: true
+```
+At the bottom, you can see the new option in action. That's all there is to it. Note that the 'upon choosing' results will only be performed the first time a player chooses this path.
