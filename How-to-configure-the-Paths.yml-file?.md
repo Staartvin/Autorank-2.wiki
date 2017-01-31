@@ -349,6 +349,7 @@ Running a marathon:
 It's pretty simple, the prerequisites are now world specific!
 
 #### Allow a player to complete a path multiple times
+
 By default, once a player has completed a Path, he is prohibited from choosing that path again. In the case of our marathon path, a player can only participate (and finish) a marathon once. If you want players to be able to do path many times, you can add an 'infinite path' option, like this:
 
 ```YAML
@@ -374,6 +375,7 @@ Running a marathon:
 At the bottom, you can see the new option in action. That's all there is to it. Note that the 'upon choosing' results will only be performed the first time a player chooses this path.
 
 #### Automatically assign a path to a player
+
 By default, a player has to explicitly choose a path by performing the **/ar choose** command. I can imagine that you want some paths to be automatically assigned to a player. Well, I've got you covered here (again)! Autorank can assign a path to a player if he meets the prerequisites of that path. However, it's not that easy. You can imagine that when there are multiple paths available to choose from, Autorank has to make some kind of decision. That's why there are priorities! Each path has a default priority of 1, which you can change. Priorities are positive integers, where a larger value means a higher priority. If a path has a higher priority than another path, the former will be assigned to the player.
 
 Here's a detailed pseudo-algorithm of how Autorank decides what path to assign to a player:
@@ -438,3 +440,28 @@ Running a marathon:
 ```
 
 The priority can be any positive integer (up to 2 147 483 647). Yup, that's two billion, I doubt you'll ever have that many paths. But if you do, please send me a screenshot of it!
+
+#### Only show a path in _/ar view list_ when a player meets the path's prerequisites
+
+Sometimes you want Autorank to show players only the paths they are able to choose (i.e. they meet the prerequisites of that path). It can be useful when you have many paths, but you want a player to only see a few paths that are relevant to them. If you want Autorank to do this, you can add a 'show based on prerequisites' option to the path. See the example below:
+
+```YAML
+Running a marathon:
+    prerequisites:
+        in group: 
+            value: Participants
+    upon choosing:
+        message: 
+            value: "You are now participating in a marathon!"
+    requirements:
+        blocks moved: 
+            value: 500;0
+    results:
+        money: 
+            value: 10000
+    options:
+        display name: "Marathon"
+        show based on prerequisites: true
+```
+
+As you can see, Autorank will only show this path in the _/ar view list_ command when the player meets the prerequisites of that path.
