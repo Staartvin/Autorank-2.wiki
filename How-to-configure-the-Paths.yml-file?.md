@@ -16,6 +16,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Make a requirement world specific](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#make-a-requirement-world-specific)
     - [Allow a player to complete a path multiple times](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#allow-a-player-to-complete-a-path-multiple-times)
     - [Automatically assign a path to a player](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#automatically-assign-a-path-to-a-player)
+    - [Only show a path in _/ar view list_ when a player meets the path's prerequisites](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#only-show-a-path-in-ar-view-list-when-a-player-meets-the-paths-prerequisites)
 
 Without further ado, let's get started!
 
