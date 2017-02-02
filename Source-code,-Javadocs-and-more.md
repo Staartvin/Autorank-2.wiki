@@ -3,4 +3,4 @@ If you're a developer, you probably want to read the source code, or use the Jav
 - [Source code](https://github.com/Armarr/Autorank-2)
 - [Development server](http://62.131.38.74:8080/job/Autorank/)
 
-[![Build Status](http://178.62.255.148:8080/job/Autorank/badge/icon)](http://178.62.255.148:8080/job/Autorank/)
+[![Build Status](http://178.62.255.148:8080/buildStatus/icon?job=Autorank)](http://178.62.255.148:8080/job/Autorank/)
