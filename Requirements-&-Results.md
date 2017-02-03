@@ -33,12 +33,24 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |essentials geoip location|Player needs to be in a specific (real world) location|%country%|Netherlands|Needs to be in the Netherlands|**Essentials GeoIP required**|
 |in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)'s list of biomes.|
 |food eaten|Player needs to eat specific kinds of food|amount;food type|10;BAKED_POTATO|Needs to eat 10 baked potatoes|Food type can be omitted. List of food types [here](https://github.com/Armarr/Autorank-2/wiki/Food-types).  **Statz required**|
+|acidisland level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**AcidIsland required**|
+|askyblock level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**Askyblock required**|
+|jobs current points|Player needs x points in their current job in Jobs|points|100|Needs to have 100 points|**Jobs required**|
+|jobs total points|Player needs a total of x points in Jobs|points|1000|Needs to have 1000 points|**Jobs required**|
+|jobs level|Player needs to have level x in a job from Jobs|level;job name|100;mining|Needs to have at least level 100 in job 'mining'.|**Jobs required**|
+|jobs experience|Player needs to have x experience in a job from Jobs|xp;job name|100;mining|Needs to have at least 100 xp experience in job 'mining'.|**Jobs required**|
+|grief prevention claims|Player needs to have x claims in GriefPrevention|amount|24|Needs to have at least 24 claims in GriefPrevention.|**GriefPrevention required**|
+|grief prevention claimed blocks|Player needs to have claimed x blocks in GriefPrevention|amount|2500|Needs to have at least 2500 claimed blocks in GriefPrevention.|**GriefPrevention required**|
+|grief prevention remaining blocks|Player needs to have x blocks left to claim in GriefPrevention|amount|50|Needs to have at least 50 blocks that can still be claimed with GriefPrevention.|**GriefPrevention required**|
+|grief prevention bonus blocks|Player needs to have x bonus blocks to claim in GriefPrevention|amount|60|Needs to have at least 60 bonus blocks to claim in GriefPrevention.|**GriefPrevention required**|
+|has achievement|Player needs to have x achievements|amount|10|Needs to have obtained at least 10 achievements||
+|has achievement|Player needs to have achievement x|achievement name|BREED_COW|Needs to have obtained achievement 'breed_cow'|For a list of achievements: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Achievement.html |
+|rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
+|rpgme combat level|Player needs to have at least a combat level of x of RPGme|combat level|40|Needs to have at least combat level 40|**RPGme required**|
+|in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
 
 
 ## RESULTS
-
-
-\\
 
 
 **MORE TO COME**
