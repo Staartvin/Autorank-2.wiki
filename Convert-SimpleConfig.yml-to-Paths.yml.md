@@ -1,0 +1,30 @@
+If you want to upgrade from Autorank 3.8 (or lower) to Autorank 4.0 (or higher) most files will automatically be migrated. However, the SimpleConfig and AdvancedConfig files will not! When you're using the AdvancedConfig, you are probably somewhat experienced with Autorank and I don't have to tell how to migrate to the Paths file. However, if you like to keep things simple and use the SimpleConfig, the new Paths file might look very scary at first. I'll explain how to go about this!
+
+# The basics
+Before you can migrate, you'll need to read up on the Paths file and its functionalities. Read these first (in sequential order) to make sure you understand the basics:
+- [What changed in Autorank 4?](https://github.com/Staartvin/Autorank-2/wiki/What-changed-in-Autorank-4%3F)
+- [How does Autorank 4 work?](https://github.com/Staartvin/Autorank-2/wiki/How-does-Autorank-work%3F)
+
+# Let's get rolling!
+Now that you understand the basics, we can start converting!
+Let's say you have the following setup:
+
+```YAML
+guest: member after 5h
+```
+
+To convert this to a valid path is dead simple! I'll just jump right and give you a full-fledged example:
+
+```YAML
+Guest to Member:
+    prerequisites:
+        in group:
+            value: "Guest"
+    requirements:
+        time:
+            value: "5h"
+    results:
+        command: "pex user &p group set Member" 
+```
+
+Note that I used a PermissionsEx command rank up command, but if you do not have PermissionsEx, you should replace this with your own command. I also strongly recommend you to [read this](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F) to get familiar with the full power of Autorank.
