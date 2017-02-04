@@ -39,7 +39,7 @@ I've made several categories that all tackle different questions. Each question 
 ## Upgrading from previous versions
 - [How do I upgrade from Autorank 3.7.1 (or lower) to Autorank 4.0 (or above)?](https://github.com/Armarr/Autorank-2/wiki/How-do-I-upgrade-to-Autorank-4.0-(or-above)%3F)
 - [What changed in Autorank 4.0?](https://github.com/Armarr/Autorank-2/wiki/What-changed-in-Autorank-4%3F)
-
+- [How can I convert my SimpleConfig.yml to a Paths.yml](https://github.com/Staartvin/Autorank-2/wiki/Convert-SimpleConfig.yml-to-Paths.yml)
 ***
 
 ## Developers & API
