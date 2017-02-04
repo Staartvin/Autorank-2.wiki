@@ -40,15 +40,9 @@ This is different from _autorank.exclude_. When a player has this permission, he
 
 ***
 
-`autorank.set.self`
+`autorank.set`
 
-This allows a player to do **/ar set <playername> <value>**. Players with this permission can alter their own playtime. You should only give this to admins or moderators.
-
-***
-
-`autorank.set.other`
-
-This allows a player to do **/ar set <playername> <value>**. Players with this permission can alter someone's playtime. You should only give this to admins or moderators.
+This allows a player to do **/ar set <playername> <value>**. Players with this permission can alter anyone's playtime. You should only give this to admins or moderators.
 
 ***
 
@@ -122,7 +116,7 @@ A player with this permission will be able to do **/ar forcecheck <player>**.
 
 ***
 
-`autorank.warning.notice`
+`autorank.noticeonwarning`
 
 A player with this permission will see warnings when they log in when Autorank found any.
 
@@ -146,7 +140,7 @@ A player with this permission will be able to view the help pages.
 
 ***
 
-`autorank.leaderboard.exempt`
+`autorank.leaderboard.exclude`
 
 A player with this permission will be exempted from the leaderboard.
 
@@ -172,13 +166,7 @@ A player with this permission will be able to view their progress with /ar track
 
 `autorank.gset.self`
 
-Allows a player to use **/ar gset** on themselves.
-
-***
-
-`autorank.gset.other`
-
-Allows a player to use **/ar gset** on other people.
+Allows a player to use **/ar gset**.
 
 ***
 
@@ -212,7 +200,7 @@ Allows a player to use **/ar choose** to choose a rank up path.
 
 ***
 
-`autorank.times`
+`autorank.times.self`
 
 Allows a player to use **/ar times** to see their time statistics.
 
