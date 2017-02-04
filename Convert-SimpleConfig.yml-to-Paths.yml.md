@@ -28,3 +28,12 @@ Guest to Member:
 ```
 
 Note that I used a PermissionsEx command rank up command, but if you do not have PermissionsEx, you should replace this with your own command. I also strongly recommend you to [read this](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F) to get familiar with the full power of Autorank.
+
+# Some extra dust
+In earlier version of Autorank, it would automatically assign a path to a player. If you were using the SimpleConfig and defined the following rule
+
+```YAML
+guest: member after 5h
+```
+
+it would automatically check if you were in the Guest group and rank you to Member after 5 hours of playtime. Since Autorank 4.0, this has become slightly more complicated. To make sure Autorank automatically assigns a path to a player, please read [this](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#automatically-assign-a-path-to-a-player). 
