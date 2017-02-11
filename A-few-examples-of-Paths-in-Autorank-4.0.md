@@ -60,3 +60,5 @@ Member to Veteran:
 ```
 
 This configuration will rank up players from Recruited to Member after they have played for at least 25 hours, moved 5000 blocks and have an xp level of 5. Then, players can rank from Member to Veteran when they play at least 100 hours, moved 45000 blocks and have an xp level of 25. Seems straightforward, right?
+
+_More examples will be added when deemed necessary! You can also suggest new/better examples by sending a private message to me (Staartvin on Spigot or Bukkit)!_
