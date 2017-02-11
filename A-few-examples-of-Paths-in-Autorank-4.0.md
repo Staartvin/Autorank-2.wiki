@@ -2,8 +2,6 @@ Some of you have expressed concern about the fact that Autorank 4 seems too comp
 
 Here's an (unordered) list of examples:
 * (A linear ranking)[]
-*
-*
 
 ## A linear ranking system example
 As I've gathered from others, many admins use Autorank as simple, linear regression system and that's fine! By this I mean a from Rank A to Rank B, Rank B to Rank C, etc. Here's an example file:
