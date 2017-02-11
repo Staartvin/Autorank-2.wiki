@@ -3,7 +3,7 @@ Since Autorank 4.0, this wiki has been changed quite a lot. If you do not feel a
 
 * [[What the hell happened to the old wiki?]]
 * [[Choosing your version|Home]]
-  * [[versionv4|Home of Autorank 4.0 and higher]]
+  * [[version v4|Home of Autorank 4.0 and higher]]
     * [[What changed in Autorank 4?]]
     * [[How do I upgrade to Autorank 4.0 (or above)?]]
     * [[How does Autorank work?]]
