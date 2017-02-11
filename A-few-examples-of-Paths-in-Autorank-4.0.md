@@ -1,0 +1,62 @@
+Some of you have expressed concern about the fact that Autorank 4 seems too complicated. I tried to do my best to document and explain most aspects of Autorank, but it does not seem to help very much. A few helpful humans provided me with some feedback and they would love to see more examples on how to exactly use Autorank's path system. Hence, this page is dedicated to different examples to help you understand how the path system can be configured. 
+
+Here's an (unordered) list of examples:
+* (A linear ranking)[]
+*
+*
+
+## A linear ranking system example
+As I've gathered from others, many admins use Autorank as simple, linear regression system and that's fine! By this I mean a from Rank A to Rank B, Rank B to Rank C, etc. Here's an example file:
+
+```YAML
+Recruited to Member:
+    prerequisites:
+        in group: 
+            value: Recruited
+    upon choosing:
+        message: 
+            value: "You are now on your way to becoming a Member!"
+    requirements:
+        blocks moved: 
+            value: 5000;0
+        exp:
+            value: 5
+        time:
+            value: 25h
+    results:
+        money: 
+            value: 100
+        command:
+            value: 'pex user &p group set Member'
+        message:
+            value: 'You have been promoted to Member, &p'
+    options:
+        display name: "Becoming a Member"
+        auto choose: true
+Member to Veteran:
+    prerequisites:
+        in group: 
+            value: Member
+    upon choosing:
+        message: 
+            value: "You are now on your way to becoming a Veteran!"
+    requirements:
+        blocks moved: 
+            value: 45000;0
+        exp:
+            value: 25
+        time:
+            value: 100h
+    results:
+        money: 
+            value: 1000
+        command:
+            value: 'pex user &p group set Veteran'
+        message:
+            value: 'Welcome to the crew of Veterans.'
+        message2:
+            value: 'Veterans are greatly appreciated here, &p.'
+    options:
+        display name: "Becoming a Veteran"
+        auto choose: true
+```
