@@ -17,7 +17,7 @@ You probably came here because you wanted to implement support for your own plug
 If you want to access data of Autorank, you'll need to check if the server is running Autorank and if Autorank is enabled. You can do this as so:
 
  
-```
+```Java
 public Autorank getAutorank() {
 	Plugin plugin = getServer().getPluginManager().getPlugin("Autorank");
 		
@@ -38,7 +38,7 @@ This method will get check if Autorank is installed on the server and if it's en
 
 To make a reference to the Autorank class, you'll have to define an Autorank object in your class and call the getAutorank() (from above) method. An example snippet:
 
-```
+```Java
 private Autorank autorank;
 
 // Your onEnable method in your main class
@@ -64,7 +64,7 @@ This is your basic setup for hooking into Autorank. After you have verified that
 Before we can get data off of Autorank, we need to find its API class. Fortunately, that's really easy.
 See this snippet below:
 
-```
+```Java
 private API autorankAPI;
 private Autorank autorank;
 
@@ -94,8 +94,7 @@ Currently (as of Beta 2.7.2), there are 2 events. PlayerPromoteEvent and Require
 
 You would listen to it as any other Bukkit event. An example:
 
-```
-
+```Java
 @EventHandler
 public void onPlayerPromote(PlayerPromoteEvent event) {
 // do fancy stuff here.
@@ -121,7 +120,7 @@ It's really easy!
 Autorank has a lot of requirements you can use in the advanced config. Those are predefined, though.
 You can also make your own requirements. You'll need to make a class that extends the Requirement class of Autorank. Example of the time requirement class:
 
-```
+```Java
 import java.util.ArrayList;
 import java.util.List;
 
@@ -222,7 +221,7 @@ All the parameters will be given by Autorank. You should never call this method 
 
 The second method is **meetsRequirement()** . This will hold the logic that checks whether a player meets the requirement. This method has to always have this inside it:
 
-```
+```Java
 if (isCompleted(getReqId(), player.getName())) {
 	return true;
 }
@@ -236,7 +235,7 @@ That's basically all you need for a requirement.
 
 You'll need to register the requirement so Autorank knows what words can be used to define such requirement in the config files. You can do this by grabbing the Autorank main class and calling the method **registerRequirement()**. Example:
 
-```
+```Java
 // Register requirement
 Autorank.registerRequirement("time", TimeRequirement.class);
 ```
