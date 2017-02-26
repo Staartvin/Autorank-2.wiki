@@ -54,11 +54,11 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 
 |Name of result|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
-|Rank change|Move a player to a permission group|<permissions group>|Member|Move player to the 'Member' group|As of Autorank 4.0.3, this is deprecated|
-|message|Send a message to the player|<message>|Good job!|Send 'Good job!' to the player|When you're using quotation marks (' or '), do type double quotation marks for a single one.|
-|command|Perform a command (as the console)|<command>|kill &p|Kills the player|
+|Rank change|Move a player to a permission group|permissions group|Member|Move player to the 'Member' group|As of Autorank 4.0.3, this is deprecated|
+|message|Send a message to the player|message|Good job!|Send 'Good job!' to the player|When you're using quotation marks (' or '), do type double quotation marks for a single one.|
+|command|Perform a command (as the console)|command|kill &p|Kills the player|
 |effect|Show a particle effect at the player's position|effect name; effect data|STEP_SOUND;8|Makes a sound of flowing water (id:8)|A list of particle effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Effect.html).|
 |tp|Teleport the player|x;y;z;world;yaw;pitch|0;0;0;world_nether|Move the player to 0;0;0 on world_nether|Yaw and pitch are optional.|
 |firework|Launch firework at the player's location|target;power;type;R;G;B|player;2;STAR;164;23;23|Spawn 'BALL' firework with power 2 at player with reddish color|Different types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). RGB color codes [here](http://www.rapidtables.com/web/color/RGB_Color.htm).|
-|money|Give money to the player|<amount>|2050|Give player 2050 money.|Requires Vault and a economy plugin.|
+|money|Give money to the player|amount|2050|Give player 2050 money.|Requires Vault and a economy plugin.|
 
