@@ -1,5 +1,8 @@
 If you want to upgrade from Autorank 3.8 (or lower) to Autorank 4.0 (or higher) most files will automatically be migrated. However, the SimpleConfig and AdvancedConfig files will not! When you're using the AdvancedConfig, you are probably somewhat experienced with Autorank and I don't have to tell how to migrate to the Paths file. However, if you like to keep things simple and use the SimpleConfig, the new Paths file might look very scary at first. I'll explain how to go about this!
 
+**Since Autorank 4.0.4, you can also let Autorank convert your SimpleConfig or AdvancedConfig to a Paths.yml file!**
+**Try the _/ar convert advancedconfig/simpleconfig_ command!**
+
 # The basics
 Before you can migrate, you'll need to read up on the Paths file and its functionalities. Read these first (in sequential order) to make sure you understand the basics:
 - [What changed in Autorank 4?](https://github.com/Staartvin/Autorank-2/wiki/What-changed-in-Autorank-4%3F)
