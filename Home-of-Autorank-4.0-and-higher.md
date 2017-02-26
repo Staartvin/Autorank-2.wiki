@@ -45,7 +45,7 @@ I've made several categories that all tackle different questions. Each question 
 ***
 
 ## Developers & API
-- Hey man, cool plugin! How can I retrieve or send data to Autorank?
+- [Hey man, cool plugin! How can I retrieve or send data to Autorank?](https://github.com/Staartvin/Autorank-2/wiki/Developer's-API)
 - [Where can I find the source code or Javadocs?](https://github.com/Armarr/Autorank-2/wiki/Source-code,-Javadocs-and-more)
 
 ***
