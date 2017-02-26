@@ -128,9 +128,15 @@ A player with this permission will be able to convert the player data file to UU
 
 ***
 
-`autorank.convert.data`
+`autorank.convert.simpleconfig`
 
-A player with this permission will be able to convert the data file to UUID format.
+A player with this permission will be able to convert the SimpleConfig to a new Paths.yml.
+
+***
+
+`autorank.convert.advancedconfig`
+
+A player with this permission will be able to convert the AdvancedConfig to a new Paths.yml.
 
 ***
 
@@ -272,7 +278,7 @@ Sync Autorank's time with the time recorded by another plugin.
 This will let Autorank do a manual check on a player. This won't show any text so it is a silent check.
 
 `/ar convert <file>`
-Convert a file to UUID format. The file must either be playerdata or data.
+Convert a file to UUID format. The file must either be playerdata, simpleconfig or advancedconfig.
 
 `/ar track #`
 Autorank will show you the progress of a requirement of yours.
