@@ -466,3 +466,24 @@ Running a marathon:
 ```
 
 As you can see, Autorank will only show this path in the _/ar view list_ command when the player meets the prerequisites of that path.
+
+#### Give a requirement a custom description
+
+When a player performs /ar check, he is shown a list of requirements that he should meet. Each requirement has a small description to let the user know what to do. However, sometimes this description does not accurately portray what a player should do. Let's say that a player has to obtain 10 mob heads and will then get the permission '_mobhunt.complete_' (by a third party plugin, not Autorank). You basically want to check if a player has this permission to see if he completed the mob hunt. Hence, you use a permission requirement, but you also want a custom description. Here's how to do it:
+
+```YAML
+Completing the mob hunt:
+    prerequisites:
+        in group: 
+            value: BountyHunters
+    requirements:
+        permission: 
+            value: mobhunt.complete
+            options:
+                description: 'Complete the mob hunt!'
+    results:
+        money: 
+            value: 10000
+```
+
+As you can see, a player will now see 'Complete the mob hunt!' instead of 'Have permission mobhunt.complete'.
