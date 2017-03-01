@@ -76,9 +76,9 @@ Rank1 to Rank2:
       value: 1h
   results:
 # This is the command from your permission plugin to rank up
-  command: pex user &p group set Rank2
+    command: pex user &p group set Rank2
 # A message to broadcast you ranking
-  message: Congratulations, you just got promoted to Rank2!
+    message: Congratulations, you just got promoted to Rank2!
   options:
 # This will show the path's name when doing /ar list
     display name: Default
