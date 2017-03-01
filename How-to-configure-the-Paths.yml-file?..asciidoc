@@ -1,4 +1,4 @@
-Running a marathon:
++Running a marathon:
     prerequisites:
         in group: 
             value: Participants
@@ -25,4 +25,4 @@ Running a marathon:
         money: 
             value: 10000
     options:
-        display name: "Marathon"
+        display name: "Marathon"+
