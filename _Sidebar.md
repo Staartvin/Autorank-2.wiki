@@ -1,38 +1,35 @@
-Since Autorank 4.0, this wiki has been changed quite a lot. If you do not feel at home as of now, please [click here](https://github.com/Armarr/Autorank-2/wiki/What-the-hell-happened-to-the-old-wiki%3F).
-
-
-* [[What the hell happened to the old wiki?]]
-* [[Choosing your version|Home]]
-  * [[version v4|Home of Autorank 4.0 and higher]]
-    * [[What changed in Autorank 4?]]
-    * [[How do I upgrade to Autorank 4.0 (or above)?]]
-    * [[How does Autorank work?]]
-    * [[Permissions & commands]]
-    * [[Requirements & Results]]
-    * [[How do I configure any file of Autorank?]]
-    * [[How to configure the Settings.yml?]]
-    * [[MySQL setup]]
-    * [[How to configure the Paths.yml file?]]
-    * [[How to configure the Lang.yml file?]]
-    * [[Convert SimpleConfig.yml to Paths.yml]]
-    * [[A few examples of Paths in Autorank 4.0]]
-    * [[What third party plugins does Autorank support?]]
-    * [[What data does Autorank store?]]
-    * [[Reporting bugs]]
-  * [[version v3|Home of Autorank 3.7.1 and lower]]
-    * [[Configuration options (Settings.yml)]]
-    * [[Configuration Tutorial]]
-    * [[Multiple ranking paths for one group]]
-    * [[Running Autorank in a Minecraft server network]]
-    * [[MySQL setup]]
-    * [[Frequently Asked Questions]]
-    * [[What are these derankable requirements you are talking about?]]
-    * [[Little tips and tricks]]
-    * [[Reporting bugs]]
-* [[Miscellaneous]]
-  * [[What do I need to run Autorank?]]
-  * [[How can I share playtime of players across servers?]]
-  * [[Food types]]
-  * [[Developer's API]]
-  * [[Source code, Javadocs and more]]
+####[Home](https://github.com/Staartvin/Autorank-2/wiki)
+####[API documentation](https://github.com/Staartvin/Autorank-2/wiki/Developer%27s-API)
+####Installation
+[Initial setup](https://github.com/Staartvin/Autorank-2/wiki/Installation)  
+######Convert from v3 to v4
+[Convert from v3 to v4](https://github.com/Staartvin/Autorank-2/wiki/How-do-I-upgrade-to-Autorank-4.0-(or-above)%3F)  
+[Convert your Simple.yml](https://github.com/Staartvin/Autorank-2/wiki/Convert-SimpleConfig.yml-to-Paths.yml)
+######Config files
+[Settings.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Settings.yml%3F)  
+[Lang.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Lang.yml-file%3F)  
+[MySQL configuration](https://github.com/Staartvin/Autorank-2/wiki/MySQL-setup)
+######Path Creation 
+[Path.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F)  
+[Requirements & Results](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results)  
+[Examples](https://github.com/Staartvin/Autorank-2/wiki/A-few-examples-of-Paths-in-Autorank-4.0)
+####Permissions & Commands
+[Permissions](https://github.com/Staartvin/Autorank-2/wiki/Permissions)  
+[Commands](https://github.com/Staartvin/Autorank-2/wiki/Commands)  
+####Bug report
+[Report a bug](https://github.com/Staartvin/Autorank-2/wiki/Reporting-bugs)
+***
+####Legacy support
+[Home of v3](https://github.com/Staartvin/Autorank-2/wiki/Home-of-Autorank-3.7.1-and-lower)
+####Installation (v3)
+[Initial setup](https://github.com/Staartvin/Autorank-2/wiki/Installation) 
+######Config files
+[Settings.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/Configuration-options-(Settings.yml))  
+[Simple configuration](https://github.com/Staartvin/Autorank-2/wiki/Configuration-Tutorial#simpleconfigyml)  
+[MySQL configuration](https://github.com/Staartvin/Autorank-2/wiki/MySQL-setup)  
+######Advanced configurations
+[Advanced configuration](https://github.com/Staartvin/Autorank-2/wiki/Configuration-Tutorial#advancedconfigyml)  
+[Derankable Requirements](https://github.com/Staartvin/Autorank-2/wiki/What-are-these-derankable-requirements-you-are-talking-about%3F)  
+####Bug report
+[Report a bug](https://github.com/Staartvin/Autorank-2/wiki/Reporting-bugs)
   
