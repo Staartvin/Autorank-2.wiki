@@ -2,7 +2,7 @@ Some of you have expressed concern about the fact that Autorank 4 seems too comp
 
 Here's an (unordered) list of examples:
 * [A linear ranking system](https://github.com/Staartvin/Autorank-2/wiki/A-few-examples-of-Paths-in-Autorank-4.0#a-linear-ranking-system-example)
-* [Another linear ranking system](https://github.com/Staartvin/Autorank-2/wiki/A-few-examples-of-Paths-in-Autorank-4.0#a-linear-ranking-system-example)
+* [Another linear ranking system](https://github.com/Staartvin/Autorank-2/wiki/A-few-examples-of-Paths-in-Autorank-4.0#another-linear-ranking-system)
 
 ## A linear ranking system example
 As I've gathered from others, many admins use Autorank as simple, linear regression system and that's fine! By this I mean a from Rank A to Rank B, Rank B to Rank C, etc. Here's an example file:
