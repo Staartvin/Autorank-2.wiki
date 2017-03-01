@@ -70,14 +70,14 @@ Rank1 to Rank2:
     in group: # This is the group you join when joining the server for the first time 
       value: Rank1
   requirements:
-    time: # This is the first requierment of 1 hour playime you need to rank up
+    time: # This is the first requirement of 1 hour playime you need to rank up
       value: 1h
   results:
-    command: pex user &p group set Rank2 # This is the command from your permission plugin to rank up
+    command: pex user &p group set Rank2 # This is the command from your permission plugin to rank up (using PEX in this case)
     message: Congratulations, you just got promoted to Rank2! # A message to broadcast you ranking
   options:
     display name: Default # This will show the path's name when doing /ar list
-    auto choose: true # This will automatic put you in the path
+    auto choose: true # This will automatically put you in the path
 ```
 
 
