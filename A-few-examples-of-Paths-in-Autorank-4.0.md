@@ -63,7 +63,7 @@ Member to Veteran:
 This configuration will rank up players from Recruited to Member after they have played for at least 25 hours, moved 5000 blocks and have an xp level of 5. Then, players can rank from Member to Veteran when they play at least 100 hours, moved 45000 blocks and have an xp level of 25. Seems straightforward, right?
 
 ## Another linear ranking system
-(Thanks to Dutchy1001 for this example)
+(Thanks to dutchy1001 for this example)
 
 ```YAML  
 Rank1 to Rank2:
