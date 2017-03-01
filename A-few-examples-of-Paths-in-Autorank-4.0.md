@@ -61,4 +61,35 @@ Member to Veteran:
 
 This configuration will rank up players from Recruited to Member after they have played for at least 25 hours, moved 5000 blocks and have an xp level of 5. Then, players can rank from Member to Veteran when they play at least 100 hours, moved 45000 blocks and have an xp level of 25. Seems straightforward, right?
 
+## Another linear ranking system
+(Thanks to Dutchy1001 for this example)
+
+```YAML
+# Paths file - This file will contain all paths that a player is allowed to take. Previously known as 'AdvancedConfig.yml'.
+# This file contains (by default) a Test group that shows the basic syntax of this file.
+# For more information, go to https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F.
+  
+Rank1 to Rank2:
+  prerequisites:
+# This is the group you join when joining the server for the first time 
+    in group:
+      value: Rank1
+  requirements:
+# This is the first requierment of 1 hour playime you need to rank up
+    time:
+      value: 1h
+  results:
+# This is the command from your permission plugin to rank up
+  command: pex user &p group set Rank2
+# A message to broadcast you ranking
+  message: Congratulations, you just got promoted to Rank2!
+  options:
+# This will show the path's name when doing /ar list
+    display name: Default
+# This will automatic put you in the path
+    auto choose: true
+```
+
+
+
 _More examples will be added when deemed necessary! You can also suggest new/better examples by sending a private message to me (Staartvin on Spigot or Bukkit)!_
