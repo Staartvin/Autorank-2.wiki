@@ -67,23 +67,17 @@ This configuration will rank up players from Recruited to Member after they have
 ```YAML  
 Rank1 to Rank2:
   prerequisites:
-# This is the group you join when joining the server for the first time 
-    in group:
+    in group: # This is the group you join when joining the server for the first time 
       value: Rank1
   requirements:
-# This is the first requierment of 1 hour playime you need to rank up
-    time:
+    time: # This is the first requierment of 1 hour playime you need to rank up
       value: 1h
   results:
-# This is the command from your permission plugin to rank up
-    command: pex user &p group set Rank2
-# A message to broadcast you ranking
-    message: Congratulations, you just got promoted to Rank2!
+    command: pex user &p group set Rank2 # This is the command from your permission plugin to rank up
+    message: Congratulations, you just got promoted to Rank2! # A message to broadcast you ranking
   options:
-# This will show the path's name when doing /ar list
-    display name: Default
-# This will automatic put you in the path
-    auto choose: true
+    display name: Default # This will show the path's name when doing /ar list
+    auto choose: true # This will automatic put you in the path
 ```
 
 
