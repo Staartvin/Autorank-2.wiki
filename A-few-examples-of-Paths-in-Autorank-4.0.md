@@ -64,11 +64,7 @@ This configuration will rank up players from Recruited to Member after they have
 ## Another linear ranking system
 (Thanks to Dutchy1001 for this example)
 
-```YAML
-# Paths file - This file will contain all paths that a player is allowed to take. Previously known as 'AdvancedConfig.yml'.
-# This file contains (by default) a Test group that shows the basic syntax of this file.
-# For more information, go to https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F.
-  
+```YAML  
 Rank1 to Rank2:
   prerequisites:
 # This is the group you join when joining the server for the first time 
