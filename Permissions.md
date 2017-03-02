@@ -39,3 +39,5 @@ You can find a list of permissions plugins on Spigot or Bukkit.
 |autorank.times.self|_Allows a player to use **/ar times** to see their time statistics._|
 |autorank.times.others|_Allows a player to use **/ar times <player>** to see time statistics of others._|
 |autorank.reset|_Allows a player to reset another players data: basically using the **/ar reset** command._|
+|autorank.activity.view.self|_Allows a player to view their own activity using the **/ar activity** command._|
+|autorank.activity.view.others|_Allows a player to view other players' activity using the **/ar activity** command._|
