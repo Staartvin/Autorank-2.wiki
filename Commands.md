@@ -27,4 +27,5 @@
 |/ar view <path name>|_Autorank will show you what a particular path looks like._|
 |/ar choose <path name>|_Choose a specific path with this command._|
 |/ar times <player>|_Autorank will show time statistics about a particular player (total time, time played today, weekly and monthly)._|
-|/ar reset <player> <action>|_Reset the data of a given player (either their progress or their chosen path)._|
+|/ar reset <player> <action>|_Reset the data of a given player (either their progress, chosen path or completed paths)._|
+|/ar activity <player> <time>|_View the activity of the last x time of a player._|
