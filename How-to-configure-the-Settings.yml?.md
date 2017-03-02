@@ -5,7 +5,7 @@ The Settings.yml file is used to control functionalities of Autorank. You might 
 ### afk integration
 Values: [true/false]
 
-By default, Autorank will detect if a user is AFK. If a user is detected to be AFK, Autorank will not count the time they are online (while being AFK) as play time. When this option is set to false, Autorank will ignore AFK time and always count online time as play time.
+By default, Autorank will detect if a user is AFK. If a user is detected to be AFK, Autorank will not count the time they are online (while being AFK) as play time. When this option is set to false, Autorank will ignore AFK time and always count online time as play time. **If you set this option to true, you will need Statz for it to work.**
 
 ### use partial completion
 Values: [true/false]
