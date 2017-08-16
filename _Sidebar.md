@@ -8,7 +8,7 @@
 ## Config files
 ### [Settings.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Settings.yml%3F)  
 ### [Lang.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Lang.yml-file%3F)  
-###[MySQL configuration](https://github.com/Staartvin/Autorank-2/wiki/MySQL-setup)
+### [MySQL configuration](https://github.com/Staartvin/Autorank-2/wiki/MySQL-setup)
 ## Path Creation 
 ### [Path.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F)  
 ### [Requirements & Results](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results)  
