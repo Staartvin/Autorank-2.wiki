@@ -44,7 +44,9 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |grief prevention remaining blocks|Player needs to have x blocks left to claim in GriefPrevention|amount|50|Needs to have at least 50 blocks that can still be claimed with GriefPrevention.|**GriefPrevention required**|
 |grief prevention bonus blocks|Player needs to have x bonus blocks to claim in GriefPrevention|amount|60|Needs to have at least 60 bonus blocks to claim in GriefPrevention.|**GriefPrevention required**|
 |has achievement|Player needs to have x achievements|amount|10|Needs to have obtained at least 10 achievements||
-|has achievement|Player needs to have achievement x|achievement name|BREED_COW|Needs to have obtained achievement 'breed_cow'|For a list of achievements: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Achievement.html |
+|has achievement|Player needs to have achievement x|advancement JSON string; displayname|'minecraft:story/shiny_gear;Shiny gear'|Needs to have obtained advancement 'Shiny gear'|Advancements strings can be found [here](https://minecraft.gamepedia.com/Advancements).|
+|has advancement|Player needs to have x advancements|amount|10|Needs to have obtained at least 10 advancements||
+|has advancement|Player needs to have advancement x|achievement name|BREED_COW|Needs to have obtained achievement 'breed_cow'|**Note that this requirement is no longer used as of Autorank 4.0.8 (Minecraft version 1.12 and higher) **|
 |rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
 |rpgme combat level|Player needs to have at least a combat level of x of RPGme|combat level|40|Needs to have at least combat level 40|**RPGme required**|
 |in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
