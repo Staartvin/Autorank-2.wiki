@@ -1,8 +1,8 @@
 ### [Home](https://github.com/Staartvin/Autorank-2/wiki)
-[API documentation](https://github.com/Staartvin/Autorank-2/wiki/Developer%27s-API)
-####Installation
-[Initial setup](https://github.com/Staartvin/Autorank-2/wiki/Installation)  
-######Convert from v3 to v4
+### [API documentation](https://github.com/Staartvin/Autorank-2/wiki/Developer%27s-API)
+## Installation
+### [Initial setup](https://github.com/Staartvin/Autorank-2/wiki/Installation)  
+## Convert from v3 to v4
 [Convert from v3 to v4](https://github.com/Staartvin/Autorank-2/wiki/How-do-I-upgrade-to-Autorank-4.0-(or-above)%3F)  
 [Convert your Simple.yml](https://github.com/Staartvin/Autorank-2/wiki/Convert-SimpleConfig.yml-to-Paths.yml)
 ######Config files
