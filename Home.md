@@ -10,7 +10,7 @@ When he has played for more than 10 minutes and broke at least 10 iron ore, he w
 **Please use the side bar to navigate through all pages**
 
 
-##Features
+## Features
 * keeps track of how long players are online and stores it in data.yml
 * an unlimited amount of automated ranks with configurable required play times
 * permission node that excludes a certain player from being ranked up
@@ -24,7 +24,7 @@ When he has played for more than 10 minutes and broke at least 10 iron ore, he w
 * mega customisable
 * can interact as a group on different servers in the same server network. (Keeps track of time on the whole server network)
 
-##What does it support?
+## What does it support?
 * votes
 * time played
 * experience
@@ -58,7 +58,7 @@ When he has played for more than 10 minutes and broke at least 10 iron ore, he w
 * Factions support
 * More to come - just ask!
 
-##Third party support
+## Third party support
 This is a list of plugins that are recognized by Autorank:
 * [A SkyBlock](https://www.spigotmc.org/resources/a-skyblock.1220/)
 * [AcidIsland](https://www.spigotmc.org/resources/acidisland.581/)
