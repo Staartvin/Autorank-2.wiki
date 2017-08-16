@@ -43,8 +43,8 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |grief prevention claimed blocks|Player needs to have claimed x blocks in GriefPrevention|amount|2500|Needs to have at least 2500 claimed blocks in GriefPrevention.|**GriefPrevention required**|
 |grief prevention remaining blocks|Player needs to have x blocks left to claim in GriefPrevention|amount|50|Needs to have at least 50 blocks that can still be claimed with GriefPrevention.|**GriefPrevention required**|
 |grief prevention bonus blocks|Player needs to have x bonus blocks to claim in GriefPrevention|amount|60|Needs to have at least 60 bonus blocks to claim in GriefPrevention.|**GriefPrevention required**|
-|has achievement|Player needs to have x achievements|amount|10|Needs to have obtained at least 10 achievements||
-|has achievement|Player needs to have achievement x|achievement name|BREED_COW|Needs to have obtained achievement 'breed_cow'|**Note that this requirement is no longer used as of Autorank 4.0.8 (Minecraft version 1.12 and higher) **|
+|has achievement (deprecated)|Player needs to have x achievements|amount|10|Needs to have obtained at least 10 achievements||
+|has achievement (deprecated)|Player needs to have achievement x|achievement name|BREED_COW|Needs to have obtained achievement 'breed_cow'|Note that this requirement is no longer used as of Autorank 4.0.8 (Minecraft version 1.12 and higher)|
 |has advancement|Player needs to have x advancements|amount|10|Needs to have obtained at least 10 advancements||
 |has advancement|Player needs to have advancement x|advancement JSON string; displayname|'minecraft:story/shiny_gear;Shiny gear'|Needs to have obtained advancement 'Shiny gear'|Advancements strings can be found [here](https://minecraft.gamepedia.com/Advancements).|
 |rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
