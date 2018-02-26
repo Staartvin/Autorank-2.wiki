@@ -23,3 +23,10 @@ Newcomer:
   results:
     command: 'manuadd &p Member'
 Member:
+
+**edit
+
+I changed the config to the ones I found on your github like:
+time:
+  value: 1m
+but I still can't get it to work it says there are no paths to choose from as well**
