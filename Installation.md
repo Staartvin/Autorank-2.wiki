@@ -1,8 +1,11 @@
-##Initial Setup:
+## How to install Autorank?
 
-* Download the files (download from plugin page)
-* Put "autorank.jar" into your "plugins" directory for the server
+* Download the [Autorank](https://www.spigotmc.org/resources/autorank.3239/updates) file and [PluginLibrary](https://www.spigotmc.org/resources/plugin-library.17645/updates) file.
+* Put the _Autorank.jar_ into your _plugins_ directory for the server
 * Run the server once to generate the necessary files
+* Stop the server to alter configuration files
+* Start the server once you're done with editing the files!
+* Enjoy Autorank!
 
 ## Database Configuration
 
