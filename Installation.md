@@ -18,7 +18,7 @@ If you do not have a MySQL database, storage should automatically be set for fla
 **Please remember that you can use MySQL or flatfile, but not both at the same time.**
 - Navigate to _Settings.yml_
 - Configure the settings for your MySQL database
-- See also [MySQL setup](https://github.com/dutchy1001/Autorank-2/wiki/MySQL-setup)
+- See also [MySQL setup](https://github.com/Staartvin/Autorank-2/wiki/MySQL-setup)
 
 ### Debug mode
 Sometimes, you need to enable debug mode so that a developer of Autorank can understand what's going on.
