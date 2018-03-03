@@ -29,3 +29,4 @@
 |/ar times [player]|_Autorank will show time statistics about a particular player (total time, time played today, weekly and monthly)._|
 |/ar reset [player] [action]|_Reset the data of a given player (either their progress, chosen path or completed paths)._|
 |/ar activity [player] [time]|_View the activity of the last x time of a player._|
+|/ar backup [data file]|_Create a backup of data files. You can either specify a data file or leave it blank to backup all data files._|
