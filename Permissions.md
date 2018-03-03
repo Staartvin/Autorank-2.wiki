@@ -41,3 +41,4 @@ You can find a list of permissions plugins on Spigot or Bukkit.
 |autorank.reset|_Allows a player to reset another players data: basically using the **/ar reset** command._|
 |autorank.activity.view.self|_Allows a player to view their own activity using the **/ar activity** command._|
 |autorank.activity.view.others|_Allows a player to view other players' activity using the **/ar activity** command._|
+|autorank.backup.data|_Allows a player to create backups of data files using the **/ar backup** command._|
