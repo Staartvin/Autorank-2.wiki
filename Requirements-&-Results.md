@@ -17,6 +17,8 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |global time|Player has to be online for x amount of time on your global Minecraft server network|%d %h %m|60m|Needs to be online for a total of 60 minutes|
 |total time|Player needs to be with the server for at least x amount of time|%d %h %m|50d 10h|Must have joined (for the first time) at least 50 days + 10 hours ago|
 |in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
+|permission|Player needs to have a specific permission|%permission%|some.random.permission|Needs to have permission 'some.random.permission'|
+|in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)'s list of biomes.|
 
 ### Statz requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
@@ -28,6 +30,12 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |blocks placed|Player needs to place at least x block (of x type).|id;amount;data;name|20;100|Needs to place 100 glass blocks|**Statz required**|
 |votes|Player needs to vote at least x times|%votes%|200|Needs to vote 200 times|**Statz required**, **Votifier required**
 |damage taken|Player needs to take at least x damage|%damage%|200|Needs to take at least 200 ticks of damage|**Statz required**|
+|fish caught|Player needs to catch at least x fish|%amount%|10|Needs to catch 10 fish|**Statz required**|
+|items crafted|Player needs to craft at least x items|%amount%|1000|Needs to craft 1000 items|**Statz required**|
+|times sheared|Player needs to shear x sheep|%amount%|2000|Needs to shear 2000 sheep|**Statz required**|
+|food eaten|Player needs to eat specific kinds of food|amount;food type|10;BAKED_POTATO|Needs to eat 10 baked potatoes|Food type can be omitted. List of food types [here](https://github.com/Armarr/Autorank-2/wiki/Food-types).  **Statz required**|
+|has advancement|Player needs to have x advancements|amount|10|Needs to have obtained at least 10 advancements||
+|has advancement|Player needs to have advancement x|advancement JSON string; displayname|'minecraft:story/shiny_gear;Shiny gear'|Needs to have obtained advancement 'Shiny gear'|Advancements strings can be found [here](https://minecraft.gamepedia.com/Advancements).|
 
 
 ### Factions requirements
@@ -44,16 +52,18 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |mcmmo skill level|Player needs to have at least x level in a certain skill|level;skill|100;mining|Needs to have level 100 in mining|**mcMMO required**|
-|mcmmo power level|Players needs to have power level x (power level = accumulated skill level)|%power level%|100|Needs to have power level 100|**mcMMO required**
-|permission|Player needs to have a specific permission|%permission%|some.random.permission|Needs to have permission 'some.random.permission'|
-|fish caught|Player needs to catch at least x fish|%amount%|10|Needs to catch 10 fish|**Statz required**|
-|items crafted|Player needs to craft at least x items|%amount%|1000|Needs to craft 1000 items|**Statz required**|
-|times sheared|Player needs to shear x sheep|%amount%|2000|Needs to shear 2000 sheep|**Statz required**|
-|essentials geoip location|Player needs to be in a specific (real world) location|%country%|Netherlands|Needs to be in the Netherlands|**Essentials GeoIP required**|
-|in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)'s list of biomes.|
-|food eaten|Player needs to eat specific kinds of food|amount;food type|10;BAKED_POTATO|Needs to eat 10 baked potatoes|Food type can be omitted. List of food types [here](https://github.com/Armarr/Autorank-2/wiki/Food-types).  **Statz required**|
+|mcmmo power level|Players needs to have power level x (power level = accumulated skill level)|%power level%|100|Needs to have power level 100|**mcMMO required**|
+
+### AcidIsland / aSkyBlock requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |acidisland level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**AcidIsland required**|
 |askyblock level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**Askyblock required**|
+
+### Essentials(X) requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
+|essentials geoip location|Player needs to be in a specific (real world) location|%country%|Netherlands|Needs to be in the Netherlands|**Essentials(X) GeoIP required**|
 
 ### Jobs requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
@@ -70,10 +80,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |grief prevention claimed blocks|Player needs to have claimed x blocks in GriefPrevention|amount|2500|Needs to have at least 2500 claimed blocks in GriefPrevention.|**GriefPrevention required**|
 |grief prevention remaining blocks|Player needs to have x blocks left to claim in GriefPrevention|amount|50|Needs to have at least 50 blocks that can still be claimed with GriefPrevention.|**GriefPrevention required**|
 |grief prevention bonus blocks|Player needs to have x bonus blocks to claim in GriefPrevention|amount|60|Needs to have at least 60 bonus blocks to claim in GriefPrevention.|**GriefPrevention required**|
-|has achievement (deprecated)|Player needs to have x achievements|amount|10|Needs to have obtained at least 10 achievements||
-|has achievement (deprecated)|Player needs to have achievement x|achievement name|BREED_COW|Needs to have obtained achievement 'breed_cow'|Note that this requirement is no longer used as of Autorank 4.0.8 (Minecraft version 1.12 and higher)|
-|has advancement|Player needs to have x advancements|amount|10|Needs to have obtained at least 10 advancements||
-|has advancement|Player needs to have advancement x|advancement JSON string; displayname|'minecraft:story/shiny_gear;Shiny gear'|Needs to have obtained advancement 'Shiny gear'|Advancements strings can be found [here](https://minecraft.gamepedia.com/Advancements).|
+
 
 ### RPGme requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
