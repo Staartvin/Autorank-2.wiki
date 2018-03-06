@@ -50,6 +50,12 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
 |rpgme combat level|Player needs to have at least a combat level of x of RPGme|combat level|40|Needs to have at least combat level 40|**RPGme required**|
 |in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
+|battlelevels kdr|Player needs have a kill-death/ratio in BattleLevels of X|kdr|20|Needs to have a KDR of 20||
+|battlelevels kills|Player needs have X number of kills in BattleLevels|kills|150|Needs to have 150 kills||
+|battlelevels killstreak|Player needs have a BattleLevels killstreak of X|killstreak|5|Needs to have a killstreak of 5 in BattleLevels||
+|battlelevels top killstreak|Player needs have a killstreak that was at least as high as X in BattleLevels|killstreak|10|Needs to have had a killstreak of at least 10||
+|battlelevels level|Player needs have level X in BattleLevels|level|24|Needs to have level 24||
+|battlelevels score|Player needs have a score X in BattleLevels|score|60|Needs to have a score of 60||
 
 
 ## RESULTS
@@ -62,5 +68,5 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |effect|Show a particle effect at the player's position|effect name; effect data|STEP_SOUND;8|Makes a sound of flowing water (id:8)|A list of particle effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Effect.html).|
 |tp|Teleport the player|x;y;z;world;yaw;pitch|0;0;0;world_nether|Move the player to 0;0;0 on world_nether|Yaw and pitch are optional.|
 |firework|Launch firework at the player's location|target;power;type;R;G;B|player;2;STAR;164;23;23|Spawn 'BALL' firework with power 2 at player with reddish color|Different types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). RGB color codes [here](http://www.rapidtables.com/web/color/RGB_Color.htm).|
-|money|Give money to the player|amount|2050|Give player 2050 money.|Requires Vault and a economy plugin.|
+|money|Give money to the player|amount|2050|Give player 2050 money.|Requires Vault and an economy plugin.|
 
