@@ -24,6 +24,9 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |total time|Player needs to be with the server for at least x amount of time|%d %h %m|50d 10h|Must have joined (for the first time) at least 50 days + 10 hours ago|
 |blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=minecart, 3=pig, 4=pig in minecart, 5=horse|**Statz required**
 |worldguard region|Player must be in a specific WorldGuard region|%name of region%|TestRegion|Needs to be in region 'TestRegion'|**WorldGuard required**|
+
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |mcmmo skill level|Player needs to have at least x level in a certain skill|level;skill|100;mining|Needs to have level 100 in mining|**mcMMO required**|
 |mcmmo power level|Players needs to have power level x (power level = accumulated skill level)|%power level%|100|Needs to have power level 100|**mcMMO required**
 |permission|Player needs to have a specific permission|%permission%|some.random.permission|Needs to have permission 'some.random.permission'|
@@ -35,10 +38,16 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |food eaten|Player needs to eat specific kinds of food|amount;food type|10;BAKED_POTATO|Needs to eat 10 baked potatoes|Food type can be omitted. List of food types [here](https://github.com/Armarr/Autorank-2/wiki/Food-types).  **Statz required**|
 |acidisland level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**AcidIsland required**|
 |askyblock level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**Askyblock required**|
+
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |jobs current points|Player needs x points in their current job in Jobs|points|100|Needs to have 100 points|**Jobs required**|
 |jobs total points|Player needs a total of x points in Jobs|points|1000|Needs to have 1000 points|**Jobs required**|
 |jobs level|Player needs to have level x in a job from Jobs|level;job name|100;mining|Needs to have at least level 100 in job 'mining'.|**Jobs required**|
 |jobs experience|Player needs to have x experience in a job from Jobs|xp;job name|100;mining|Needs to have at least 100 xp experience in job 'mining'.|**Jobs required**|
+
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |grief prevention claims|Player needs to have x claims in GriefPrevention|amount|24|Needs to have at least 24 claims in GriefPrevention.|**GriefPrevention required**|
 |grief prevention claimed blocks|Player needs to have claimed x blocks in GriefPrevention|amount|2500|Needs to have at least 2500 claimed blocks in GriefPrevention.|**GriefPrevention required**|
 |grief prevention remaining blocks|Player needs to have x blocks left to claim in GriefPrevention|amount|50|Needs to have at least 50 blocks that can still be claimed with GriefPrevention.|**GriefPrevention required**|
@@ -47,9 +56,15 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |has achievement (deprecated)|Player needs to have achievement x|achievement name|BREED_COW|Needs to have obtained achievement 'breed_cow'|Note that this requirement is no longer used as of Autorank 4.0.8 (Minecraft version 1.12 and higher)|
 |has advancement|Player needs to have x advancements|amount|10|Needs to have obtained at least 10 advancements||
 |has advancement|Player needs to have advancement x|advancement JSON string; displayname|'minecraft:story/shiny_gear;Shiny gear'|Needs to have obtained advancement 'Shiny gear'|Advancements strings can be found [here](https://minecraft.gamepedia.com/Advancements).|
+
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
 |rpgme combat level|Player needs to have at least a combat level of x of RPGme|combat level|40|Needs to have at least combat level 40|**RPGme required**|
 |in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
+
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |battlelevels kdr|Player needs have a kill-death/ratio in BattleLevels of X|kdr|20|Needs to have a KDR of 20|**BattleLevels required**|
 |battlelevels kills|Player needs have X number of kills in BattleLevels|kills|150|Needs to have 150 kills|**BattleLevels required**|
 |battlelevels killstreak|Player needs have a BattleLevels killstreak of X|killstreak|5|Needs to have a killstreak of 5 in BattleLevels|**BattleLevels required**|
