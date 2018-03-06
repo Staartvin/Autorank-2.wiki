@@ -2,7 +2,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 
 **Note: you can use the arrow keys to scroll to the right!**
 
-## REQUIREMENTS
+## Requirements
 
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
