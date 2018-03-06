@@ -128,7 +128,6 @@ A list of requirements sorted by functionality:
 
 |Name of result|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
-|Rank change|Move a player to a permission group|permissions group|Member|Move player to the 'Member' group|As of Autorank 4.0.3, this is deprecated|
 |message|Send a message to the player|message|Good job!|Send 'Good job!' to the player|When you're using quotation marks (' or '), do type double quotation marks for a single one.|
 |command|Perform a command (as the console)|command|kill &p|Kills the player|
 |effect|Show a particle effect at the player's position|effect name; effect data|STEP_SOUND;8|Makes a sound of flowing water (id:8)|A list of particle effects can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Effect.html).|
