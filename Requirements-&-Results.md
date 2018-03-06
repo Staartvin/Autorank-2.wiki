@@ -2,6 +2,11 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 
 **Note: you can use the arrow keys to scroll to the right!**
 
+A list of requirements sorted by functionality:
+* Basic requirements
+* Basic requirements
+* Basic requirements
+
 ## Requirements
 
 ### Basic requirements
