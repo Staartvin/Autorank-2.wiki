@@ -4,6 +4,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 
 ## Requirements
 
+### Basic requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |time|Player needs x amount of time|%d %h %m|1d 1h 1m|Needs 1 day + 1 hour + 1m of play time|
@@ -12,19 +13,38 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |world|Player needs to be in world x|%world_name%|world_nether|Needs to be in world 'world_nether'|
 |gamemode|Player needs to be in a specific gamemode|%gamemode%|1|Needs to be in creative. 0 = survival, 1 = creative, 2 = adventure mode|
 |has item|Player needs to have at least x amount of that item|id;amount;data;name;false/true|373;1;16461;Splash Potion of Waterbreathing|Needs to have a Splash Potion of Waterbreathing. Autorank will also show the name as specified (instead of the regular 'potion' name).|_Id_ is number of the item, see [this](http://hydra-media.cursecdn.com/minecraft.gamepedia.com/8/8c/DataValuesBeta.png). _amount_ is the amount of that item. _data_ (optional) is the extra data value. E.g. for coloured wool, you need to have different 'data' for the different colours. _name_ (optional) is the name that will be displayed in /ar check. Last parameter is optional as well. If true, the _name_ of the item must match for the requirement to be confirmed. When false, Autorank will only check if the item of the player matches the id, data and amount.|
+
+
+|location|Player needs to be at a specific location|x;y;z;world;radius|10;65;10;world_nether;5|Needs to be within 5 blocks of x=10,y=65 and z=10 in world 'world_nether'.|
+
+|global time|Player has to be online for x amount of time on your global Minecraft server network|%d %h %m|60m|Needs to be online for a total of 60 minutes
+|total time|Player needs to be with the server for at least x amount of time|%d %h %m|50d 10h|Must have joined (for the first time) at least 50 days + 10 hours ago|
+
+
+|in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
+
+### Statz requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=minecart, 3=pig, 4=pig in minecart, 5=horse|**Statz required**
+|players killed|Player needs to kill at least x players.|%players killed%|100|Needs to kill 100 players (can be any)|**Statz required**
+|mobs killed|Player needs to kill at least x mobs (of x type)|amount;mob type|500;spider|Needs to kill at least 500 spiders.|If no _mob type_ is specified, any mob will count. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) is a list of mob types. You can also use _WITHER_SKELETON_, _CHARGED_CREEPER_, _SPIDER_JOCKEY_, _CHICKEN_JOCKEY_, _KILLER_RABBIT_ and _ELDER_GUARDIAN_. **Statz required**.
 |blocks broken|Player needs to break at least x block (of x type).|id;amount;data;name|20;100|Needs to break 100 glass|_id_ is the id of the block to break. _amount_ is the amount of that block. _data_ is extra data for the block (i.e. coloured wool). _name_ is the name to show in /ar check. You can also only give an amount, and Autorank will check all total blocks. **Statz required**|
 |blocks placed|Player needs to place at least x block (of x type).|id;amount;data;name|20;100|Needs to place 100 glass blocks|**Statz required**
 |votes|Player needs to vote at least x times|%votes%|200|Needs to vote 200 times|**Statz required**, **Votifier required**
 |damage taken|Player needs to take at least x damage|%damage%|200|Needs to take at least 200 ticks of damage|**Statz required**
-|mobs killed|Player needs to kill at least x mobs (of x type)|amount;mob type|500;spider|Needs to kill at least 500 spiders.|If no _mob type_ is specified, any mob will count. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) is a list of mob types. You can also use _WITHER_SKELETON_, _CHARGED_CREEPER_, _SPIDER_JOCKEY_, _CHICKEN_JOCKEY_, _KILLER_RABBIT_ and _ELDER_GUARDIAN_. **Statz required**.
-|location|Player needs to be at a specific location|x;y;z;world;radius|10;65;10;world_nether;5|Needs to be within 5 blocks of x=10,y=65 and z=10 in world 'world_nether'.|
+
+
+### Factions requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |faction power|Player's faction needs to have at least x faction power|%faction power%|10|Needs to have 10 faction power.|**Factions required**
-|players killed|Player needs to kill at least x players.|%players killed%|100|Needs to kill 100 players (can be any)|**Statz required**
-|global time|Player has to be online for x amount of time on your global Minecraft server network|%d %h %m|60m|Needs to be online for a total of 60 minutes
-|total time|Player needs to be with the server for at least x amount of time|%d %h %m|50d 10h|Must have joined (for the first time) at least 50 days + 10 hours ago|
-|blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=minecart, 3=pig, 4=pig in minecart, 5=horse|**Statz required**
+
+### WorldGuard requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
 |worldguard region|Player must be in a specific WorldGuard region|%name of region%|TestRegion|Needs to be in region 'TestRegion'|**WorldGuard required**|
 
+### mcMMO requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |mcmmo skill level|Player needs to have at least x level in a certain skill|level;skill|100;mining|Needs to have level 100 in mining|**mcMMO required**|
@@ -39,6 +59,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |acidisland level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**AcidIsland required**|
 |askyblock level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**Askyblock required**|
 
+### Jobs requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |jobs current points|Player needs x points in their current job in Jobs|points|100|Needs to have 100 points|**Jobs required**|
@@ -46,6 +67,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |jobs level|Player needs to have level x in a job from Jobs|level;job name|100;mining|Needs to have at least level 100 in job 'mining'.|**Jobs required**|
 |jobs experience|Player needs to have x experience in a job from Jobs|xp;job name|100;mining|Needs to have at least 100 xp experience in job 'mining'.|**Jobs required**|
 
+### GriefPrevention requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |grief prevention claims|Player needs to have x claims in GriefPrevention|amount|24|Needs to have at least 24 claims in GriefPrevention.|**GriefPrevention required**|
@@ -57,12 +79,14 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |has advancement|Player needs to have x advancements|amount|10|Needs to have obtained at least 10 advancements||
 |has advancement|Player needs to have advancement x|advancement JSON string; displayname|'minecraft:story/shiny_gear;Shiny gear'|Needs to have obtained advancement 'Shiny gear'|Advancements strings can be found [here](https://minecraft.gamepedia.com/Advancements).|
 
+### RPGme requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
 |rpgme combat level|Player needs to have at least a combat level of x of RPGme|combat level|40|Needs to have at least combat level 40|**RPGme required**|
-|in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
 
+
+### BattleLevels requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |battlelevels kdr|Player needs have a kill-death/ratio in BattleLevels of X|kdr|20|Needs to have a KDR of 20|**BattleLevels required**|
@@ -73,7 +97,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |battlelevels score|Player needs have a score X in BattleLevels|score|60|Needs to have a score of 60|**BattleLevels required**|
 
 
-## RESULTS
+## Results
 
 |Name of result|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
