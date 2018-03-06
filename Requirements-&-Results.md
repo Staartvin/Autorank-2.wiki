@@ -3,14 +3,17 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 **Note: you can use the arrow keys to scroll to the right!**
 
 A list of requirements sorted by functionality:
-* Basic requirements
-* Statz requirements
-* Factions requirements
-* WorldGuard requirements
-* mcMMO requirements
-* AcidIsland / aSkyBlock requirements
-* AcidIsland / aSkyBlock requirements
-* AcidIsland / aSkyBlock requirements
+* [Basic requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#basic-requirements)
+* [Statz requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#statz-requirements)
+* [Factions requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#factions-requirements)
+* [WorldGuard requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#worldguard-requirements)
+* [mcMMO requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#mcmmo-requirements)
+* [AcidIsland / aSkyBlock requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#acidisland--askyblock-requirements)
+* [Essentials(X) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#essentialsx-requirements)
+* [Jobs requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#jobs-requirements)
+* [GriefPrevention requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#griefprevention-requirements)
+* [RPGme requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#rpgme-requirements)
+* [BattleLevels](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#battlelevels-requirements)
 
 ## Requirements
 
