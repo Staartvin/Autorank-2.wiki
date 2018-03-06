@@ -50,12 +50,12 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
 |rpgme combat level|Player needs to have at least a combat level of x of RPGme|combat level|40|Needs to have at least combat level 40|**RPGme required**|
 |in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
-|battlelevels kdr|Player needs have a kill-death/ratio in BattleLevels of X|kdr|20|Needs to have a KDR of 20||
-|battlelevels kills|Player needs have X number of kills in BattleLevels|kills|150|Needs to have 150 kills||
-|battlelevels killstreak|Player needs have a BattleLevels killstreak of X|killstreak|5|Needs to have a killstreak of 5 in BattleLevels||
-|battlelevels top killstreak|Player needs have a killstreak that was at least as high as X in BattleLevels|killstreak|10|Needs to have had a killstreak of at least 10||
-|battlelevels level|Player needs have level X in BattleLevels|level|24|Needs to have level 24||
-|battlelevels score|Player needs have a score X in BattleLevels|score|60|Needs to have a score of 60||
+|battlelevels kdr|Player needs have a kill-death/ratio in BattleLevels of X|kdr|20|Needs to have a KDR of 20|**BattleLevels required**|
+|battlelevels kills|Player needs have X number of kills in BattleLevels|kills|150|Needs to have 150 kills|**BattleLevels required**|
+|battlelevels killstreak|Player needs have a BattleLevels killstreak of X|killstreak|5|Needs to have a killstreak of 5 in BattleLevels|**BattleLevels required**|
+|battlelevels top killstreak|Player needs have a killstreak that was at least as high as X in BattleLevels|killstreak|10|Needs to have had a killstreak of at least 10|**BattleLevels required**|
+|battlelevels level|Player needs have level X in BattleLevels|level|24|Needs to have level 24|**BattleLevels required**|
+|battlelevels score|Player needs have a score X in BattleLevels|score|60|Needs to have a score of 60|**BattleLevels required**|
 
 
 ## RESULTS
