@@ -13,7 +13,8 @@ A list of requirements sorted by functionality:
 * [Jobs requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#jobs-requirements)
 * [GriefPrevention requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#griefprevention-requirements)
 * [RPGme requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#rpgme-requirements)
-* [BattleLevels](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#battlelevels-requirements)
+* [BattleLevels requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#battlelevels-requirements)
+* [Quests requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-requirements)
 
 ## Requirements
 
