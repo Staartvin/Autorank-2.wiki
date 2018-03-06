@@ -113,6 +113,13 @@ A list of requirements sorted by functionality:
 |battlelevels level|Player needs have level X in BattleLevels|level|24|Needs to have level 24|**BattleLevels required**|
 |battlelevels score|Player needs have a score X in BattleLevels|score|60|Needs to have a score of 60|**BattleLevels required**|
 
+### Quests requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
+|quests quest points|Player needs to have at least X quest points in Quests|points|100|Needs to have at least 100 quest points|**Quests required**|
+|quests complete quest|Player needs to complete a quest in Quests|questname|"Kill Mother Theresa"|Needs to complete the quest "Kill Mother Theresa"|**Quests required**|
+|quests active quests|Player needs to have at least X active quests in Quests|numberofquests|5|Needs to have at least 5 active quests|**Quests required**|
+|quests completed points|Player needs to have at least X completed quests in Quests|points|100|Needs to have at least 100 completed quests|**Quests required**|
 
 ***
 
