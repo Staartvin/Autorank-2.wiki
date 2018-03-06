@@ -100,6 +100,9 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 |battlelevels score|Player needs have a score X in BattleLevels|score|60|Needs to have a score of 60|**BattleLevels required**|
 
 
+***
+
+
 ## Results
 
 |Name of result|Explanation|Format|Example|Explanation of example|Extra info|
