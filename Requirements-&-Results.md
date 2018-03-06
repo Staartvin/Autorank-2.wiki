@@ -17,7 +17,7 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 
 |location|Player needs to be at a specific location|x;y;z;world;radius|10;65;10;world_nether;5|Needs to be within 5 blocks of x=10,y=65 and z=10 in world 'world_nether'.|
 
-|global time|Player has to be online for x amount of time on your global Minecraft server network|%d %h %m|60m|Needs to be online for a total of 60 minutes
+|global time|Player has to be online for x amount of time on your global Minecraft server network|%d %h %m|60m|Needs to be online for a total of 60 minutes|
 |total time|Player needs to be with the server for at least x amount of time|%d %h %m|50d 10h|Must have joined (for the first time) at least 50 days + 10 hours ago|
 
 
@@ -25,13 +25,13 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 
 ### Statz requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
-|blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=minecart, 3=pig, 4=pig in minecart, 5=horse|**Statz required**
-|players killed|Player needs to kill at least x players.|%players killed%|100|Needs to kill 100 players (can be any)|**Statz required**
-|mobs killed|Player needs to kill at least x mobs (of x type)|amount;mob type|500;spider|Needs to kill at least 500 spiders.|If no _mob type_ is specified, any mob will count. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) is a list of mob types. You can also use _WITHER_SKELETON_, _CHARGED_CREEPER_, _SPIDER_JOCKEY_, _CHICKEN_JOCKEY_, _KILLER_RABBIT_ and _ELDER_GUARDIAN_. **Statz required**.
+|blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=minecart, 3=pig, 4=pig in minecart, 5=horse|**Statz required**|
+|players killed|Player needs to kill at least x players.|%players killed%|100|Needs to kill 100 players (can be any)|**Statz required**|
+|mobs killed|Player needs to kill at least x mobs (of x type)|amount;mob type|500;spider|Needs to kill at least 500 spiders.|If no _mob type_ is specified, any mob will count. [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) is a list of mob types. You can also use _WITHER_SKELETON_, _CHARGED_CREEPER_, _SPIDER_JOCKEY_, _CHICKEN_JOCKEY_, _KILLER_RABBIT_ and _ELDER_GUARDIAN_. **Statz required**.|
 |blocks broken|Player needs to break at least x block (of x type).|id;amount;data;name|20;100|Needs to break 100 glass|_id_ is the id of the block to break. _amount_ is the amount of that block. _data_ is extra data for the block (i.e. coloured wool). _name_ is the name to show in /ar check. You can also only give an amount, and Autorank will check all total blocks. **Statz required**|
-|blocks placed|Player needs to place at least x block (of x type).|id;amount;data;name|20;100|Needs to place 100 glass blocks|**Statz required**
+|blocks placed|Player needs to place at least x block (of x type).|id;amount;data;name|20;100|Needs to place 100 glass blocks|**Statz required**|
 |votes|Player needs to vote at least x times|%votes%|200|Needs to vote 200 times|**Statz required**, **Votifier required**
-|damage taken|Player needs to take at least x damage|%damage%|200|Needs to take at least 200 ticks of damage|**Statz required**
+|damage taken|Player needs to take at least x damage|%damage%|200|Needs to take at least 200 ticks of damage|**Statz required**|
 
 
 ### Factions requirements
