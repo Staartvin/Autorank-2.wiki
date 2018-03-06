@@ -4,8 +4,13 @@ Autorank has got quite a lot of requirements and results that can be used. Most 
 
 A list of requirements sorted by functionality:
 * Basic requirements
-* Basic requirements
-* Basic requirements
+* Statz requirements
+* Factions requirements
+* WorldGuard requirements
+* mcMMO requirements
+* AcidIsland / aSkyBlock requirements
+* AcidIsland / aSkyBlock requirements
+* AcidIsland / aSkyBlock requirements
 
 ## Requirements
 
