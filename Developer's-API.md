@@ -1,6 +1,6 @@
 Hello developer.
 
-You probably came here because you wanted to implement support for your own plugin with Autorank. Or perhaps you wanted to know how Autorank works? You're at the right place. You'll get to know how Autorank exactly works and what kind of data Autorank can provide you. Below you will find some general information about how to hook into Autorank and some examples. If you need more information beyond that, you are able to view the java docs here: [http://178.62.255.148:8080/job/Autorank/javadoc/](https://ci.staartvin.com/job/Autorank/javadoc/). 
+You probably came here because you wanted to implement support for your own plugin with Autorank. Or perhaps you wanted to know how Autorank works? You're at the right place. You'll get to know how Autorank exactly works and what kind of data Autorank can provide you. Below you will find some general information about how to hook into Autorank and some examples. If you need more information beyond that, you are able to view the javadocs [here](https://ci.staartvin.com/job/Autorank/javadoc/). 
 
 ***
 
