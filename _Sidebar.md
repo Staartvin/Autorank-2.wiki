@@ -1,4 +1,5 @@
 [Home](https://github.com/Staartvin/Autorank-2/wiki)
+
 [API documentation](https://github.com/Staartvin/Autorank-2/wiki/Developer%27s-API)
 ## Installation
 [How to install Autorank?](https://github.com/Staartvin/Autorank-2/wiki/Installation)  
