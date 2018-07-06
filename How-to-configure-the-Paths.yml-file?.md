@@ -352,7 +352,7 @@ It's pretty simple, the prerequisites are now world specific!
 
 #### Allow a player to complete a path multiple times
 
-By default, once a player has completed a Path, he is prohibited from choosing that path again. In the case of our marathon path, a player can only participate (and finish) a marathon once. If you want players to be able to do path many times, you can add an 'infinite path' option, like this:
+By default, once a player has completed a Path, he is prohibited from choosing that path again. In the case of our marathon path, a player can only participate (and finish) a marathon once. If you want players to be able to do path many times, you can add an 'is repeatable' option, like this:
 
 ```YAML
 Running a marathon:
@@ -372,7 +372,7 @@ Running a marathon:
             value: 10000
     options:
         display name: "Marathon"
-        infinite pathing: true
+        is repeatable: true
 ```
 At the bottom, you can see the new option in action. That's all there is to it. Note that the 'upon choosing' results will only be performed the first time a player chooses this path.
 
