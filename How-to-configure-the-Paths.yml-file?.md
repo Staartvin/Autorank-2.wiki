@@ -18,6 +18,8 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Automatically assign a path to a player](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#automatically-assign-a-path-to-a-player)
     - [Only show a path in _/ar view list_ when a player meets the path's prerequisites](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#only-show-a-path-in-ar-view-list-when-a-player-meets-the-paths-prerequisites)
     - [Change the description of a requirement](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#give-a-requirement-a-custom-description)
+    - [Store progress of a de-activated path](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#store-progress-of-a-path-when-a-user-de-activates-a-path)
+
 
 Without further ado, let's get started!
 
