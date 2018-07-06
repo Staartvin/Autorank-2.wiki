@@ -378,19 +378,7 @@ At the bottom, you can see the new option in action. That's all there is to it. 
 
 #### Automatically assign a path to a player
 
-By default, a player has to explicitly choose a path by performing the **/ar choose** command. I can imagine that you want some paths to be automatically assigned to a player. Well, I've got you covered here (again)! Autorank can assign a path to a player if he meets the prerequisites of that path. However, it's not that easy. You can imagine that when there are multiple paths available to choose from, Autorank has to make some kind of decision. That's why there are priorities! Each path has a default priority of 1, which you can change. Priorities are positive integers, where a larger value means a higher priority. If a path has a higher priority than another path, the former will be assigned to the player.
-
-Here's a detailed pseudo-algorithm of how Autorank decides what path to assign to a player:
-- 1 - Get the highest priority path that has not been completed by the player yet
-    - If multiple found, choose the one that appears first in the Paths.yml
-    - If none found, continue to step 2
-- 2 - Get the highest priority path that can be repeated again (see here for more info)
-    - If multiple found, choose the one that appears first in the Paths.yml
-    - If none found, continue to step 3
-- 3 - Go to step 1 again, but this time look for the second highest priority, etc.
-- 4 - Keep doing step 1 through 3 until there is a suitable path found or all paths in the Paths.yml have been checked
-
-Note that **this algorithm will not always assign a path to a player**, sometimes step 4 is reached and no suitable path has been found to assign to the player.
+By default, a player has to explicitly choose a path by performing the **/ar choose** command. I can imagine that you want some paths to be automatically assigned to a player. Well, I've got you covered here (again)! Autorank can assign a path to a player if he meets the prerequisites of that path. In Autorank v4.2.3 and lower, priorities were used to determine which path would be assigned. However, in the latest versions of Autorank, the notion of priorities is removed.
 
 Now here's how to allow a path to be automatically assigned to a player:
 
@@ -416,32 +404,7 @@ Running a marathon:
         auto choose: true
 ```
 
-The _auto choose_ options has been added to the path. This will tell Autorank that the path may be automatically assigned to a player. If you want to change the priority of a path, you can do it like so:
-
-```YAML
-Running a marathon:
-    prerequisites:
-        in group: 
-            value: Participants
-            options:
-                world: marathonworld
-    upon choosing:
-        message: 
-            value: "You are now participating in a marathon!"
-    requirements:
-        blocks moved: 
-            value: 500;0
-    results:
-        money: 
-            value: 10000
-    options:
-        display name: "Marathon"
-        infinite pathing: true
-        auto choose: true
-        priority: 10
-```
-
-The priority can be any positive integer (up to 2 147 483 647). Yup, that's two billion, I doubt you'll ever have that many paths. But if you do, please send me a screenshot of it!
+The _auto choose_ option has been added to the path. This will tell Autorank that the path may be automatically assigned to a player. 
 
 #### Only show a path in _/ar view list_ when a player meets the path's prerequisites
 
