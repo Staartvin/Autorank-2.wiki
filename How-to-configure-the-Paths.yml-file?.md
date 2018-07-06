@@ -18,6 +18,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Automatically assign a path to a player](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#automatically-assign-a-path-to-a-player)
     - [Only show a path in _/ar view list_ when a player meets the path's prerequisites](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#only-show-a-path-in-ar-view-list-when-a-player-meets-the-paths-prerequisites)
     - [Change the description of a requirement](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#give-a-requirement-a-custom-description)
+    - [Change the description of a result](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#give-a-result-a-custom-description)
     - [Store progress of a de-activated path](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#store-progress-of-a-path-when-a-user-de-activates-a-path)
 
 
@@ -456,7 +457,7 @@ As you can see, a player will now see 'Complete the mob hunt!' instead of 'Have 
 
 #### Give a result a custom description
 
-Much like setting a description for a requirement, as is shown here, you can set a custom description for a result. Here's how to do it:
+Much like setting a description for a requirement, as is shown [here](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#give-a-requirement-a-custom-description), you can set a custom description for a result. Here's how to do it:
 
 ```YAML
 Completing the mob hunt:
