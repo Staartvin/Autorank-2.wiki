@@ -454,7 +454,29 @@ Completing the mob hunt:
 
 As you can see, a player will now see 'Complete the mob hunt!' instead of 'Have permission mobhunt.complete'.
 
+#### Give a result a custom description
+
+Much like setting a description for a requirement, as is shown here, you can set a custom description for a result. Here's how to do it:
+
+```YAML
+Completing the mob hunt:
+    prerequisites:
+        in group: 
+            value: BountyHunters
+    requirements:
+        permission: 
+            value: mobhunt.complete
+    results:
+        money: 
+            value: 10000
+            options:
+                description: 'Get a boat-load of cash!'
+```
+
+As you can see, a player will now see 'Get a boat-load of cash' when they try to view the path and its results.
+
 #### Store progress of a path when a user de-activates a path
+
 Using Autorank, players can choose to activate paths (using **/ar choose**) and can create progress on this path. However, they are also free to de-activate the path at any moment they like. Normally, when a player de-activates a path, his progress on the path is reset. This means that the player has to restart when he activates the path again. If, instead, you want the player to be able to start where he left off before de-activating the path, you can do the following:
 
 ```YAML
