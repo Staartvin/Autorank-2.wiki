@@ -451,3 +451,23 @@ Completing the mob hunt:
 ```
 
 As you can see, a player will now see 'Complete the mob hunt!' instead of 'Have permission mobhunt.complete'.
+
+#### Store progress of a path when a user de-activates a path
+Using Autorank, players can choose to activate paths (using **/ar choose**) and can create progress on this path. However, they are also free to de-activate the path at any moment they like. Normally, when a player de-activates a path, his progress on the path is reset. This means that the player has to restart when he activates the path again. If, instead, you want the player to be able to start where he left off before de-activating the path, you can do the following:
+
+```YAML
+Path with stored progress:
+    prerequisites:
+        in group: 
+            value: SomeGroup
+    requirements:
+        permission: 
+            value: have.some.permission
+        money:
+            value: 5000
+    results:
+        money: 
+            value: 250
+    options:
+        store progress on deactivation: true
+```
