@@ -36,6 +36,11 @@ A list of requirements sorted by functionality:
 |in group|Player needs to be in a group/rank x|group name|TrumpSupporters|Needs to be in rank 'TrumpSupporters'||
 |permission|Player needs to have a specific permission|%permission%|some.random.permission|Needs to have permission 'some.random.permission'|
 |in biome|Player needs to be in a specific biome|%name of biome%|RIVER|Needs to be in RIVER biome.| [Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)'s list of biomes.|
+|active paths|Player needs to have at least x active paths|%number of active paths%|10|Needs to have 10 active paths.||
+|active paths|Player needs to have a certain path active|%name of active path%|Cool Path|Needs to have 'Cool Path' as an active path.||
+|completed paths|Player needs to have at least x completed paths|%number of completed paths%|10|Needs to have 10 completed paths.||
+|completed paths|Player needs to have completed a certain path|%name of completedpath%|Cool Path|Needs to have completed path 'Cool Path'.||
+
 
 ### Statz requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
