@@ -496,3 +496,24 @@ Path with stored progress:
     options:
         store progress on deactivation: true
 ```
+
+#### Toggle whether a path can be partially completed or not
+
+In previous versions of Autorank (4.2.3 and lower), you could only set whether all paths could be completed in steps or not. In Autorank v4.2.4 and up, you can set whether a player can complete a path partially on a per-path basis. Let's say you want a player to be able to progress on a path and then deactivate the path for a bit. By default, all paths allow partial completion. If you want to disable the behaviour mentioned above (note that this means that a player can only complete a path if he meets all requirements of that path at _the same time_), you can do so by adjusting the option 'allow partial completion', see the example below:
+
+```YAML
+Path where all requirements should be met at the same time:
+    prerequisites:
+        in group: 
+            value: SomeGroup
+    requirements:
+        permission: 
+            value: have.some.permission
+        money:
+            value: 5000
+    results:
+        money: 
+            value: 250
+    options:
+        allow partial completion: false
+```
