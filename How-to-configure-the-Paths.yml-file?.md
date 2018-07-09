@@ -20,7 +20,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Change the description of a requirement](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#give-a-requirement-a-custom-description)
     - [Change the description of a result](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#give-a-result-a-custom-description)
     - [Store progress of a de-activated path](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#store-progress-of-a-path-when-a-user-de-activates-a-path)
-
+    - [Restrict that a player can only complete a path when all requirements are met at the same time](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#toggle-whether-a-path-can-be-partially-completed-or-not)
 
 Without further ado, let's get started!
 
