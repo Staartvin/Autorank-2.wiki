@@ -39,7 +39,7 @@ A list of requirements sorted by functionality:
 |active paths|Player needs to have at least x active paths|%number of active paths%|10|Needs to have 10 active paths.||
 |active paths|Player needs to have a certain path active|%name of active path%|Cool Path|Needs to have 'Cool Path' as an active path.||
 |completed paths|Player needs to have at least x completed paths|%number of completed paths%|10|Needs to have 10 completed paths.||
-|completed paths|Player needs to have completed a certain path|%name of completedpath%|Cool Path|Needs to have completed path 'Cool Path'.||
+|completed paths|Player needs to have completed a certain path|%name of completed path%|Cool Path|Needs to have completed path 'Cool Path'.||
 
 
 ### Statz requirements
