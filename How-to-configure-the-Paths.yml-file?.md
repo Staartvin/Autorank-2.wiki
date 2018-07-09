@@ -517,3 +517,5 @@ Path where all requirements should be met at the same time:
     options:
         allow partial completion: false
 ```
+
+Note that this means that a player can only complete the path once he meets the permission and money requirement at the same time! If partial completion is turned on for the path, the player could first complete the permission requirement and later on complete the money requirement (while not meeting the permission requirement at that specific moment in time). 
