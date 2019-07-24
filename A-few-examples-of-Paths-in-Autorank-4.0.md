@@ -67,6 +67,8 @@ Member to Veteran:
     auto choose: true
     show based on prerequisites: true
 ```
+This configuration will rank up players if they are a Recruit then rank then from Recruit to Member after they have played for at least 25 hours, moved 5000 blocks, voted 10 times and have an xp level of 5. Then, players can rank from Member to Veteran when they play at least 100 hours, moved 45000 blocks, voted 25 times and have an xp level of 25. Seems straightforward, right?
+
 ## Another linear timing ranking system
 
 ```YAML
@@ -81,16 +83,16 @@ recruit:
     command:
       value: lp user &p promote survival 
     command2:
-      value: broadcast &p has just ranked up to Next Rank!
+      value: broadcast &p has just ranked up to Member!
     message:
-      value: Congratulations, you are now Next Rank!
+      value: Congratulations, you are now Member!
   options:
-    display name: Next Rank
+    display name: Member
     auto choose: true
     show based on prerequisites: true
 ```
+This configuration will rank up players if they are a Recruit then rank then from Recruit to Member after they have played for at least 2 hours.
 
-This configuration will rank up players from Recruited to Member after they have played for at least 25 hours, moved 5000 blocks and have an xp level of 5. Then, players can rank from Member to Veteran when they play at least 100 hours, moved 45000 blocks and have an xp level of 25. Seems straightforward, right?
 
 ## Another linear ranking system
 (Thanks to dutchy1001 for this example)
