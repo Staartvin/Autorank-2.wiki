@@ -72,7 +72,7 @@ This configuration will rank up players if they are a Recruit then rank then fro
 ## Another linear timing ranking system
 
 ```YAML
-recruit:
+Default:
   prerequisites:
     in group:
       value: default
