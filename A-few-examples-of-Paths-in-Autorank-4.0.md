@@ -90,6 +90,24 @@ recruit:
     display name: Member
     auto choose: true
     show based on prerequisites: true
+Member:
+  prerequisites:
+    in group:
+      value: member
+  requirements:
+    time:
+      value: 4d
+  results:
+    command:
+      value: lp user &p promote survival 
+    command2:
+      value: broadcast &p has just ranked up to VIP!
+    message:
+      value: Congratulations, you are now VIP!
+  options:
+    display name: VIP
+    auto choose: true
+    show based on prerequisites: true
 ```
 This configuration will rank up players if they are a Recruit then rank then from Recruit to Member after they have played for at least 2 hours.
 
