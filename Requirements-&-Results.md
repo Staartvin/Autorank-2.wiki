@@ -23,7 +23,7 @@ A list of requirements sorted by functionality:
 
 ### Basic requirements
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
-|---|---|---|---|---|---|
+| :--- | :--- | :--- | :--- | :--- | :--- |
 |time|Player needs x amount of time|%d %h %m|1d 1h 1m|Needs 1 day + 1 hour + 1m of play time|
 |exp|Player needs experience level x|%level%|20|Needs level 20|
 |money|Player needs x money|%money%|2000|Needs 2000 money|**Vault required**|
