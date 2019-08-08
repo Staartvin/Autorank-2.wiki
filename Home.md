@@ -1,6 +1,6 @@
 ![Autorank](https://www.spigotmc.org/attachments/autorank-logo-png.16963/)
 
-Autorank is an automatic ranking plugin that allows you to set rank-ups that have requirements. You can create requirements that make certain a player has at least x amount of money or x minutes played.
+Autorank is an automatic ranking plugin that allows you to set rank-ups that have requirements. You can create requirements that make certain a player has at least x amount of money or x minutes played. 
 
 _An example:_
 
@@ -23,6 +23,7 @@ When he has played for more than 10 minutes and broke at least 10 iron ore, he w
 * a lot of special requirements
 * mega customisable
 * can interact as a group on different servers in the same server network. (Keeps track of time on the whole server network)
+* OP players are exempt from time being recorded
 
 ## What does it support?
 * votes
