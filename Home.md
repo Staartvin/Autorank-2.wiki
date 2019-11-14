@@ -1,4 +1,4 @@
-![Autorank](https://www.spigotmc.org/attachments/autorank-logo-png.16963/)
+![Autorank logo](https://www.spigotmc.org/attachments/autorank-logo-png.16963/)
 
 Autorank is an automatic ranking plugin that allows you to set rank-ups that have requirements. You can create requirements that make certain a player has at least x amount of money or x minutes played. 
 
