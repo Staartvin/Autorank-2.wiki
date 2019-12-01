@@ -30,3 +30,16 @@
 |/ar reset [player] [action]|_Reset the data of a given player (either their progress, chosen path or completed paths)._|
 |/ar activity [player] [time]|_View the activity of the last x time of a player._|
 |/ar backup [data file]|_Create a backup of data files. You can either specify a data file or leave it blank to backup all data files._|
+
+
+***
+# /ar check 
+Check the progress of yourself or another player on a path.
+
+### Variantions
+* /ar check
+* /ar check <path name>
+* /ar check <player name>
+* /ar check <player> <path name>
+
+***
