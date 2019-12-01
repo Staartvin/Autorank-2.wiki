@@ -38,8 +38,8 @@ Check the progress of yourself or another player on a path.
 
 ### Variantions
 * /ar check
-* /ar check <path name>
-* /ar check <player name>
-* /ar check <player> <path name>
+* /ar check [path name]
+* /ar check [player name]
+* /ar check [player] [path name]
 
 ***
