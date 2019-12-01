@@ -226,3 +226,24 @@ Command | Explanation
 /ar times `player name` | Show `player name`'s time statistics.
 
 ***
+## /ar reset
+Reset the progress of a player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar reset `player name` `progress`| Reset the progress of player `player name` on all active paths.
+/ar reset `player name` `activepaths`| Remove all active paths of player `player name`.
+/ar reset `player name` `completedpaths`| Remove all completed paths of player `player name`.
+
+***
+## /ar backup
+Backup playerdata storage or play-time storage.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar backup `playerdata` | Backup all playerdata storage.
+/ar backup `storage` | Backup all play-time storage.
+
+***
