@@ -31,3 +31,51 @@ Command | Explanation
 /ar leaderboard `type` `force` | Check the leaderboard of a certain type and force it to update. 
 
 ***
+
+## /ar help 
+Get a list of commands that you can perform. Note that when the option 'show help command based on permission' is enabled, Autorank will only show you the commands you have access to.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar help | Shows the first page of a list of commands.
+/ar help `page` | Shows page `page` of a list of commands.
+
+***
+## /ar set
+Set the play-time of a player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar set `player name` `time` | Set the time of player `player name` to `time` minutes.
+
+***
+## /ar add
+Add play-time to a player's current play-time.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar add `player name` `time` | Add `time` minutes to player `player name`.
+
+***
+## /ar remove
+Remove play-time from a player's current play-time.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar remove `player name` `time` | Remove `time` minutes from player `player name`.
+
+***
+## /ar gcheck 
+Check the global play-time of yourself or another player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar gcheck | Check your global play-time
+/ar gcheck `player name` | Check global play-time of player `player name`
+
+***
