@@ -198,12 +198,31 @@ Command | Explanation
 /ar view `path` | Check out all prerequisites, requirements and results of path `path`.
 
 ***
-## /ar view
-Check out a path without choosing it. You'll see the prerequisites, requirements and results of that path.
+## /ar choose
+Join/choose a path.
 
 ### Variations
 Command | Explanation
 --- | --- 
-/ar view `path` | Check out all prerequisites, requirements and results of path `path`.
+/ar choose `path` | Choose path `path`.
+
+***
+## /ar deactivate
+Deactivate a path (if allowed). Note that you may lose your progress if you do so.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar deactivate `path` | Deactivate path `path`.
+
+***
+## /ar times
+Show the total, daily, weekly and monthly play-time of a player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar times | Show your own time statistics.
+/ar times `player name` | Show `player name`'s time statistics.
 
 ***
