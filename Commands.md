@@ -162,4 +162,48 @@ Command | Explanation
 /ar track `id` `path`| See your progress on requirement `id` of path `path`.
 
 ***
+## /ar hooks
+Check which third-party plugins Autorank is connected to (through PluginLibrary).
 
+### Variations
+Command | Explanation
+--- | --- 
+/ar hooks | Check the plugins Autorank is connected to.
+
+***
+## /ar gset
+Set the global play-time of a player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar gset `player name` `time`| Set the global play-time of player `player` to `time` minutes.
+
+***
+## /ar gadd
+Add global play-time to a player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar gadd `player name` `time`| Add `time` minutes of global play-time to player `player` 
+
+***
+## /ar view
+Check out a path without choosing it. You'll see the prerequisites, requirements and results of that path.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar view `path` | Check out all prerequisites, requirements and results of path `path`.
+
+***
+## /ar view
+Check out a path without choosing it. You'll see the prerequisites, requirements and results of that path.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar view `path` | Check out all prerequisites, requirements and results of path `path`.
+
+***
