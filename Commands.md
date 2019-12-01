@@ -102,3 +102,46 @@ Command | Explanation
 /ar import `--overwrite-all` | Import flat-file storage to your local and global storage and override the current values in both the local and global storage.
 
 ***
+## /ar archive
+Archive old play-time entries below a certain threshold.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar archive `time` | Remove the entries of players that have less play-time than `time` minutes.
+
+***
+## /ar debug
+Create a debug file that can be given to a developer of Autorank to quickly find out all details about your Autorank set-up.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar debug | Creates a debug file in the **debug** folder of Autorank.
+
+***
+## /ar sync
+Synchronize the global storage (MySQL database) with your local storage (flat-file).
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar sync | Add time of each player stored in the flat-file and add it to the MySQL database.
+/ar sync reverse | Add time of each player stored in the MySQL database and add it to the flat-file.
+
+***
+## /ar syncstats
+Deprecated command. It was used to synchronize data between Stats and Statz, but it does not work anymore.
+
+
+***
+## /ar sync
+Synchronize the global storage (MySQL database) with your local storage (flat-file).
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar sync | Add time of each player stored in the flat-file and add it to the MySQL database.
+/ar sync reverse | Add time of each player stored in the MySQL database and add it to the flat-file.
+
+***
