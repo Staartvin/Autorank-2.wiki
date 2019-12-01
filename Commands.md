@@ -135,13 +135,31 @@ Deprecated command. It was used to synchronize data between Stats and Statz, but
 
 
 ***
-## /ar sync
-Synchronize the global storage (MySQL database) with your local storage (flat-file).
+## /ar complete
+Try to complete a requirement of a path.
 
 ### Variations
 Command | Explanation
 --- | --- 
-/ar sync | Add time of each player stored in the flat-file and add it to the MySQL database.
-/ar sync reverse | Add time of each player stored in the MySQL database and add it to the flat-file.
+/ar complete `id` `path` | Complete a requirement `id` of path `path`.
 
 ***
+## /ar fcheck
+Force a rank-up check on a player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar fcheck `player name` | Force a check on player `player name`
+
+***
+## /ar track
+Track your progress on a specific requirement.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar track `id` `path`| See your progress on requirement `id` of path `path`.
+
+***
+
