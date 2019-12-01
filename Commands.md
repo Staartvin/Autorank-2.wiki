@@ -79,3 +79,26 @@ Command | Explanation
 /ar gcheck `player name` | Check global play-time of player `player name`
 
 ***
+## /ar reload
+Reload the configuration files of Autorank.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar reload | Reload the configuration files of Autorank.
+
+***
+## /ar import
+Import play-time from a flat-file. Make sure you have your files to be imported (Total_time.yml, Daily_time.yml, etc.) in the **imports** folder of the Autorank folder. Note that you can also combine parameters of this command. This means you can use the command like this: _/ar import --overwrite-flatfile --db_.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar import | Import flat-file storage to your local storage. If there is already time stored in your local storage, it will add them together.
+/ar import `--db` | Import flat-file storage to your local storage **and** global storage. Imported times will be added together with already existing times.
+/ar import `--db-only` | Import flat-file storage to your **global** storage (MySQL database) and not to your local storage. It will add the imported time to the already existing time.
+/ar import `--overwrite-flatfile` | Import flat-file storage to your local storage only and overwrite the current values that are in your local storage.
+/ar import `--overwrite-db` | Import flat-file storage to your local and global storage, but only overwrite your global storage and _add_ to your local storage.
+/ar import `--overwrite-all` | Import flat-file storage to your local and global storage and override the current values in both the local and global storage.
+
+***
