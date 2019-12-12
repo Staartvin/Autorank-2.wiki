@@ -59,6 +59,11 @@ Command | Explanation
 --- | --- 
 /ar add `player name` `time` | Add `time` minutes to player `player name`.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.add` | Allows a player to add time to another player (including themself).
+
 ***
 ## /ar remove
 Remove play-time from a player's current play-time.
