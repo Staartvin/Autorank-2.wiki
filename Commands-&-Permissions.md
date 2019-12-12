@@ -1,3 +1,4 @@
+### This page was last updated on 2019-12-12.
 This page documents all commands (and their respective permissions when applicable). Permissions that are not associated with a command can be found [here](https://github.com/Staartvin/Autorank-2/wiki/Commands-&-Permissions#additional-permissions).
 
 ***
