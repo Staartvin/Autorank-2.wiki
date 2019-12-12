@@ -81,7 +81,7 @@ Default:
       value: 2h
   results:
     command:
-      value: lp user &p promote survival 
+      value: lp user &p promote <track_name> 
     command2:
       value: broadcast &p has just ranked up to Member!
     message:
