@@ -3,7 +3,7 @@
 This page documents all commands (and their respective permissions when applicable).
 
 ***
-## /ar check 
+# /ar check 
 Check the progress of yourself or another player on a path.
 
 ### Variations
@@ -22,7 +22,7 @@ Permission| Explanation
 
 ***
 
-## /ar leaderboard
+# /ar leaderboard
 Check the leaderboard to see who's got the most play-time.
 
 ### Variations
