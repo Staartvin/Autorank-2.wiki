@@ -15,8 +15,7 @@
 [Requirements & Results](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results)  
 [Examples](https://github.com/Staartvin/Autorank-2/wiki/A-few-examples-of-Paths-in-Autorank-4.0)
 ## Permissions & Commands
-[Permissions](https://github.com/Staartvin/Autorank-2/wiki/Permissions)  
-[Commands](https://github.com/Staartvin/Autorank-2/wiki/Commands)  
+[Commands & Permissions](https://github.com/Staartvin/Autorank-2/wiki/Commands-&-Permissions)  
 ## Bug report
 [Report a bug](https://github.com/Staartvin/Autorank-2/wiki/Reporting-bugs)
 ***
