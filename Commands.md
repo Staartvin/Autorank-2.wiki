@@ -14,6 +14,12 @@ Command | Explanation
 /ar check `player name` | Check all the paths `player name` is on
 /ar check `player` `path name` | Check the progress of player `player name` for path `path name`
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.check` | Allows a player to check their own paths.
+`autorank.checkothers` | Allow a player to check paths of other players.
+
 ***
 
 ## /ar leaderboard
@@ -114,6 +120,11 @@ Archive old play-time entries below a certain threshold.
 Command | Explanation
 --- | --- 
 /ar archive `time` | Remove the entries of players that have less play-time than `time` minutes.
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.archive` | Allows a player to perform the archive command.
 
 ***
 ## /ar debug
@@ -250,6 +261,11 @@ Command | Explanation
 --- | --- 
 /ar backup `playerdata` | Backup all playerdata storage.
 /ar backup `storage` | Backup all play-time storage.
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.backup.storage` | Allows a player to perform the backup command.
 
 ***
 ## /ar info
