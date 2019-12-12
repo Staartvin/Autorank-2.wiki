@@ -36,9 +36,16 @@ Command | Explanation
 /ar leaderboard `type` `broadcast` | Check the leaderboard of a certain type and broadcast to all players that are online
 /ar leaderboard `type` `force` | Check the leaderboard of a certain type and force it to update. 
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.leaderboard` | Allows a player to view the leaderboard.
+`autorank.leaderboard.force` | Allows a player to force the leaderboard to update.
+`autorank.leaderboard.broadcast` | Allows a player to broadcast the leaderboard to all players of the server.
+
 ***
 
-## /ar help 
+# /ar help 
 Get a list of commands that you can perform. Note that when the option 'show help command based on permission' is enabled, Autorank will only show you the commands you have access to.
 
 ### Variations
@@ -48,7 +55,7 @@ Command | Explanation
 /ar help `page` | Shows page `page` of a list of commands.
 
 ***
-## /ar set
+# /ar set
 Set the play-time of a player.
 
 ### Variations
@@ -56,8 +63,13 @@ Command | Explanation
 --- | --- 
 /ar set `player name` `time` | Set the time of player `player name` to `time` minutes.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.set` | Allows a player to perform the set command.
+
 ***
-## /ar add
+# /ar add
 Add play-time to a player's current play-time.
 
 ### Variations
@@ -71,8 +83,13 @@ Permission| Explanation
 `autorank.add` | Allows a player to add time to another player (including themself).
 
 ***
-## /ar remove
+# /ar remove
 Remove play-time from a player's current play-time.
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.remove` | Allows a player to perform the remove command.
 
 ### Variations
 Command | Explanation
@@ -80,7 +97,7 @@ Command | Explanation
 /ar remove `player name` `time` | Remove `time` minutes from player `player name`.
 
 ***
-## /ar gcheck 
+# /ar gcheck 
 Check the global play-time of yourself or another player.
 
 ### Variations
@@ -89,8 +106,14 @@ Command | Explanation
 /ar gcheck | Check your global play-time
 /ar gcheck `player name` | Check global play-time of player `player name`
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.gcheck` | Allows a player to check their own global time.
+`autorank.checkothers` | Allows a player to check the global time of other players.
+
 ***
-## /ar reload
+# /ar reload
 Reload the configuration files of Autorank.
 
 ### Variations
@@ -98,8 +121,13 @@ Command | Explanation
 --- | --- 
 /ar reload | Reload the configuration files of Autorank.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.reload` | Allows a player to perform the reload command.
+
 ***
-## /ar import
+# /ar import
 Import play-time from a flat-file. Make sure you have your files to be imported (Total_time.yml, Daily_time.yml, etc.) in the **imports** folder of the Autorank folder. Note that you can also combine parameters of this command. This means you can use the command like this: _/ar import --overwrite-flatfile --db_.
 
 ### Variations
@@ -112,8 +140,13 @@ Command | Explanation
 /ar import `--overwrite-db` | Import flat-file storage to your local and global storage, but only overwrite your global storage and _add_ to your local storage.
 /ar import `--overwrite-all` | Import flat-file storage to your local and global storage and override the current values in both the local and global storage.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.import` | Allows a player to perform the import command.
+
 ***
-## /ar archive
+# /ar archive
 Archive old play-time entries below a certain threshold.
 
 ### Variations
@@ -127,7 +160,7 @@ Permission| Explanation
 `autorank.archive` | Allows a player to perform the archive command.
 
 ***
-## /ar debug
+# /ar debug
 Create a debug file that can be given to a developer of Autorank to quickly find out all details about your Autorank set-up.
 
 ### Variations
@@ -141,7 +174,7 @@ Permission| Explanation
 `autorank.debug` | Allows a player to perform the debug command.
 
 ***
-## /ar sync
+# /ar sync
 Synchronize the global storage (MySQL database) with your local storage (flat-file).
 
 ### Variations
@@ -150,8 +183,13 @@ Command | Explanation
 /ar sync | Add time of each player stored in the flat-file and add it to the MySQL database.
 /ar sync reverse | Add time of each player stored in the MySQL database and add it to the flat-file.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.sync` | Allows a player to perform the sync command.
+
 ***
-## /ar syncstats
+# /ar syncstats
 Deprecated command. It was used to synchronize data between Stats and Statz, but it does not work anymore.
 
 
@@ -171,7 +209,7 @@ Permission| Explanation
 `autorank.complete` | Allows a player to perform the complete command.
 
 ***
-## /ar fcheck
+# /ar fcheck
 Force a rank-up check on a player.
 
 ### Variations
@@ -179,8 +217,13 @@ Command | Explanation
 --- | --- 
 /ar fcheck `player name` | Force a check on player `player name`
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.forcecheck` | Allows a player to perform the forcecheck command.
+
 ***
-## /ar track
+# /ar track
 Track your progress on a specific requirement.
 
 ### Variations
@@ -188,8 +231,13 @@ Command | Explanation
 --- | --- 
 /ar track `id` `path`| See your progress on requirement `id` of path `path`.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.track` | Allows a player to perform the track command.
+
 ***
-## /ar hooks
+# /ar hooks
 Check which third-party plugins Autorank is connected to (through PluginLibrary).
 
 ### Variations
@@ -198,7 +246,7 @@ Command | Explanation
 /ar hooks | Check the plugins Autorank is connected to.
 
 ***
-## /ar gset
+# /ar gset
 Set the global play-time of a player.
 
 ### Variations
@@ -206,8 +254,13 @@ Command | Explanation
 --- | --- 
 /ar gset `player name` `time`| Set the global play-time of player `player` to `time` minutes.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.gset` | Allows a player to perform the gset command.
+
 ***
-## /ar gadd
+# /ar gadd
 Add global play-time to a player.
 
 ### Variations
@@ -215,8 +268,13 @@ Command | Explanation
 --- | --- 
 /ar gadd `player name` `time`| Add `time` minutes of global play-time to player `player` 
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.gadd` | Allows a player to perform the gadd command.
+
 ***
-## /ar view
+# /ar view
 Check out a path without choosing it. You'll see the prerequisites, requirements and results of that path.
 
 ### Variations
@@ -224,8 +282,13 @@ Command | Explanation
 --- | --- 
 /ar view `path` | Check out all prerequisites, requirements and results of path `path`.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.view` | Allows a player to perform the view command.
+
 ***
-## /ar choose
+# /ar choose
 Join/choose a path.
 
 ### Variations
@@ -239,7 +302,7 @@ Permission| Explanation
 `autorank.choose` | Allows a player to perform the choose command.
 
 ***
-## /ar deactivate
+# /ar deactivate
 Deactivate a path (if allowed). Note that you may lose your progress if you do so.
 
 ### Variations
@@ -253,7 +316,7 @@ Permission| Explanation
 `autorank.deactive` | Allows a player to perform the deactive command.
 
 ***
-## /ar times
+# /ar times
 Show the total, daily, weekly and monthly play-time of a player.
 
 ### Variations
@@ -262,8 +325,14 @@ Command | Explanation
 /ar times | Show your own time statistics.
 /ar times `player name` | Show `player name`'s time statistics.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.times.self` | Allows a player to check their own time data.
+`autorank.times.others` | Allows a player to check time data of other players.
+
 ***
-## /ar reset
+# /ar reset
 Reset the progress of a player.
 
 ### Variations
@@ -273,8 +342,13 @@ Command | Explanation
 /ar reset `player name` `activepaths`| Remove all active paths of player `player name`.
 /ar reset `player name` `completedpaths`| Remove all completed paths of player `player name`.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.reset` | Allows a player to perform the reset command.
+
 ***
-## /ar backup
+# /ar backup
 Backup playerdata storage or play-time storage.
 
 ### Variations
@@ -289,7 +363,7 @@ Permission| Explanation
 `autorank.backup.storage` | Allows a player to perform the backup command.
 
 ***
-## /ar info
+# /ar info
 Show info of a player.
 
 ### Variations
@@ -297,8 +371,14 @@ Command | Explanation
 --- | --- 
 /ar info `player name` | Show info of `player name`.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.info.self` | Allows a player to view their own info.
+`autorank.info.others` | Allows a player to view info of other players.
+
 ***
-## /ar editor
+# /ar editor
 Editor playerdata of a player
 
 ### Variations
