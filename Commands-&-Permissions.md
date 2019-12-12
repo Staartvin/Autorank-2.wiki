@@ -1,5 +1,3 @@
-## Commands
-
 This page documents all commands (and their respective permissions when applicable). Permissions that are not associated with a command can be found here.
 
 ***
