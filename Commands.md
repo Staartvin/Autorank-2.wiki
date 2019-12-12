@@ -247,3 +247,21 @@ Command | Explanation
 /ar backup `storage` | Backup all play-time storage.
 
 ***
+## /ar info
+Show info of a player.
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar info `player name` | Show info of `player name`.
+
+***
+## /ar editor
+Editor playerdata of a player
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar editor | Start the editor conversation to adjust playerdata.
+
+***
