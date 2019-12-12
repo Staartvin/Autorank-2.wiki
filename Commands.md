@@ -135,6 +135,11 @@ Command | Explanation
 --- | --- 
 /ar debug | Creates a debug file in the **debug** folder of Autorank.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.debug` | Allows a player to perform the debug command.
+
 ***
 ## /ar sync
 Synchronize the global storage (MySQL database) with your local storage (flat-file).
@@ -158,6 +163,12 @@ Try to complete a requirement of a path.
 Command | Explanation
 --- | --- 
 /ar complete `id` `path` | Complete a requirement `id` of path `path`.
+
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.complete` | Allows a player to perform the complete command.
 
 ***
 ## /ar fcheck
@@ -222,6 +233,11 @@ Command | Explanation
 --- | --- 
 /ar choose `path` | Choose path `path`.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.choose` | Allows a player to perform the choose command.
+
 ***
 ## /ar deactivate
 Deactivate a path (if allowed). Note that you may lose your progress if you do so.
@@ -230,6 +246,11 @@ Deactivate a path (if allowed). Note that you may lose your progress if you do s
 Command | Explanation
 --- | --- 
 /ar deactivate `path` | Deactivate path `path`.
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.deactive` | Allows a player to perform the deactive command.
 
 ***
 ## /ar times
@@ -284,5 +305,14 @@ Editor playerdata of a player
 Command | Explanation
 --- | --- 
 /ar editor | Start the editor conversation to adjust playerdata.
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.editor.path.assign` | Allows a player to assign a path to a player.
+`autorank.editor.path.assign.force` | Allows a player to assign a path to a player by force.
+`autorank.editor.path.unassign` | Allows a player to unassign a path from a player.
+`autorank.editor.complete.path` | Allows a player to complete a path of a player.
+`autorank.editor.complete.requirement` | Allows a player to complete a requirement of a path of a player.
 
 ***
