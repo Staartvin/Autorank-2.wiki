@@ -1,6 +1,6 @@
 ## Commands
 
-This page documents all commands (and their respective permissions when applicable).
+This page documents all commands (and their respective permissions when applicable). Permissions that are not associated with a command can be found here.
 
 ***
 # /ar check 
@@ -245,6 +245,11 @@ Command | Explanation
 --- | --- 
 /ar hooks | Check the plugins Autorank is connected to.
 
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.hooks` | Allows a player to perform the hooks command.
+
 ***
 # /ar gset
 Set the global play-time of a player.
@@ -396,3 +401,16 @@ Permission| Explanation
 `autorank.editor.complete.requirement` | Allows a player to complete a requirement of a path of a player.
 
 ***
+
+
+# Additional permissions
+Some permissions are not associated with a command, but with an action. Hence, these permissions cannot be listed in the previous section. This section provides an overview of these 'left-over' permissions.
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.exclude` | A player with this permission cannot check its progress and will not be assigned a path or complete a path automatically. It is different from the `autorank.timeexclude` permission.
+`autorank.timeexclude` | A player with permission will not automatically recording play-time. Autorank will not count any time for the player. It is different from the `autorank.exclude` permission.
+`autorank.leaderboard.exclude` | A player with permission will not be shown on any leaderboard.
+`autorank.noticeonupdate` | A player with this permission will be notified when a new version of Autorank is available.
+`autorank.noticeonwarning` | A player with this permission will be notified Autorank has detected a warning or error.
