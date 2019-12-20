@@ -21,6 +21,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Change the description of a result](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#give-a-result-a-custom-description)
     - [Store progress of a de-activated path](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#store-progress-of-a-path-when-a-user-de-activates-a-path)
     - [Restrict that a player can only complete a path when all requirements are met at the same time](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#toggle-whether-a-path-can-be-partially-completed-or-not)
+    - [Perform result based on whether this command has already been completed before.]()
 
 Without further ado, let's get started!
 
@@ -519,3 +520,26 @@ Path where all requirements should be met at the same time:
 ```
 
 Note that this means that a player can only complete the path once he meets the permission and money requirement at the same time! If partial completion is turned on for the path, the player could first complete the permission requirement and later on complete the money requirement (while not meeting the permission requirement at that specific moment in time). 
+
+#### Make a result only perform when a path hasn't already been completed before on another server.
+
+Assume that you have the same path on multiple servers. Let's say this path is called "A to B". Whenever a player completed this path, the player should receive the results, but these results differ per server. You would set up a path (with the same internal name) on both servers. Make sure to connect Autorank to a database (so it can store data between the servers). When a player has completed a path on server A and joins server B (to complete the path there), Autorank will detect that the player has already completed the path and so it will only perform the results that are deemed 'local'. A local result means that it will always be performed when the completed its corresponding path. On the contrary, a 'global' result will only be performed if the player hasn't already completed the path before on another server. See the example below
+
+```YAML
+A to B:
+    prerequisites:
+        in group: 
+            value: SomeGroup
+    requirements:
+        permission: 
+            value: have.some.permission
+        money:
+            value: 5000
+    results:
+        money: 
+            value: 250
+            options:
+                global: true
+```
+
+If a player completes this path for the first time, they will receive the money. If they join a second server and complete this path again (provided it has the same name on both servers), Autorank will not give them the money again. **For this to work, you'll have to enable MySQL in the Settings.yml!**
