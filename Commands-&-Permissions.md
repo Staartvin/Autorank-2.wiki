@@ -401,6 +401,20 @@ Permission| Explanation
 
 ***
 
+# /ar migrate
+Migrate player data from another plugin into Autorank. 
+
+### Variations
+Command | Explanation
+--- | --- 
+/ar migrate <type> | Migrate from a plugin to Autorank
+
+### Permissions
+Permission| Explanation
+--- | --- 
+`autorank.migrate` | Allows a player to use the migration command.
+
+***
 
 # Additional permissions
 Some permissions are not associated with a command, but with an action. Hence, these permissions cannot be listed in the previous section. This section provides an overview of these 'left-over' permissions.
@@ -413,3 +427,5 @@ Permission| Explanation
 `autorank.leaderboard.exclude` | A player with permission will not be shown on any leaderboard.
 `autorank.noticeonupdate` | A player with this permission will be notified when a new version of Autorank is available.
 `autorank.noticeonwarning` | A player with this permission will be notified Autorank has detected a warning or error.
+
+
