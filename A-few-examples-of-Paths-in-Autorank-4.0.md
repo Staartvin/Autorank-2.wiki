@@ -40,10 +40,10 @@ Recruit to Member:
 Member to Veteran:
   prerequisites:
     in group: 
-            value: Member
+      value: Member
   upon choosing:
     message: 
-            value: You are now on your way to becoming a Veteran!
+      value: You are now on your way to becoming a Veteran!
   requirements:
     blocks moved: 
       value: 45000;0
