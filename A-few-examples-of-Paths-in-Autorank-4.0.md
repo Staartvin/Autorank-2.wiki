@@ -96,10 +96,10 @@ Member:
       value: member
   requirements:
     time:
-      value: 4d
+      value: 4h # this rank ranks up 2 hours more of play time after the last rank up
   results:
     command:
-      value: lp user &p promote survival 
+      value: lp user &p promote <track_name> 
     command2:
       value: broadcast &p has just ranked up to VIP!
     message:
