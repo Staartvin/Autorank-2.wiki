@@ -18,6 +18,7 @@ A list of requirements sorted by functionality:
 * [Quests (by fatpigsarefat) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-by-fatpigsarefat-requirements)
 * [SavageFactions requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#savagefactions-requirements)
 * [PlayerPoints requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#playerpoints-requirements)
+* [UHCStats requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#uhcstats-requirements)
 
 ## Requirements
 
@@ -145,6 +146,20 @@ A list of requirements sorted by functionality:
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |playerpoints points |Player needs at least x player points|%player points%|50|Needs to have 50 player points.|**PlayerPoints required**
+
+
+### PlayerPoints requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
+|playerpoints points |Player needs at least x player points|%player points%|50|Needs to have 50 player points.|**PlayerPoints required**
+
+### UHCStats requirements
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
+|uhcstats kills|Player needs at least x kills using UHCStats|%kills%|50|Needs to have 50 kills.|**UHCStats required**
+|uhcstats deaths|Player needs at least x deaths using UHCStats|%deaths%|80|Needs to have 80 deaths.|**UHCStats required**
+|uhcstats wins|Player needs at least x wins using UHCStats|%wins%|7|Needs to have 7 wins.|**UHCStats required**
+
 
 ***
 
