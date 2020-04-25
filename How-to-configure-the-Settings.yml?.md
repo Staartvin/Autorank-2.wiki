@@ -18,9 +18,7 @@ Values: any positive integer
 Autorank will check every x minutes whether a player meets his requirements. This option allows you to change the interval between which Autorank will check. 
 
 ### use time of
-Values: [Autorank/Stats/OnTime/Statz]
-
-By default, Autorank will use its own players' time. However, if you want Autorank to use a third party plugin for timekeeping, that's fine too.
+This option is not used anymore! If you want to use time data of another plugin, use the **/ar migrate** command to import data!
 
 ### leaderboard layout
 Values: any string
@@ -97,3 +95,9 @@ By default, Autorank will automatically check whether a player meets all require
 Values: [true/false]
 
 Autorank will remove play time of players that have not been online for at least 60 days. If you want to keep all the data of all players that ever logged in, turn this option off. Note that this will cause problems when your database becomes too large.
+
+### primary storage provider
+The primary storage provider determines where the primary data is stored. This can either be 'flatfile' or 'mysql'. When using flatfile, all time data is stored in the local filesystem. If you are using mysql, the time data will still be stored on your local filesystem (but also in the MySQL database). The MySQL database will then take precendence over your local filesystem.
+
+### automatically remove backups if older than
+How old can backups become Autorank will consider removing them (in days).
