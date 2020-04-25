@@ -3,10 +3,6 @@ Since version 3.1.1, Autorank has a settings.yml. It houses all the options that
 **NOTE:** _When you update Autorank to a newer version, the Settings config will not update automatically. This can result in options not being shown. If you want to change an option, you can always add it to your settings.yml._ For a most recent version of the settings.yml, [click here](https://github.com/Armarr/Autorank-2/blob/master/Settings.yml).
 ***
 
-### Use advanced config
-This option is to tell Autorank whether you use the AdvancedConfig.yml or the SimpleConfig.yml.
-You can either set this to **true or false**. If you want to keep it simple and stay with the SimpleConfig, you can set this to **false**. If you want more functionality, you can use the AdvancedConfig and set this to **true**.
-
 ### AFK integration
 Autorank can detect whether a player is AFK. When Autorank detects that a player is AFK, it will not add time played to that player. The player will also not get ranked up automatically. You can either set this option to **true or false**. If you set this to true, Autorank will try to find an AFK-integrated plugin.
 
