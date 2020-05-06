@@ -34,7 +34,7 @@ Think of the marathon server example; we could make a path that rewards players 
 If you still can't follow, maybe [this explanation](https://github.com/Armarr/Autorank-2/wiki/How-does-Autorank-work%3F) will help!
 
 Now, just to refreshen your mind, here's a general overview of the Autorank path system:
-![How does Autorank work?](https://cdn.pbrd.co/images/oOVoNvZII.png)
+![How does Autorank work?](https://i.imgur.com/jPzQ0oj.png)
 
 # Implementation
 Okay, so now that we've got the basics down, let's dive right into the action; how do we put this great idea (of a marathon) into an actual implementation? That's where the Paths.yml file comes into action. Instead of dragging you through a process of slowly learning the syntax, I'll provide an example of how we can put the marathon idea (see example above) into text:
