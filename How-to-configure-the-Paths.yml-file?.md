@@ -11,7 +11,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Adding a display name to a path](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#adding-a-display-name-to-a-path)
     - [Using the 'optional' option](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#using-the-optional-option)
     - [Using the 'auto complete' option](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#using-the-auto-complete-option)
-    - [Having multiple requirements/prerequisites/results with the same name](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name)
+    - [Having multiple requirements/prerequisites/results of the same type](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#having-multiple-requirements-or-results-with-the-same-name)
     - [Adding results to a specific requirement](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#adding-results-to-a-specific-requirement)
     - [Make a requirement world specific](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#make-a-requirement-world-specific)
     - [Allow a player to complete a path multiple times](https://github.com/Armarr/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#allow-a-player-to-complete-a-path-multiple-times)
@@ -22,6 +22,7 @@ If you want to skip ahead to any of the chapters, here's a neat list:
     - [Store progress of a de-activated path](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#store-progress-of-a-path-when-a-user-de-activates-a-path)
     - [Restrict that a player can only complete a path when all requirements are met at the same time](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#toggle-whether-a-path-can-be-partially-completed-or-not)
     - [Perform result of a path only once if it has been completed on another server in your network.](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#make-a-result-only-perform-when-a-path-hasnt-already-been-completed-before-on-another-server)
+    - [Add a cooldown to a path](https://github.com/Staartvin/Autorank-2/wiki/How-to-configure-the-Paths.yml-file%3F#have-a-cooldown-on-a-path)
 
 Without further ado, let's get started!
 
