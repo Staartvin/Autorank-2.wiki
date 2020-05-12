@@ -543,3 +543,27 @@ A to B:
 ```
 
 If a player completes this path for the first time, they will receive the money. If they join a second server and complete this path again (provided it has the same name on both servers), Autorank will not give them the money again. **For this to work, you'll have to enable MySQL in the Settings.yml!**
+
+#### Have a cooldown on a path
+
+If you want your players to complete a path multiple times, but not immediately after it has completed the path, you can set up a cooldown. This will prevent the player from choosing the path again within a certain time period. The time period is configurable. See the example below:
+
+```YAML
+A to B:
+    prerequisites:
+        in group: 
+            value: SomeGroup
+    requirements:
+        permission: 
+            value: have.some.permission
+        money:
+            value: 5000
+    results:
+        money: 
+            value: 250
+    options:
+        is repeatable: true
+        cooldown: 5d 10h
+```
+
+This path can be repeated by players, but they have to wait 5 days and 10 hours after completing it before they can start the path again. Make sure you don't forget to add the 'is repeatable' option, otherwise this wouldn't make any sense (cooldown only applies to paths that are repeatable).
