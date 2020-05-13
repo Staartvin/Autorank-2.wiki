@@ -44,6 +44,7 @@ A list of requirements sorted by functionality:
 
 
 ### Statz requirements
+Plugin page: https://www.spigotmc.org/resources/statz.25969/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |blocks moved|Player has to move for at least x blocks|amount;move type|1000;5|Needs to move for at least a 1000 blocks by horse. 0=walk, 1=boat, 2=minecart, 3=pig, 4=pig in minecart, 5=horse|**Statz required**|
@@ -62,33 +63,39 @@ A list of requirements sorted by functionality:
 
 
 ### Factions requirements
+Plugin page: https://www.spigotmc.org/resources/factions.1900/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |faction power|Player's faction needs to have at least x faction power|%faction power%|10|Needs to have 10 faction power.|**Factions required**
 
 ### WorldGuard requirements
+Plugin page: https://dev.bukkit.org/projects/worldguard
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |worldguard region|Player must be in a specific WorldGuard region|%name of region%|TestRegion|Needs to be in region 'TestRegion'|**WorldGuard required**|
 
 ### mcMMO requirements
+Plugin page: https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |mcmmo skill level|Player needs to have at least x level in a certain skill|level;skill|100;mining|Needs to have level 100 in mining|**mcMMO required**|
 |mcmmo power level|Players needs to have power level x (power level = accumulated skill level)|%power level%|100|Needs to have power level 100|**mcMMO required**|
 
 ### AcidIsland / aSkyBlock requirements
+Plugin page: https://www.spigotmc.org/resources/acidisland.581/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |acidisland level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**AcidIsland required**|
 |askyblock level|Player needs to have at least an island level of x|level|10|Needs to have an island level of 10|**Askyblock required**|
 
 ### Essentials(X) requirements
+Plugin page: https://www.spigotmc.org/resources/essentialsx.9089/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |essentials geoip location|Player needs to be in a specific (real world) location|%country%|Netherlands|Needs to be in the Netherlands|**Essentials(X) GeoIP required**|
 
 ### Jobs requirements
+Plugin page: https://www.spigotmc.org/resources/jobs-reborn.4216/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |jobs current points|Player needs x points in their current job in Jobs|points|100|Needs to have 100 points|**Jobs required**|
@@ -97,6 +104,7 @@ A list of requirements sorted by functionality:
 |jobs experience|Player needs to have x experience in a job from Jobs|xp;job name|100;mining|Needs to have at least 100 xp experience in job 'mining'.|**Jobs required**|
 
 ### GriefPrevention requirements
+Plugin page: https://www.spigotmc.org/resources/griefprevention.1884/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |grief prevention claims|Player needs to have x claims in GriefPrevention|amount|24|Needs to have at least 24 claims in GriefPrevention.|**GriefPrevention required**|
@@ -106,6 +114,7 @@ A list of requirements sorted by functionality:
 
 
 ### RPGme requirements
+Plugin page: https://www.spigotmc.org/resources/rpgme.7857/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |rpgme skill level|Player needs to have at least level x in a skill of RPGme|level;skill name|10;mining|Needs to have at least level 10 in mining|**RPGme required**|
@@ -113,6 +122,7 @@ A list of requirements sorted by functionality:
 
 
 ### BattleLevels requirements
+Plugin page: https://www.spigotmc.org/resources/battlelevels.2218/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |battlelevels kdr|Player needs have a kill-death/ratio in BattleLevels of X|kdr|20|Needs to have a KDR of 20|**BattleLevels required**|
@@ -123,7 +133,7 @@ A list of requirements sorted by functionality:
 |battlelevels score|Player needs have a score X in BattleLevels|score|60|Needs to have a score of 60|**BattleLevels required**|
 
 ### Quests (by PikaMug) requirements 
-(https://www.spigotmc.org/resources/quests.3711/)
+Plugin page: https://www.spigotmc.org/resources/quests.3711/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |quests quest points|Player needs to have at least X quest points in Quests|points|100|Needs to have at least 100 quest points|**Quests required**|
@@ -132,6 +142,7 @@ A list of requirements sorted by functionality:
 |quests completed points|Player needs to have at least X completed quests in Quests|points|100|Needs to have at least 100 completed quests|**Quests required**|
 
 ### Quests (by fatpigsarefat) requirements
+Plugin page: https://www.spigotmc.org/resources/%E2%96%B6-quests-%E2%97%80-set-up-goals-for-players.23696/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |quests fatpigsarefat complete quest|Player needs to complete a quest in Quests|questname|"Kill Mother Theresa"|Needs to complete the quest "Kill Mother Theresa"|**Quests required**|
@@ -139,22 +150,19 @@ A list of requirements sorted by functionality:
 |quests fatpigsarefat completed points|Player needs to have at least X completed quests in Quests|points|100|Needs to have at least 100 completed quests|**Quests required**|
 
 ### SavageFactions requirements
+Plugin page: https://www.spigotmc.org/resources/savagefactions-the-ultimate-factions-experience-abandoned.52891/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |savagefactions faction power|Player's faction needs to have at least x faction power|%faction power%|10|Needs to have 10 faction power.|**SavageFactions required**
 
 ### PlayerPoints requirements
-|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
-|---|---|---|---|---|---|
-|playerpoints points |Player needs at least x player points|%player points%|50|Needs to have 50 player points.|**PlayerPoints required**
-
-
-### PlayerPoints requirements
+Plugin page: https://dev.bukkit.org/projects/playerpoints
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |playerpoints points |Player needs at least x player points|%player points%|50|Needs to have 50 player points.|**PlayerPoints required**
 
 ### UHCStats requirements
+Plugin page: https://www.spigotmc.org/resources/uhcstats-uhccore-addon.73351/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
 |uhcstats kills|Player needs at least x kills using UHCStats|%kills%|50|Needs to have 50 kills.|**UHCStats required**
