@@ -14,7 +14,7 @@ A list of requirements sorted by functionality:
 * [GriefPrevention requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#griefprevention-requirements)
 * [RPGme requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#rpgme-requirements)
 * [BattleLevels requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#battlelevels-requirements)
-* [Quests (by HappyPikachu) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-by-happypikachu-requirements)
+* [Quests (by Pikamug) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-by-pikamug-requirements)
 * [Quests (by fatpigsarefat) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-by-fatpigsarefat-requirements)
 * [SavageFactions requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#savagefactions-requirements)
 * [PlayerPoints requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#playerpoints-requirements)
