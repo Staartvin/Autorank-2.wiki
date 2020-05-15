@@ -141,7 +141,7 @@ Plugin page: https://www.spigotmc.org/resources/quests.3711/
 |quests quest points|Player needs to have at least X quest points in Quests|points|100|Needs to have at least 100 quest points|**Quests required**|
 |quests complete quest|Player needs to complete a quest in Quests|questname|"Kill Mother Theresa"|Needs to complete the quest "Kill Mother Theresa"|**Quests required**|
 |quests active quests|Player needs to have at least X active quests in Quests|numberofquests|5|Needs to have at least 5 active quests|**Quests required**|
-|quests completed points|Player needs to have at least X completed quests in Quests|points|100|Needs to have at least 100 completed quests|**Quests required**|
+|quests completed quests|Player needs to have at least X completed quests in Quests|quests|100|Needs to have at least 100 completed quests|**Quests required**|
 
 ### Quests (by LMBishop) requirements
 Plugin page: https://www.spigotmc.org/resources/%E2%96%B6-quests-%E2%97%80-set-up-goals-for-players.23696/
@@ -149,7 +149,7 @@ Plugin page: https://www.spigotmc.org/resources/%E2%96%B6-quests-%E2%97%80-set-u
 |---|---|---|---|---|---|
 |quests fatpigsarefat complete quest|Player needs to complete a quest in Quests|questname|"Kill Mother Theresa"|Needs to complete the quest "Kill Mother Theresa"|**Quests required**|
 |quests fatpigsarefat active quests|Player needs to have at least X active quests in Quests|numberofquests|5|Needs to have at least 5 active quests|**Quests required**|
-|quests fatpigsarefat completed points|Player needs to have at least X completed quests in Quests|points|100|Needs to have at least 100 completed quests|**Quests required**|
+|quests fatpigsarefat completed quests|Player needs to have at least X completed quests in Quests|quests|100|Needs to have at least 100 completed quests|**Quests required**|
 
 ### SavageFactions requirements
 Plugin page: https://www.spigotmc.org/resources/savagefactions-the-ultimate-factions-experience-abandoned.52891/
