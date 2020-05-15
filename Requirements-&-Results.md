@@ -169,6 +169,16 @@ Plugin page: https://www.spigotmc.org/resources/uhcstats-uhccore-addon.73351/
 |uhcstats deaths|Player needs at least x deaths using UHCStats|%deaths%|80|Needs to have 80 deaths.|**UHCStats required**
 |uhcstats wins|Player needs at least x wins using UHCStats|%wins%|7|Needs to have 7 wins.|**UHCStats required**
 
+### Towny requirements
+Plugin page: https://www.spigotmc.org/resources/towny-advanced.72694/
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
+|towny has town|Player needs be part of a town|%true/false%|true|Needs to be part of a town|**Towny required**
+|towny has nation|Player needs be part of a nation|%true/false%|true|Needs to be part of a nation|**Towny required**
+|towny is mayor|Player needs be mayor of a town|%true/false%|true|Needs to be mayor of a town|**Towny required**
+|towny is king|Player needs be king of a nation|%true/false%|true|Needs to be king of a nation|**Towny required**
+|towny town blocks|Player needs to have at least x town blocks|%number of town blocks%|34|Needs to have at least 34 town blocks|**Towny required**
+
 
 ***
 
