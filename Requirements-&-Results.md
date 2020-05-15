@@ -19,6 +19,7 @@ A list of requirements sorted by functionality:
 * [SavageFactions requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#savagefactions-requirements)
 * [PlayerPoints requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#playerpoints-requirements)
 * [UHCStats requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#uhcstats-requirements)
+* [Towny requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#towny-requirements)
 
 ## Requirements
 
