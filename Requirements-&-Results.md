@@ -20,6 +20,7 @@ A list of requirements sorted by functionality:
 * [PlayerPoints requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#playerpoints-requirements)
 * [UHCStats requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#uhcstats-requirements)
 * [Towny requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#towny-requirements)
+* [McRPG requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#mcrpg-requirements)
 
 ## Requirements
 
