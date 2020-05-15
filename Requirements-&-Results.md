@@ -15,7 +15,7 @@ A list of requirements sorted by functionality:
 * [RPGme requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#rpgme-requirements)
 * [BattleLevels requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#battlelevels-requirements)
 * [Quests (by Pikamug) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-by-pikamug-requirements)
-* [Quests (by fatpigsarefat) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-by-fatpigsarefat-requirements)
+* [Quests (by LMBishop) requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#quests-by-lmbishop-requirements)
 * [SavageFactions requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#savagefactions-requirements)
 * [PlayerPoints requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#playerpoints-requirements)
 * [UHCStats requirements](https://github.com/Staartvin/Autorank-2/wiki/Requirements-&-Results#uhcstats-requirements)
@@ -141,7 +141,7 @@ Plugin page: https://www.spigotmc.org/resources/quests.3711/
 |quests active quests|Player needs to have at least X active quests in Quests|numberofquests|5|Needs to have at least 5 active quests|**Quests required**|
 |quests completed points|Player needs to have at least X completed quests in Quests|points|100|Needs to have at least 100 completed quests|**Quests required**|
 
-### Quests (by fatpigsarefat) requirements
+### Quests (by LMBishop) requirements
 Plugin page: https://www.spigotmc.org/resources/%E2%96%B6-quests-%E2%97%80-set-up-goals-for-players.23696/
 |Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
 |---|---|---|---|---|---|
