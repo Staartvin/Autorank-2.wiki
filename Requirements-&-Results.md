@@ -180,6 +180,13 @@ Plugin page: https://www.spigotmc.org/resources/towny-advanced.72694/
 |towny is king|Player needs be king of a nation|%true/false%|true|Needs to be king of a nation|**Towny required**
 |towny town blocks|Player needs to have at least x town blocks|%number of town blocks%|34|Needs to have at least 34 town blocks|**Towny required**
 
+### McRPG requirements
+Plugin page: https://www.spigotmc.org/resources/mcrpg.63020/
+|Name of requirement|Explanation|Format|Example|Explanation of example|Extra info|
+|---|---|---|---|---|---|
+|mcrpg skill level|Player needs to have at least x level in a certain skill|level;skill|100;mining|Needs to have level 100 in mining|**McRPG required**|
+|mcrpg power level|Players needs to have power level x (power level = accumulated skill level)|%power level%|100|Needs to have power level 100|**McRPG required**|
+
 
 ***
 
