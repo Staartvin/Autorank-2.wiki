@@ -1,43 +1,11 @@
 You might have problems with Autorank. Fear not, though, we have a FAQ set up for you. 
-This page has a list of frequently asked questions. Always search here before you post anything on the main page. 
+This page has a list of frequently asked questions. If you can't find your answer here, you can ask it on the discord server: https://discord.gg/RgzyeSR
 
 ***
 
-### My config files are not loading!
+### I get an error telling me that there is an invalid character somewhere!
 
-This problem can sometime occur when you are using Linux OS. 
-You'll have to manually add them. Here are the latest files:
-
-* [AdvancedConfig.yml](https://github.com/Armarr/Autorank-2/blob/master/AdvancedConfig.yml)
-* [SimpleConfig.yml](https://github.com/Armarr/Autorank-2/blob/master/SimpleConfig.yml)
-
-
-### I get an error telling me that there is a invalid character somewhere!
-
-See the 'My config files are not loading!' section. 
-
-
-
-### Autorank is not automatically ranking up players!
-
-Autorank has been tested and does work. If Autorank is not automatically ranking up players, you should take a look at your config. 
-Most problems occur when a your config isn't set up correctly. Make sure everything is correctly capitalised. To be real sure: 
-A link to the tutorial page is [here](https://github.com/Armarr/Autorank-2/wiki/Configuration-Tutorial). 
-
-
-
-### I do not change rank after the conditions are met!
-
-If you are not ranked up even though Autorank says so, there is probably a problem with your config files. They require precise setup and the group names are case-sensitive. Make sure everything is correctly set up.
-If you are not sure whether you set it up correctly, you can check your console. Autorank will spew out messages when your config files are incorrect. 
-
-
-
-### Autorank isn't creating my folder
-
-See the 'My config files are not loading!' section. 
-
-
+Check to see if your *.yml files have correct syntax. You can use this website to check: https://yaml-online-parser.appspot.com/. Make sure that it does not report any errors in the right box.
 
 ### Every command shows /ar [action] [playername]
 
@@ -56,9 +24,10 @@ You might also haven't setup linux file permissions correctly. Use chmod 777 to 
 
 You might also haven't setup linux file permissions correctly. Use chmod 777 to solve this.
 
- 
+# Paths are not being assigned to players?
+There are a few reasons this may be caused. 
 
+A) Note that players should meet all prerequisites of a path. To check if players meet all prerequisites, stop your server. Enable _debug mode_ in the Settings file and restart your server. Autorank will now spit out a lot of information in the server log. Search for the Autorank's messages to see what it tells you about the progress of a path.
 
-### Whenever a player should be promoted, it doesn't but it DOES perform other commands
+B) If you have a permission plugin that allows multiple ranks to be active at the same time for a player, Autorank might be only getting the first rank of the player. If that rank does not match any of the prerequisites of a path, it will not be completed. To allow Autorank to see all ranks of a player, set the '_use primary group for vault_' to **false**.
 
-You have to config your files better. There is something wrong regarding the group names in the Autorank config and the permissions config. They are not that same. Example: When Autorank tries to put a player in the 'member' group but there is only a 'Member' group. This will cause errors as Autorank is case-sensitive.
