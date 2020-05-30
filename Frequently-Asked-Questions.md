@@ -3,11 +3,11 @@ This page has a list of frequently asked questions. If you can't find your answe
 
 ***
 
-### I get an error telling me that there is an invalid character somewhere!
+# I get an error telling me that there is an invalid character somewhere!
 
 Check to see if your *.yml files have correct syntax. You can use this website to check: https://yaml-online-parser.appspot.com/. Make sure that it does not report any errors in the right box.
 
-### Every command shows /ar [action] [playername]
+# Every command shows /ar [action] [playername]
 
 **Autorank disables itself when there are problems found. You want to check your server.log if Autorank has found problems.**
 
@@ -18,7 +18,7 @@ You might also haven't setup linux file permissions correctly. Use chmod 777 to 
 
 
 
-### None of the commands are working!
+# None of the commands are working!
 
 **Autorank disables itself when there are problems found. You want to check your server.log if Autorank has found problems.**
 
