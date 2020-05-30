@@ -1,6 +1,8 @@
 [Home](https://github.com/Staartvin/Autorank-2/wiki)
 
 [API documentation](https://github.com/Staartvin/Autorank-2/wiki/Developer%27s-API)
+
+[Frequently Asked Questions](https://github.com/Staartvin/Autorank-2/wiki/Frequently-Asked-Questions)
 ## Installation
 [How to install Autorank?](https://github.com/Staartvin/Autorank-2/wiki/Installation)  
 ## Convert from v3 to v4
