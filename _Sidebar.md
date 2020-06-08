@@ -21,6 +21,9 @@
 ## Bug report
 [Report a bug](https://github.com/Staartvin/Autorank-2/wiki/Reporting-bugs)
 ***
+
+
+[test]::
 ## Legacy support
 [Home of v3](https://github.com/Staartvin/Autorank-2/wiki/Home-of-Autorank-3.7.1-and-lower)
 ## Installation (v3)
