@@ -21,20 +21,3 @@
 ## Bug report
 [Report a bug](https://github.com/Staartvin/Autorank-2/wiki/Reporting-bugs)
 ***
-
-
-[test]::
-## Legacy support
-[Home of v3](https://github.com/Staartvin/Autorank-2/wiki/Home-of-Autorank-3.7.1-and-lower)
-## Installation (v3)
-[Initial setup](https://github.com/Staartvin/Autorank-2/wiki/Installation) 
-## Config files
-[Settings.yml configuration](https://github.com/Staartvin/Autorank-2/wiki/Configuration-options-(Settings.yml))  
-[Simple configuration](https://github.com/Staartvin/Autorank-2/wiki/Configuration-Tutorial#simpleconfigyml)  
-[MySQL configuration](https://github.com/Staartvin/Autorank-2/wiki/MySQL-setup)  
-## Advanced configurations
-[Advanced configuration](https://github.com/Staartvin/Autorank-2/wiki/Configuration-Tutorial#advancedconfigyml)  
-[Derankable Requirements](https://github.com/Staartvin/Autorank-2/wiki/What-are-these-derankable-requirements-you-are-talking-about%3F)  
-## Bug report
-[Report a bug](https://github.com/Staartvin/Autorank-2/wiki/Reporting-bugs)
-  
