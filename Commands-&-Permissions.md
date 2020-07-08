@@ -342,10 +342,7 @@ Reset the progress of a player.
 ### Variations
 Command | Explanation
 --- | --- 
-/ar reset `player name` `progress`| Reset the progress of player `player name` on all active paths.
-/ar reset `player name` `progress`| Reset the progress of player `player name` on all active paths.
-/ar reset `player name` `activepaths`| Remove all active paths of player `player name`.
-/ar reset `player name` `completedpaths`| Remove all completed paths of player `player name`.
+/ar reset | Indicate that you want to reset some data
 
 When you perform this command, Autorank will start a conversation. You can choose the following items to reset:
 Option| Explanation
