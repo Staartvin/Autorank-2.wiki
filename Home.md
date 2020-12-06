@@ -2,6 +2,9 @@
 
 Autorank is an automatic ranking plugin that allows you to set rank-ups that have requirements. You can create requirements that make certain a player has at least x amount of money or x minutes played. 
 
+
+# THIS WIKI IS OUTDATED. FOR THE UPDATED WIKI, SEE https://autorank.staartvin.com/
+
 _An example:_
 
 A player starts out as Guest.  
